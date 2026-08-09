@@ -8,11 +8,10 @@ Official production domain:
 https://blueatlantic.co
 ```
 
-Official contact emails:
+Public contact email:
 
 ```text
 contact@blueatlantic.co
-akim@blueatlantic.co
 ```
 
 ## Getting Started

@@ -80,9 +80,10 @@ Technology:
 Contact:
 
 - Hero visible
-- `contact@blueatlantic.co` and `akim@blueatlantic.co` visible
-- mailto links present for both
-- Email Blue Atlantic CTA present
+- `contact@blueatlantic.co` visible as the only public contact email
+- mailto:contact@blueatlantic.co present
+- Email contact@blueatlantic.co CTA present
+- `akim@blueatlantic.co` not displayed publicly (BA-W-011G)
 - No form
 - Temporary contact language absent
 
@@ -103,7 +104,7 @@ iPhone 13 viewport (390px) across all six pages:
 - No horizontal overflow
 - No broken images
 - Heroes and primary content readable
-- Contact emails and mailto links present
+- Official contact email and mailto link present
 - Navbar labels present (including mobile menu structure)
 - Footer intact with brand, email, copyright, and required links
 - No Capital or Newsroom links
@@ -149,9 +150,8 @@ PASS
 Visible and linked:
 
 - `mailto:contact@blueatlantic.co`
-- `mailto:akim@blueatlantic.co`
 
-CTA “Email Blue Atlantic” targets the official company email. No live form.
+Public site must not display `akim@blueatlantic.co` (BA-W-011G). CTA “Email contact@blueatlantic.co” targets the official company email. No live form.
 
 ## External platform links result
 

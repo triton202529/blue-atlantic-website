@@ -8,10 +8,11 @@
 
 https://blueatlantic.co
 
-Official emails:
+Public contact email:
 
 - contact@blueatlantic.co
-- akim@blueatlantic.co
+
+Note: akim@blueatlantic.co was removed from the public website before launch (BA-W-011G) and remains private/internal.
 
 ## Current route set
 
@@ -93,11 +94,14 @@ PASS
 Contact page includes:
 
 - `contact@blueatlantic.co`
-- `akim@blueatlantic.co`
 - `mailto:contact@blueatlantic.co`
+
+Contact page must not display:
+
+- `akim@blueatlantic.co`
 - `mailto:akim@blueatlantic.co`
 
-CTA button: Email Blue Atlantic → mailto contact.
+CTA button: Email contact@blueatlantic.co → mailto contact.
 
 Outdated temporary language not found:
 

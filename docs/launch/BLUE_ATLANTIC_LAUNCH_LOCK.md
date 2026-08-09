@@ -6,7 +6,12 @@ https://blueatlantic.co
 
 ## Official emails
 
+Public contact email:
+
 - contact@blueatlantic.co
+
+Private/internal email (not displayed on the public website):
+
 - akim@blueatlantic.co
 
 ## Launch target timing
@@ -67,8 +72,11 @@ Footer must not include:
 Contact page must include:
 
 - contact@blueatlantic.co
-- akim@blueatlantic.co
 - mailto:contact@blueatlantic.co
+
+Contact page must not display:
+
+- akim@blueatlantic.co
 - mailto:akim@blueatlantic.co
 
 No live form before launch. Mailto links only.
@@ -137,7 +145,7 @@ Not allowed before launch:
 - [ ] Confirm nav links work
 - [ ] Confirm footer links work
 - [ ] Confirm contact@blueatlantic.co mailto works
-- [ ] Confirm akim@blueatlantic.co mailto works
+- [ ] Confirm akim@blueatlantic.co is not displayed publicly
 - [ ] Confirm EliteHire Pro external link works
 - [ ] Confirm Sentinel external link works
 - [ ] Confirm Vercel production deployment is the latest launch commit
@@ -151,6 +159,8 @@ If a launch blocker appears after deployment, rollback should be limited to the 
 ## Post-lock approved change
 
 BA-W-011F removed the redundant homepage visitor paths section after founder live review because the homepage felt too long. This did not add features, pages, platform claims, backend logic, forms, analytics, or regulated services. The site remains under launch freeze after this trim.
+
+BA-W-011G removed akim@blueatlantic.co from the public Contact page so the launch website uses one official public contact channel: contact@blueatlantic.co. The direct email remains private/internal and is not displayed publicly.
 
 ## Final launch classification
 

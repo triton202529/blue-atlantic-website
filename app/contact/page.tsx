@@ -76,7 +76,7 @@ export default function ContactPage() {
             description="For general company inquiries, platform discussions, partnerships, and technology conversations, contact Blue Atlantic through the official company email below."
             className="!mb-8 md:!mb-10"
           />
-          <div className="grid items-stretch gap-5 md:grid-cols-2 md:gap-6">
+          <div className="mx-auto max-w-xl md:max-w-2xl">
             <Card
               hover
               className={`ba-contact-detail-card flex h-full flex-col ${whyAccentClasses[0]} !p-6 md:!p-7`}
@@ -100,27 +100,6 @@ export default function ContactPage() {
                 </Button>
               </div>
             </Card>
-            <Card
-              hover
-              className={`ba-contact-detail-card flex h-full flex-col ${whyAccentClasses[1]} !p-6 md:!p-7`}
-            >
-              <p className="type-caption font-semibold text-brand-atlantic">
-                Direct correspondence
-              </p>
-              <h2 className="mt-3 text-lg font-semibold text-brand-navy md:text-xl">
-                Direct company correspondence
-              </h2>
-              <p className="mt-4 flex-1 text-sm leading-relaxed text-brand-muted md:text-base">
-                For direct correspondence with Akim Wallace regarding Blue
-                Atlantic matters, use the direct company email below.
-              </p>
-              <a
-                href={`mailto:${contactEmails.direct}`}
-                className="mt-5 inline-block break-all text-base font-semibold text-brand-navy transition-colors hover:text-brand-atlantic"
-              >
-                {contactEmails.direct}
-              </a>
-            </Card>
           </div>
         </ContentSection>
 
@@ -133,7 +112,7 @@ export default function ContactPage() {
           <SectionHeader
             label="Inquiries"
             title="How to reach us"
-            description="Choose the inquiry category that best matches your conversation, then email Blue Atlantic through the official contact channels above."
+            description="Choose the inquiry category that best matches your conversation, then email Blue Atlantic through the official contact channel above."
             className="!mb-8 md:!mb-10"
           />
           <div className="grid gap-5 sm:grid-cols-2 md:gap-6">
