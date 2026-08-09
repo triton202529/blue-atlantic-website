@@ -148,6 +148,10 @@ Not allowed before launch:
 
 If a launch blocker appears after deployment, rollback should be limited to the last known READY_WITH_MINOR_NOTES deployment unless a smaller emergency fix can be safely applied and deployed.
 
+## Post-lock approved change
+
+BA-W-011F removed the redundant homepage visitor paths section after founder live review because the homepage felt too long. This did not add features, pages, platform claims, backend logic, forms, analytics, or regulated services. The site remains under launch freeze after this trim.
+
 ## Final launch classification
 
 **READY_FOR_LAUNCH_LOCKED**
