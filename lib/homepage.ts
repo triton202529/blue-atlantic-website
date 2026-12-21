@@ -1,11 +1,12 @@
 import type { CompanyAccent } from "@/lib/card-themes";
+import { tropicartWebsiteUrl } from "@/lib/site";
 
 export const homeHeroCopy = {
   eyebrow: "Blue Atlantic",
   headline:
     "Building modern enterprise infrastructure for the Caribbean and beyond.",
   supportingCopy:
-    "Blue Atlantic is a Caribbean-born enterprise group building technology, financial infrastructure, workforce platforms, and intelligence systems. We develop practical products with disciplined execution and regional understanding.",
+    "Blue Atlantic is a Caribbean-born enterprise group building technology, financial infrastructure, digital commerce, workforce platforms, and intelligent systems. We develop practical products with disciplined execution and regional understanding.",
   primaryCta: { label: "Explore our platforms", href: "/companies" },
   secondaryCta: { label: "Start a conversation", href: "/contact" },
 } as const;
@@ -21,8 +22,17 @@ export const homeBuildAreas = [
     icon: "wallet" as const,
   },
   {
-    id: "workforce-technology",
-    title: "Workforce technology",
+    id: "digital-commerce",
+    title: "Digital commerce",
+    description:
+      "A Caribbean-focused marketplace designed to connect shoppers, retailers, and independent businesses.",
+    href: "/companies#tropicart",
+    featured: false,
+    icon: "commerce" as const,
+  },
+  {
+    id: "recruitment-technology",
+    title: "Recruitment technology",
     description:
       "Hiring and labor systems that connect employers, job seekers, and regional opportunity.",
     href: "/companies#elitehire-solutions",
@@ -30,22 +40,22 @@ export const homeBuildAreas = [
     icon: "workforce" as const,
   },
   {
-    id: "intelligence-systems",
-    title: "Proprietary intelligence",
+    id: "intelligent-systems",
+    title: "Artificial intelligence and intelligent systems",
     description:
-      "Decision-support tools for research, evaluation, oversight, and operational clarity.",
-    href: "/companies#triton",
+      "Research and decision-support systems developed within Blue Atlantic Technologies and Triton Labs.",
+    href: "/technology",
     featured: false,
     icon: "intelligence" as const,
   },
   {
-    id: "enterprise-infrastructure",
-    title: "Enterprise infrastructure",
+    id: "productivity-applications",
+    title: "Productivity applications",
     description:
-      "Shared foundations, product architecture, and governance-aware systems for durable growth.",
-    href: "/technology",
+      "Applications in development that help people capture conversations and turn them into searchable knowledge.",
+    href: "/companies#talkledger",
     featured: false,
-    icon: "infrastructure" as const,
+    icon: "productivity" as const,
   },
 ] as const;
 
@@ -92,6 +102,20 @@ export const homePlatforms: HomePlatform[] = [
     href: "/companies#tropicash",
   },
   {
+    id: "tropicart",
+    name: "Tropicart",
+    category: "E-commerce and Digital Commerce",
+    description:
+      "A Caribbean-focused e-commerce marketplace designed to connect shoppers, retailers, distributors, and independent businesses.",
+    status: "Coming soon",
+    accent: "commerce",
+    href: "/companies#tropicart",
+    externalLink: {
+      label: "Visit Website",
+      href: tropicartWebsiteUrl,
+    },
+  },
+  {
     id: "elitehire-solutions",
     name: "EliteHire Solutions / EliteHire Pro",
     category: "Workforce technology",
@@ -108,9 +132,9 @@ export const homePlatforms: HomePlatform[] = [
   {
     id: "triton",
     name: "TRITON",
-    category: "Proprietary internal intelligence",
+    category: "Intelligence & research",
     description:
-      "Proprietary internal intelligence platform for disciplined analysis, decision support, research, and operational oversight.",
+      "An intelligent trading and market research system developed within Triton Labs. A research and development initiative, not a commercial product.",
     status: "Internal system",
     accent: "intelligence",
     href: "/companies#triton",
@@ -129,6 +153,16 @@ export const homePlatforms: HomePlatform[] = [
       href: "https://sentinel-xi-seven.vercel.app/",
     },
   },
+  {
+    id: "talkledger",
+    name: "Talkledger",
+    category: "Productivity and Intelligent Applications",
+    description:
+      "An intelligent voice recording and transcription application for conversations, interviews, meetings, and personal notes.",
+    status: "Coming soon",
+    accent: "productivity",
+    href: "/companies#talkledger",
+  },
 ];
 
 export const homeAudiencePaths = [
@@ -143,7 +177,7 @@ export const homeAudiencePaths = [
   {
     title: "Explore our platforms",
     description:
-      "See Tropicash, EliteHire Pro, TRITON, Sentinel, and how the ecosystem is structured.",
+      "See Tropicash, Tropicart, EliteHire Pro, TRITON, Sentinel, Talkledger, and how the ecosystem is structured.",
     href: "/companies",
     cta: "View platforms",
     icon: "platforms" as const,

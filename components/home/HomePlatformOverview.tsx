@@ -1,6 +1,6 @@
-import Image from "next/image";
 import Button from "@/components/Button";
 import ContentSection from "@/components/ContentSection";
+import PlatformLogoGraphic from "@/components/PlatformLogoGraphic";
 import SectionHeader from "@/components/SectionHeader";
 import { homePlatforms } from "@/lib/homepage";
 import {
@@ -42,7 +42,7 @@ export default function HomePlatformOverview() {
       <SectionHeader
         label="Platforms"
         title="Platform ecosystem"
-        description="Blue Atlantic develops and governs a focused portfolio of proprietary platforms. Each product serves a distinct role within the broader enterprise group."
+        description="Blue Atlantic develops a focused portfolio of platforms and systems across finance, commerce, workforce, intelligence, and productivity. Each serves a distinct role within the broader enterprise group, and availability varies by platform."
       />
 
       <div className="ba-ecosystem-shell mb-5 p-5 md:mb-6 md:p-7">
@@ -81,21 +81,22 @@ export default function HomePlatformOverview() {
                         : "bg-brand-soft"
                     }`}
                   >
-                    {logo ? (
-                      <Image
-                        src={logo.src}
-                        alt={logo.alt}
-                        width={size.width}
-                        height={size.height}
-                        className={`ba-selector-logo ba-selector-logo--${platform.id}`}
-                      />
-                    ) : null}
+                    <PlatformLogoGraphic
+                      companyId={platform.id}
+                      context="tile"
+                      imageWidth={size.width}
+                      imageHeight={size.height}
+                      imageClassName={`ba-selector-logo ba-selector-logo--${platform.id}`}
+                    />
                   </span>
                   <span className="ba-platform-overview-name">
                     {overviewLabel(platform.name)}
                   </span>
                   <span className="ba-platform-overview-category">
                     {platform.category}
+                  </span>
+                  <span className="ba-platform-overview-status">
+                    {platform.status}
                   </span>
                 </li>
               );
@@ -104,9 +105,12 @@ export default function HomePlatformOverview() {
         </div>
       </div>
 
-      <div>
+      <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <Button href="/companies" variant="primary">
           Explore all platforms
+        </Button>
+        <Button href="/technology" variant="secondary">
+          Explore technology
         </Button>
       </div>
     </ContentSection>

@@ -8,15 +8,16 @@ export interface CompanyStructureRow {
   role: string;
   position: string;
   status: PlatformAvailabilityKind;
-  logoSrc: string;
-  logoAlt: string;
+  /** Omitted when no approved logo asset exists (text-only presentation). */
+  logoSrc?: string;
+  logoAlt?: string;
   isSeal?: boolean;
 }
 
 const ecosystemBase = "/brand/ecosystem";
 
 export const companyStructureIntro =
-  "Blue Atlantic operates as the enterprise group behind a portfolio of platforms, systems, and future initiatives developed with shared standards, disciplined execution, and long-term institutional purpose.";
+  "Blue Atlantic operates as the enterprise group behind a portfolio of platforms, systems, and future initiatives developed with shared standards, disciplined execution, and long-term institutional purpose. Availability varies by platform.";
 
 export const companyStructureRows: CompanyStructureRow[] = [
   {
@@ -41,6 +42,16 @@ export const companyStructureRows: CompanyStructureRow[] = [
     logoAlt: "Tropicash logo",
   },
   {
+    id: "tropicart",
+    name: "Tropicart",
+    area: "E-commerce and digital commerce",
+    role: "Caribbean-focused e-commerce marketplace designed to connect shoppers, retailers, distributors, and independent businesses through a unified digital platform.",
+    position: "Platform",
+    status: "coming-soon",
+    logoSrc: `${ecosystemBase}/tropicart-emblem.webp`,
+    logoAlt: "Tropicart emblem",
+  },
+  {
     id: "elitehire-solutions",
     name: "EliteHire Solutions / EliteHire Pro",
     area: "Workforce technology",
@@ -53,8 +64,8 @@ export const companyStructureRows: CompanyStructureRow[] = [
   {
     id: "triton",
     name: "TRITON",
-    area: "Proprietary artificial intelligence",
-    role: "Blue Atlantic’s proprietary artificial intelligence platform for market research, decision support, governance, operational oversight, and disciplined analysis.",
+    area: "Intelligence and research",
+    role: "Intelligent trading and market research system developed within Triton Labs, the research and development division of Blue Atlantic Technologies. A research and development initiative, not a commercial product.",
     position: "Intelligence system",
     status: "intelligence-system",
     logoSrc: `${ecosystemBase}/triton-logo.png`,
@@ -70,18 +81,33 @@ export const companyStructureRows: CompanyStructureRow[] = [
     logoSrc: `${ecosystemBase}/sentinel-logo.png`,
     logoAlt: "Sentinel logo",
   },
+  {
+    id: "talkledger",
+    name: "Talkledger",
+    area: "Productivity and intelligent applications",
+    role: "Intelligent voice recording and transcription application designed to help individuals capture conversations, interviews, meetings, and personal notes.",
+    position: "Application",
+    status: "coming-soon",
+  },
 ];
 
 export const companyStructurePreviewColumns = [
   {
     title: "Blue Atlantic",
     description: "Core company and enterprise technology group.",
-    items: ["Blue Atlantic"],
+    items: ["Blue Atlantic Inc.", "Blue Atlantic Technologies", "Triton Labs"],
   },
   {
     title: "Platforms and systems",
-    description: "Operating platforms and systems within the Blue Atlantic ecosystem.",
-    items: ["Tropicash", "EliteHire Solutions / EliteHire Pro", "TRITON", "Sentinel"],
+    description: "Platforms and systems within the Blue Atlantic ecosystem.",
+    items: [
+      "Tropicash",
+      "Tropicart",
+      "EliteHire Solutions / EliteHire Pro",
+      "TRITON",
+      "Sentinel",
+      "Talkledger",
+    ],
   },
   {
     title: "Technology capability",

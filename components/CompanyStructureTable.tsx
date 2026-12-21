@@ -9,11 +9,21 @@ import {
 function StructureTableLogo({ row }: { row: CompanyStructureRow }) {
   const maxHeight = row.isSeal ? 32 : 28;
 
+  if (!row.logoSrc) {
+    // No approved logo asset: keep column alignment without inventing a mark.
+    return (
+      <div
+        aria-hidden="true"
+        className="structure-table-logo-cell flex w-10 shrink-0"
+      />
+    );
+  }
+
   return (
     <div className="structure-table-logo-cell flex w-10 shrink-0 items-center justify-center">
       <Image
         src={row.logoSrc}
-        alt={row.logoAlt}
+        alt={row.logoAlt ?? ""}
         width={40}
         height={maxHeight}
         className="structure-table-logo object-contain object-center"

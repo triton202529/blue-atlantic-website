@@ -2,14 +2,49 @@ import type { Metadata } from "next";
 import Button from "@/components/Button";
 import Card from "@/components/Card";
 import ContentSection from "@/components/ContentSection";
+import DivisionCard from "@/components/DivisionCard";
 import HeroSection from "@/components/HeroSection";
+import OrganizationDiagram from "@/components/OrganizationDiagram";
+import SectionHeader from "@/components/SectionHeader";
+import TritonLabsPanel from "@/components/TritonLabsPanel";
 import { whyAccentClasses } from "@/lib/card-themes";
+import { blueAtlanticTechnologies } from "@/lib/divisions";
+import { buildPageMetadata } from "@/lib/page-metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "Technology",
   description:
-    "Blue Atlantic builds technology platforms, automated workflows, and enterprise software for its own ecosystem and for businesses, institutions, and partners that need practical systems for real operational problems.",
-};
+    "Blue Atlantic Technologies is the technology division of Blue Atlantic Inc., developing intelligent systems, digital platforms, and software infrastructure. Triton Labs is its dedicated research and development division.",
+  path: "/technology",
+});
+
+const connectionPoints = [
+  {
+    title: "Technology development",
+    description:
+      "Software engineering and platform development across the Blue Atlantic portfolio, led by Blue Atlantic Technologies.",
+  },
+  {
+    title: "Research and innovation",
+    description:
+      "Triton Labs explores advanced computational methods, data analysis, and automation within Blue Atlantic Technologies.",
+  },
+  {
+    title: "Intelligent systems",
+    description:
+      "Artificial intelligence and machine learning applied to decision support, market research, and intelligent applications.",
+  },
+  {
+    title: "Digital platforms",
+    description:
+      "Platforms such as Tropicash, Tropicart, EliteHire Pro, Sentinel, and Talkledger, each at its own stage of availability.",
+  },
+  {
+    title: "TRITON",
+    description:
+      "A core research and development initiative within Triton Labs: an intelligent trading and market research system that remains distinct from the division itself.",
+  },
+] as const;
 
 const buildCapabilities = [
   {
@@ -69,8 +104,8 @@ export default function TechnologyPage() {
         compact
         wide
         eyebrow="Technology"
-        headline="Technology and product development"
-        supportingCopy="Blue Atlantic builds technology platforms, automated workflows, internal systems, dashboards, and product infrastructure for serious operations. Our work supports Blue Atlantic initiatives and can also support businesses, institutions, and partners that need reliable systems built around real operational problems."
+        headline="Blue Atlantic Technologies"
+        supportingCopy="Building Technology for a Connected Future. Blue Atlantic Technologies is the technology division of Blue Atlantic Inc., developing intelligent systems, digital platforms, and software infrastructure. Its work supports Blue Atlantic initiatives and can also support businesses, institutions, and partners that need reliable systems built around real operational problems."
         backgroundImage={{
           src: "/images/technology/technology-caribbean-hero.webp",
           sizes: "100vw",
@@ -78,6 +113,71 @@ export default function TechnologyPage() {
         }}
       />
       <div className="technology-page-surface">
+        <ContentSection
+          surface="soft"
+          dense
+          className="!bg-transparent"
+          containerClassName="!max-w-[88rem] !pt-10 !pb-6 md:!pt-12 md:!pb-8 lg:!pt-14 lg:!pb-8"
+        >
+          <SectionHeader
+            label="Technology division"
+            title="The technology division of Blue Atlantic"
+            description="Blue Atlantic Technologies develops the technology behind Blue Atlantic's platforms and supports the company's research and development work through Triton Labs."
+            className="!mb-8 md:!mb-10"
+          />
+          <div className="grid items-stretch gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-8">
+            <DivisionCard
+              division={blueAtlanticTechnologies}
+              variant="detail"
+              headingLevel="h3"
+            />
+            <OrganizationDiagram />
+          </div>
+        </ContentSection>
+        <ContentSection
+          surface="white"
+          dense
+          className="!bg-white/70"
+          containerClassName="!max-w-[88rem] !pt-8 !pb-8 md:!pt-10 md:!pb-10 lg:!pt-10 lg:!pb-10"
+        >
+          <TritonLabsPanel />
+        </ContentSection>
+        <ContentSection
+          surface="soft"
+          dense
+          className="!bg-[rgba(244,247,251,0.78)]"
+          containerClassName="!max-w-[88rem] !pt-10 !pb-10 md:!pt-12 md:!pb-12 lg:!pt-12 lg:!pb-12"
+        >
+          <div className="mb-7 max-w-4xl md:mb-8">
+            <p className="section-label mb-3 text-brand-atlantic">Connections</p>
+            <h2 className="text-2xl font-semibold tracking-tight text-brand-navy md:text-3xl">
+              From research to platforms
+            </h2>
+            <p className="mt-4 text-base leading-relaxed text-brand-muted md:text-lg">
+              Technology development, research, intelligent systems, and digital
+              platforms work together across Blue Atlantic, each with its own
+              role and level of maturity.
+            </p>
+          </div>
+          <div className="grid gap-5 md:grid-cols-2 md:gap-6">
+            {connectionPoints.map((point, index) => (
+              <Card
+                key={point.title}
+                hover
+                className={`${whyAccentClasses[index % whyAccentClasses.length]} !p-6 md:!p-7 ${
+                  index === connectionPoints.length - 1 ? "md:col-span-2" : ""
+                }`}
+              >
+                <h3 className="text-base font-semibold text-brand-navy">
+                  {point.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-brand-muted">
+                  {point.description}
+                </p>
+              </Card>
+            ))}
+          </div>
+        </ContentSection>
         <ContentSection
           surface="soft"
           dense
@@ -92,7 +192,8 @@ export default function TechnologyPage() {
               </h2>
               <p className="mt-4 text-base leading-relaxed text-brand-muted md:text-lg">
                 Our technology work supports platforms such as Tropicash,
-                EliteHire Pro, TRITON, and Sentinel. The same product discipline
+                Tropicart, EliteHire Pro, Sentinel, and Talkledger, alongside
+                research initiatives such as TRITON. The same product discipline
                 can support organizations that need automated workflows, custom
                 tools, clearer processes, stronger oversight, and maintainable
                 systems built for real operational use.

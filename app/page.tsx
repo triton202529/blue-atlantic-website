@@ -1,5 +1,6 @@
 import CorporateBrandPanel from "@/components/CorporateBrandPanel";
 import HeroSection from "@/components/HeroSection";
+import HomeDivisions from "@/components/home/HomeDivisions";
 import HomeFinalCta from "@/components/home/HomeFinalCta";
 import HomePlatformOverview from "@/components/home/HomePlatformOverview";
 import HomeWhatWeBuild from "@/components/home/HomeWhatWeBuild";
@@ -22,6 +23,7 @@ export default function HomePage() {
         }}
       />
       <HomeWhatWeBuild />
+      <HomeDivisions />
       <HomePlatformOverview />
       <HomeWhyBlueAtlantic />
       <HomeFinalCta />

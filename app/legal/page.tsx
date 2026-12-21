@@ -24,7 +24,7 @@ const legalSections = [
   {
     title: "Platform and product information",
     content:
-      "Descriptions of Tropicash, EliteHire Pro, TRITON, Sentinel, and other Blue Atlantic Inc. initiatives are provided to explain the Blue Atlantic ecosystem and development direction. Individual platforms may operate under their own terms, policies, and service agreements when launched or made publicly available.",
+      "Descriptions of Tropicash, Tropicart, EliteHire Pro, TRITON, Sentinel, Talkledger, and other Blue Atlantic Inc. initiatives, and of the Blue Atlantic Technologies and Triton Labs divisions, are provided to explain the Blue Atlantic ecosystem and development direction. Platforms described as in development, Coming Soon, or research and development are not commercially available. Individual platforms may operate under their own terms, policies, and service agreements when launched or made publicly available.",
   },
   {
     title: "Future services and approvals",

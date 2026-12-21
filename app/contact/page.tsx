@@ -28,7 +28,7 @@ const contactCategories = [
   {
     title: "Platform inquiries",
     description:
-      "For questions about Tropicash, EliteHire Pro, TRITON, Sentinel, or other platforms within the Blue Atlantic ecosystem.",
+      "For questions about Tropicash, Tropicart, EliteHire Pro, TRITON, Sentinel, Talkledger, or other platforms within the Blue Atlantic ecosystem.",
   },
   {
     title: "Technology systems and automation",

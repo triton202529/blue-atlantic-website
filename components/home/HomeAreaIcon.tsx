@@ -12,6 +12,9 @@ export type HomeIconName =
   | "region"
   | "discipline"
   | "institution"
+  | "commerce"
+  | "productivity"
+  | "research"
   | "arrow";
 
 type HomeIconSize = "sm" | "md" | "lg";
@@ -177,6 +180,47 @@ export default function HomeAreaIcon({
           <path d="M14 10V18.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
           <path d="M18 10V18.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
           <path d="M4.5 18.5H19.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+        </svg>
+      );
+    case "commerce":
+      return (
+        <svg {...common}>
+          <path
+            d="M3.5 5H5.8L7.7 14.2H17.6L19.2 8H6.6"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <circle cx="9.5" cy="18" r="1.4" stroke="currentColor" strokeWidth="1.5" />
+          <circle cx="16.5" cy="18" r="1.4" stroke="currentColor" strokeWidth="1.5" />
+        </svg>
+      );
+    case "productivity":
+      return (
+        <svg {...common}>
+          <rect x="9" y="3.5" width="6" height="10" rx="3" stroke="currentColor" strokeWidth="1.5" />
+          <path
+            d="M6 11.5C6 14.8 8.7 17 12 17C15.3 17 18 14.8 18 11.5"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+          />
+          <path d="M12 17V20.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+        </svg>
+      );
+    case "research":
+      return (
+        <svg {...common}>
+          <path d="M9.5 4H14.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
+          <path
+            d="M10.5 4V9.5L5.5 18C5 18.9 5.6 20 6.7 20H17.3C18.4 20 19 18.9 18.5 18L13.5 9.5V4"
+            stroke="currentColor"
+            strokeWidth="1.5"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          />
+          <path d="M8.2 14.5H15.8" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" />
         </svg>
       );
     case "arrow":

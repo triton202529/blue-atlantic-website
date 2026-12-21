@@ -27,6 +27,10 @@ interface CompanyCardProps {
   id?: string;
   accent?: CompanyAccent;
   externalLink?: ExternalLink;
+  relationship?: string;
+  availabilityNote?: string;
+  highlightsLabel?: string;
+  highlights?: readonly string[];
   compact?: boolean;
 }
 
@@ -39,6 +43,10 @@ export default function CompanyCard({
   id,
   accent = "fintech",
   externalLink,
+  relationship,
+  availabilityNote,
+  highlightsLabel,
+  highlights,
   compact = false,
 }: CompanyCardProps) {
   const accentClass = companyAccentClasses[accent];
@@ -88,6 +96,39 @@ export default function CompanyCard({
       >
         {description}
       </p>
+      {relationship && (
+        <p className="ba-platform-relationship mt-3 border-l-2 border-brand-atlantic/40 pl-3 text-xs font-medium leading-relaxed text-brand-navy/80">
+          {relationship}
+        </p>
+      )}
+      {highlights && highlights.length > 0 && (
+        <div className="mt-4 border-t border-brand-border/60 pt-3.5">
+          {highlightsLabel && (
+            <p className="text-xs font-semibold uppercase tracking-wide text-brand-navy/70">
+              {highlightsLabel}
+            </p>
+          )}
+          <ul className="mt-2.5 grid gap-x-5 gap-y-1.5 sm:grid-cols-2">
+            {highlights.map((item) => (
+              <li
+                key={item}
+                className="flex items-start gap-2 text-xs leading-snug text-brand-navy/85"
+              >
+                <span
+                  aria-hidden="true"
+                  className="mt-[0.4rem] h-1.5 w-1.5 shrink-0 rounded-full bg-brand-atlantic/70"
+                />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      {availabilityNote && (
+        <p className="ba-platform-availability-note mt-4 text-xs leading-relaxed text-brand-muted">
+          {availabilityNote}
+        </p>
+      )}
       {showActions && (
         <div className="ba-platform-card-actions mt-4">
           {href && (

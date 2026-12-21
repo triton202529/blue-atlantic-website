@@ -5,12 +5,14 @@ import ContentSection from "@/components/ContentSection";
 import HeroSection from "@/components/HeroSection";
 import Card from "@/components/Card";
 import { whyAccentClasses } from "@/lib/card-themes";
+import { buildPageMetadata } from "@/lib/page-metadata";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
   title: "About",
   description:
-    "Learn about Blue Atlantic, a Caribbean-born enterprise and technology group building proprietary platforms, operational infrastructure, automation capability, and long-term institutional development.",
-};
+    "Learn about Blue Atlantic Inc., a Caribbean-born enterprise and technology group building platforms across financial technology, digital commerce, workforce systems, and intelligent applications, supported by technology research and development.",
+  path: "/about",
+});
 
 const sections = [
   {
@@ -21,7 +23,7 @@ const sections = [
   {
     title: "What we build",
     content:
-      "We build systems across financial technology, workforce infrastructure, proprietary intelligence tools, automation, dashboards, and enterprise operations.",
+      "We build systems across financial technology, digital commerce, workforce infrastructure, intelligent applications, automation, dashboards, and enterprise operations.",
   },
   {
     title: "Why the Caribbean",
@@ -33,6 +35,16 @@ const sections = [
     content:
       "Blue Atlantic is not built around short-term hype. The company is developing a portfolio of platforms, systems, and operating capabilities with shared standards, disciplined execution, and long-term institutional purpose.",
   },
+  {
+    title: "Technology and research",
+    content:
+      "Blue Atlantic Technologies is the company's technology division, and Triton Labs is its dedicated research and development division, exploring quantitative research, artificial intelligence, and intelligent decision-making systems.",
+  },
+  {
+    title: "Today and tomorrow",
+    content:
+      "EliteHire Pro and Sentinel are publicly available today. Tropicash, Tropicart, and Talkledger are in development or Coming Soon, and TRITON is a research and development initiative. Longer-term ambitions describe direction, not current services.",
+  },
 ];
 
 export default function AboutPage() {
@@ -43,7 +55,7 @@ export default function AboutPage() {
         wide
         eyebrow="About"
         headline="About Blue Atlantic"
-        supportingCopy="Blue Atlantic is a Caribbean-born enterprise and technology group building the systems, platforms, and operational infrastructure needed for modern regional business. The company develops proprietary platforms while also building disciplined technology capabilities around automation, financial infrastructure, workforce systems, proprietary intelligence tools, and long-term institutional development."
+        supportingCopy="Blue Atlantic Inc. is a Caribbean-born enterprise and technology group building the systems, platforms, and operational infrastructure needed for modern regional business. The company develops proprietary platforms across financial technology, digital commerce, workforce systems, and intelligent applications, supported by technology research and development and long-term institutional development."
         backgroundImage={{
           src: "/images/about/about-caribbean-hero.webp",
           sizes: "100vw",

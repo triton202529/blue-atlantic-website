@@ -2,11 +2,11 @@ import BrandSeal from "@/components/BrandSeal";
 
 const capabilities = [
   "Proprietary platforms",
-  "Automation systems",
+  "Digital commerce",
   "Financial infrastructure",
   "Workforce systems",
-  "Proprietary intelligence",
-  "Regional institutional development",
+  "Intelligent applications",
+  "Technology research and development",
 ] as const;
 
 interface AboutBrandArchitectureProps {
@@ -60,9 +60,9 @@ export default function AboutBrandArchitecture({
               Blue Atlantic is focused on building practical systems that
               support regional enterprise growth, stronger operations, and
               long-term institutional development. Our work connects proprietary
-              platforms, product discipline, automation capability, and
-              Caribbean-first execution into one disciplined enterprise
-              structure.
+              platforms, product discipline, automation capability, technology
+              research, and Caribbean-first execution into one disciplined
+              enterprise structure.
             </p>
           </div>
           <ul className="mt-7 grid gap-3 sm:grid-cols-2 md:pl-8">

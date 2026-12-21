@@ -2,7 +2,9 @@ export type CompanyAccent =
   | "fintech"
   | "workforce"
   | "intelligence"
-  | "oversight";
+  | "oversight"
+  | "commerce"
+  | "productivity";
 
 export type PillarAccent = "pillar-1" | "pillar-2" | "pillar-3" | "pillar-4";
 
@@ -11,6 +13,8 @@ export const companyAccentClasses: Record<CompanyAccent, string> = {
   workforce: "card-accent-workforce",
   intelligence: "card-accent-intelligence",
   oversight: "card-accent-oversight",
+  commerce: "card-accent-commerce",
+  productivity: "card-accent-productivity",
 };
 
 export const pillarAccentClasses: Record<PillarAccent, string> = {
@@ -48,4 +52,8 @@ export const categoryVisualClasses: Record<CompanyAccent, string> = {
     "category-visual-intelligence bg-gradient-to-r from-[#2a6cb8]/22 via-[#2a6cb8]/10 to-transparent",
   oversight:
     "category-visual-oversight bg-gradient-to-r from-[#4a6278]/22 via-[#4a6278]/10 to-transparent",
+  commerce:
+    "category-visual-commerce bg-gradient-to-r from-[#0b6b45]/20 via-[#0b6b45]/8 to-transparent",
+  productivity:
+    "category-visual-productivity bg-gradient-to-r from-[#3d5a80]/22 via-[#3d5a80]/10 to-transparent",
 };

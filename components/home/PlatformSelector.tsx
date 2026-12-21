@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
+import PlatformLogoGraphic from "@/components/PlatformLogoGraphic";
 import {
   useEffect,
   useId,
@@ -164,15 +164,13 @@ export default function PlatformSelector({
                     : "bg-brand-soft"
                 }`}
               >
-                {itemLogo ? (
-                  <Image
-                    src={itemLogo.src}
-                    alt={itemLogo.alt}
-                    width={tileSize.width}
-                    height={tileSize.height}
-                    className={`ba-selector-logo ba-selector-logo--${item.id}`}
-                  />
-                ) : null}
+                <PlatformLogoGraphic
+                  companyId={item.id}
+                  context="tile"
+                  imageWidth={tileSize.width}
+                  imageHeight={tileSize.height}
+                  imageClassName={`ba-selector-logo ba-selector-logo--${item.id}`}
+                />
               </span>
               <span className="ba-platform-selector-label">
                 {tabLabel(item.name)}
@@ -198,15 +196,13 @@ export default function PlatformSelector({
             logo ? ecosystemLogoTreatmentClasses[logo.treatment] : "bg-brand-soft"
           }`}
         >
-          {logo ? (
-            <Image
-              src={logo.src}
-              alt={logo.alt}
-              width={featureLogoSize.width}
-              height={featureLogoSize.height}
-              className={`ba-feature-logo ba-feature-logo--${platform.id}`}
-            />
-          ) : null}
+          <PlatformLogoGraphic
+            companyId={platform.id}
+            context="feature"
+            imageWidth={featureLogoSize.width}
+            imageHeight={featureLogoSize.height}
+            imageClassName={`ba-feature-logo ba-feature-logo--${platform.id}`}
+          />
         </div>
 
         <div className="ba-platform-feature-copy">

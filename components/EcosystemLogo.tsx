@@ -1,4 +1,4 @@
-import Image from "next/image";
+import PlatformLogoGraphic from "@/components/PlatformLogoGraphic";
 import {
   ecosystemLogoTreatmentClasses,
   getEcosystemLogo,
@@ -21,26 +21,21 @@ export default function EcosystemLogo({
 }: EcosystemLogoProps) {
   const config = getEcosystemLogo(companyId);
 
-  if (!config) {
+  if (!config || !companyId) {
     return null;
   }
 
-  const logoToneClass = companyId
-    ? `ecosystem-logo-image--${companyId}`
-    : "";
-  const cellToneClass = companyId
-    ? `ecosystem-logo-cell--${companyId}`
-    : "";
+  const logoToneClass = `ecosystem-logo-image--${companyId}`;
+  const cellToneClass = `ecosystem-logo-cell--${companyId}`;
+  const isImage = config.kind === "image";
 
   const image = (
-    <Image
-      src={config.src}
-      alt={config.alt}
-      width={config.size.maxWidth}
-      height={config.size.maxHeight}
+    <PlatformLogoGraphic
+      companyId={companyId}
+      context={variant === "card" ? "card" : "tile"}
       priority={priority}
-      className={`ecosystem-logo-image object-contain object-center ${logoToneClass}`.trim()}
-      style={{
+      imageClassName={`ecosystem-logo-image object-contain object-center ${logoToneClass}`.trim()}
+      imageStyle={{
         maxWidth: config.size.maxWidth,
         maxHeight: config.size.maxHeight,
       }}
@@ -50,7 +45,9 @@ export default function EcosystemLogo({
   if (variant === "card") {
     return (
       <div
-        className={`ecosystem-logo-cell-card flex items-center justify-center ${cellToneClass} ${className}`.trim()}
+        className={`ecosystem-logo-cell-card ${
+          isImage ? "" : "ecosystem-logo-cell-card--custom"
+        } flex items-center justify-center ${cellToneClass} ${className}`.trim()}
       >
         {image}
       </div>

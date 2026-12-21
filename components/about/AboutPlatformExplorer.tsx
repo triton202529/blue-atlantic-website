@@ -14,7 +14,7 @@ export default function AboutPlatformExplorer() {
       <SectionHeader
         label="Platforms"
         title="Explore our platforms"
-        description="Explore each platform to see how it contributes to Blue Atlantic's broader enterprise strategy and long-term institutional vision."
+        description="Explore each platform to see how it contributes to Blue Atlantic's broader enterprise strategy and long-term institutional vision. Availability varies by platform."
       />
 
       <div className="ba-about-platform-shell mb-5 p-5 md:mb-6 md:p-7">
@@ -36,9 +36,12 @@ export default function AboutPlatformExplorer() {
         </div>
       </div>
 
-      <div>
+      <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
         <Button href="/companies" variant="primary">
           View all platforms
+        </Button>
+        <Button href="/technology" variant="secondary">
+          Explore technology
         </Button>
       </div>
     </ContentSection>
