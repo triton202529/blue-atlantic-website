@@ -8,83 +8,82 @@
  *
  * The divisions are not separately incorporated companies, and TRITON is a
  * system rather than a corporate entity.
+ *
+ * Owner-confirmed for BA-WEB-02B: Blue Atlantic Technologies builds systems for
+ * external clients, and Triton Labs accepts inquiries about experimental and
+ * research projects.
  */
 
-export const technologyFocusAreas = [
+/** Commercial software and systems development offered to clients. */
+export const commercialCapabilities = [
   {
-    title: "Software engineering",
-    description: "Designing, building and maintaining the software behind each platform.",
+    title: "Custom software",
+    description: "Purpose-built business applications and internal tools.",
   },
   {
-    title: "Platform development",
-    description: "Turning defined problems into products people and businesses can use.",
-  },
-  {
-    title: "Digital infrastructure",
-    description: "The technical foundations that platforms and internal systems run on.",
-  },
-  {
-    title: "Intelligent systems",
-    description: "Software that supports decisions, review and everyday workflows.",
-  },
-  {
-    title: "Artificial intelligence and machine learning",
-    description: "Applied where it improves a product or a research question.",
-  },
-  {
-    title: "Research and innovation",
-    description: "Structured experimentation, led through Triton Labs.",
-  },
-] as const;
-
-export const systemTypes = [
-  {
-    title: "Workflow automation systems",
-    description:
-      "Approvals, task routing, records, notifications and internal administration.",
+    title: "Web and mobile applications",
+    description: "Customer-facing websites, applications and portals.",
   },
   {
     title: "Business operations systems",
     description:
-      "Tools for teams, records, internal processes and day-to-day management.",
+      "Management software, operational records, inventory workflows and organizational processes.",
   },
   {
-    title: "Product platforms",
+    title: "Workflow automation",
     description:
-      "Portals, marketplaces and user-facing systems built from concept through deployment.",
+      "Approvals, notifications, repetitive processes, task routing and reporting.",
   },
   {
-    title: "Admin and control dashboards",
-    description: "Centralized views for reporting, user management and oversight.",
+    title: "Digital product development",
+    description:
+      "Marketplaces, digital platforms, customer portals and complete software products.",
   },
   {
-    title: "Financial operations tools",
-    description: "Systems for tracking business finances, records and controls.",
+    title: "Enterprise dashboards",
+    description:
+      "Administrative controls, monitoring, reporting and operational visibility.",
   },
   {
-    title: "Intelligence and reporting systems",
-    description: "Structured reporting, decision support and data visibility.",
+    title: "Financial operations software",
+    description: "Financial records, reporting, monitoring and business oversight tools.",
+  },
+  {
+    title: "System integration",
+    description: "APIs, application connectivity and integrated workflows.",
   },
 ] as const;
 
-export const researchAreas = [
-  "Quantitative financial research",
+export const developmentProcess = [
+  { title: "Understand", description: "Understand the client\u2019s requirements." },
+  { title: "Design", description: "Design the appropriate solution." },
+  { title: "Develop", description: "Develop and validate the system." },
+  {
+    title: "Deploy",
+    description: "Deploy and agree on ongoing support requirements.",
+  },
+] as const;
+
+/** Research and experimental development undertaken by Triton Labs. */
+export const researchCapabilities = [
+  "Experimental software and system development",
+  "Artificial intelligence",
   "Machine learning",
-  "Predictive modeling",
-  "Market intelligence",
+  "Predictive analytics and modeling",
+  "Computational research",
   "Intelligent automation",
   "Data engineering",
+  "Advanced algorithm development",
   "Decision-support systems",
-  "Computational research",
+  "Proof-of-concept development",
+  "Emerging technology exploration",
+  "Applied research and research partnerships",
 ] as const;
 
-export const triton = {
-  name: "TRITON",
-  record: [
-    { term: "Designation", detail: "Internal research and intelligence system" },
-    { term: "Developed by", detail: "Triton Labs" },
-    { term: "Division of", detail: "Blue Atlantic Technologies" },
-    { term: "Status", detail: "Research & Development" },
-    { term: "Availability", detail: "Not commercially available" },
-  ],
-} as const;
+export const tritonDisclosures = [
+  "Internal research and intelligence system",
+  "Developed through Triton Labs",
+  "Not commercially available",
+  "No public trading access",
+  "Not an investment, brokerage or advisory service",
+] as const;

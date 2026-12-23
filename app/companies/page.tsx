@@ -1,50 +1,47 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import PageIntro from "@/components/PageIntro";
 import PlatformLogo from "@/components/PlatformLogo";
 import StatusLabel from "@/components/StatusLabel";
+import { inquiryHref, technologyProjectHref } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
-import { getPlatform, type Platform, type PlatformId } from "@/lib/platforms";
-import { contactHref } from "@/lib/site";
+import { getPlatform, type Platform } from "@/lib/platforms";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Platforms",
   description:
-    "The Blue Atlantic platform portfolio: EliteHire Pro and Sentinel are available now; Tropicash, Tropicart and Talkledger are in development; TRITON is an internal research system.",
+    "Blue Atlantic\u2019s own platforms: EliteHire Pro and Sentinel are available now; Tropicash, Tropicart and Talkledger are in development; TRITON is an internal research system.",
   path: "/companies",
 });
 
-function Profile({ platform }: { platform: Platform }) {
+function Product({ platform }: { platform: Platform }) {
   return (
-    <article id={platform.id} className="profile" aria-labelledby={`${platform.id}-name`}>
-      <div className="profile__logo">
+    <article
+      id={platform.id}
+      className={`product product--${platform.status}`}
+      aria-labelledby={`${platform.id}-name`}
+    >
+      <div className="product__logo">
         <PlatformLogo id={platform.id} />
       </div>
-      <div>
+      <div className="product__body">
         <StatusLabel status={platform.status} />
-        <h3 id={`${platform.id}-name`} className="h-section mt-3">
+        <h3 id={`${platform.id}-name`} className="product__name">
           {platform.name}
         </h3>
-        <p className="profile__category">{platform.category}</p>
-        <p className="profile__body">{platform.description}</p>
+        <p className="product__category">{platform.category}</p>
+        <p className="product__summary">{platform.summary}</p>
 
-        {platform.highlights ? (
-          <>
-            <h4 className="mt-6 font-semibold">Designed to support</h4>
-            <ul className="rows plain-list--columns mt-3">
-              {platform.highlights.map((item) => (
-                <li key={item} className="py-2 text-[0.9375rem]">
-                  {item}
-                </li>
-              ))}
-            </ul>
-          </>
-        ) : null}
+        <h4>{platform.status === "development" ? "Planned capabilities" : "Capabilities"}</h4>
+        <ul className="ticks">
+          {platform.capabilities.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
 
-        {platform.note ? <p className="profile__note">{platform.note}</p> : null}
+        {platform.note ? <p className="product__note">{platform.note}</p> : null}
 
         {platform.link ? (
-          <div className="actions !mt-6">
+          <div className="product__action">
             <a
               href={platform.link.href}
               target="_blank"
@@ -63,105 +60,110 @@ function Profile({ platform }: { platform: Platform }) {
   );
 }
 
-function Group({
-  id,
-  title,
-  description,
-  platformIds,
-  tone,
-}: {
-  id: string;
-  title: string;
-  description: string;
-  platformIds: readonly PlatformId[];
-  tone: string;
-}) {
-  return (
-    <section id={id} className={`section ${tone}`} aria-labelledby={`${id}-title`}>
-      <div className="shell">
-        <div className="group-head">
-          <h2 id={`${id}-title`} className="kicker">
-            {title}
-          </h2>
-          <p className="statement">{description}</p>
-        </div>
-        <div className="rows">
-          {platformIds.map((platformId) => (
-            <Profile key={platformId} platform={getPlatform(platformId)} />
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 export default function PlatformsPage() {
+  const triton = getPlatform("triton");
+
   return (
     <>
-      <PageIntro
-        kicker="Platforms"
-        title="A Portfolio Built for Real-World Opportunity."
-        lead="Six platforms addressing hiring, financial records, payments, commerce, note-taking and research. Each one states where it stands."
-      />
+      <section className="masthead masthead--compact tone-ink on-dark" aria-labelledby="page-title">
+        <div className="shell">
+          <p className="kicker">Platforms</p>
+          <h1 id="page-title" className="h-page max-w-[18em]">
+            A Portfolio Built for Real-World Opportunity.
+          </h1>
+          <p className="lead">The products and systems Blue Atlantic builds for itself.</p>
+          <nav aria-label="Portfolio by status">
+            <ul className="jump">
+              <li>
+                <a href="#available">Available now</a>
+              </li>
+              <li>
+                <a href="#in-development">In development</a>
+              </li>
+              <li>
+                <a href="#research">Internal research</a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </section>
 
-      <nav className="tone-paper" aria-label="Portfolio by status">
-        <div className="shell py-10">
-          <div className="status-index">
-            <a href="#available">
-              <strong>Available Now</strong>
-              <span>EliteHire Pro, Sentinel</span>
-            </a>
-            <a href="#in-development">
-              <strong>In Development / Coming Soon</strong>
-              <span>Tropicash, Tropicart, Talkledger</span>
-            </a>
-            <a href="#research">
-              <strong>Research and Development</strong>
-              <span>TRITON</span>
-            </a>
+      <section id="available" className="section tone-white" aria-labelledby="available-title">
+        <div className="shell">
+          <h2 id="available-title" className="kicker">
+            Available now
+          </h2>
+          <div className="products products--two">
+            <Product platform={getPlatform("elitehire-solutions")} />
+            <Product platform={getPlatform("sentinel")} />
           </div>
         </div>
-      </nav>
+      </section>
 
-      <Group
-        id="available"
-        title="Available Now"
-        description="Platforms you can use today through their own websites."
-        platformIds={["elitehire-solutions", "sentinel"]}
-        tone="tone-white"
-      />
-
-      <Group
+      <section
         id="in-development"
-        title="In Development / Coming Soon"
-        description="Platforms still being built. They are not yet commercially available."
-        platformIds={["tropicash", "tropicart", "talkledger"]}
-        tone="tone-paper"
-      />
+        className="section tone-paper"
+        aria-labelledby="development-title"
+      >
+        <div className="shell">
+          <h2 id="development-title" className="kicker">
+            In development
+          </h2>
+          <p className="fine mb-10">These platforms are not yet commercially available.</p>
+          <div className="products products--three">
+            <Product platform={getPlatform("tropicash")} />
+            <Product platform={getPlatform("tropicart")} />
+            <Product platform={getPlatform("talkledger")} />
+          </div>
+        </div>
+      </section>
 
-      <Group
-        id="research"
-        title="Research and Development"
-        description="Internal research, led by Triton Labs. Not offered as a commercial product."
-        platformIds={["triton"]}
-        tone="tone-lab on-dark"
-      />
-
-      <section className="section section--tight tone-white">
-        <div className="shell split">
-          <h2 className="h-section">Questions about a platform?</h2>
-          <div>
-            <p className="lead !mt-0">
-              Write to us, or read how the platforms relate to our technology division.
-            </p>
-            <div className="actions">
-              <a href={contactHref} className="btn btn--solid">
-                Email Blue Atlantic
-              </a>
-              <Link href="/technology" className="btn btn--outline">
-                Technology and research
-              </Link>
+      <section id="research" className="section tone-lab on-dark" aria-labelledby="research-title">
+        <div className="shell">
+          <h2 id="research-title" className="kicker">
+            Internal research and development
+          </h2>
+          <article id={triton.id} className="split split--even items-center" aria-labelledby="triton-name">
+            <div className="max-w-[30rem]">
+              <PlatformLogo id={triton.id} />
             </div>
+            <div>
+              <StatusLabel status={triton.status} />
+              <h3 id="triton-name" className="h-section mt-3">
+                {triton.name}
+              </h3>
+              <p className="prose !mt-4">{triton.description}</p>
+              <ul className="chips" aria-label="Research uses">
+                {triton.capabilities.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+              <p className="fine mt-6">{triton.note}</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section className="section section--tight tone-white" aria-labelledby="next-title">
+        <div className="shell section-head">
+          <div>
+            <h2 id="next-title" className="h-section">
+              Need something built for you?
+            </h2>
+            <p className="lead">
+              Our technology division develops software and systems for clients.
+            </p>
+          </div>
+          <div className="actions !mt-0">
+            <a href={technologyProjectHref} className="btn btn--solid">
+              Discuss a Technology Project
+            </a>
+            <Link href="/technology" className="btn btn--outline">
+              Explore Technology Solutions
+            </Link>
+            <a href={inquiryHref("Platform inquiry")} className="arrow-link">
+              Ask about a platform <span aria-hidden="true">&rarr;</span>
+            </a>
           </div>
         </div>
       </section>

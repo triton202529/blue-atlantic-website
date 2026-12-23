@@ -18,7 +18,7 @@ export const siteConfig = {
   name: "Blue Atlantic",
   title: "Blue Atlantic | A Caribbean-born Enterprise Group",
   description:
-    "Blue Atlantic Inc. is a Caribbean-born enterprise group building platforms, technology and research capability for the Caribbean and beyond.",
+    "Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.",
   footerDescription:
     "A Caribbean-born enterprise group building businesses, technology and enterprise infrastructure for the long term.",
   keywords: [

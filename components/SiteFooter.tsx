@@ -5,8 +5,9 @@ import { platforms } from "@/lib/platforms";
 import { contactEmail, contactHref, mainNavLinks, siteConfig } from "@/lib/site";
 
 const technologyLinks = [
-  { href: "/technology#blue-atlantic-technologies", label: "Blue Atlantic Technologies" },
+  { href: "/technology#blue-atlantic-technologies", label: "Software development" },
   { href: "/technology#triton-labs", label: "Triton Labs" },
+  { href: "/technology#research-projects", label: "Research projects" },
 ];
 
 export default function SiteFooter() {

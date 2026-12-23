@@ -1,236 +1,201 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import PageIntro from "@/components/PageIntro";
-import PlatformLogo from "@/components/PlatformLogo";
 import {
-  researchAreas,
-  systemTypes,
-  technologyFocusAreas,
-  triton,
+  commercialCapabilities,
+  developmentProcess,
+  researchCapabilities,
+  tritonDisclosures,
 } from "@/lib/divisions";
+import { researchProjectHref, technologyProjectHref } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
-import { getPlatform } from "@/lib/platforms";
+import { contactEmail } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Technology",
   description:
-    "Blue Atlantic Technologies is the technology division of Blue Atlantic Inc. Triton Labs is its research and development division, where the TRITON internal research system is developed.",
+    "Blue Atlantic Technologies develops custom software, digital infrastructure and intelligent systems for clients. Triton Labs undertakes research and experimental projects.",
   path: "/technology",
 });
 
-const researchThemes = [
-  {
-    title: "Computational research",
-    description:
-      "Using computation and data analysis to examine questions that are hard to answer by inspection.",
-  },
-  {
-    title: "Intelligent systems",
-    description:
-      "Studying how machine learning and automation can support analysis and decisions.",
-  },
-  {
-    title: "Experimental technology",
-    description:
-      "Testing ideas in a research setting before anyone relies on them.",
-  },
-];
-
-const direction = [
-  {
-    title: "Strengthen the platforms",
-    description:
-      "Carry platforms in development toward readiness, and maintain the ones already available.",
-  },
-  {
-    title: "Build shared foundations",
-    description:
-      "Develop engineering practices and infrastructure that more than one product can rely on.",
-  },
-  {
-    title: "Keep research honest",
-    description:
-      "Treat research as research until it has been proven, and say so.",
-  },
-];
+const evaluation = ["Feasibility", "Research objectives", "Technical requirements"];
 
 export default function TechnologyPage() {
   return (
     <>
-      <PageIntro
-        kicker="Technology division of Blue Atlantic Inc."
-        title="Blue Atlantic Technologies"
-        lead="Building technology for a connected future: digital platforms, software infrastructure, intelligent systems and applied research."
-        className="tech-surface"
-      />
+      <section className="masthead tech-surface" aria-labelledby="page-title">
+        <div className="shell tech-intro">
+          <div>
+            <p className="kicker">Blue Atlantic Technologies</p>
+            <h1 id="page-title" className="h-display">
+              Engineering Solutions. Creating Possibilities.
+            </h1>
+            <p className="lead">
+              Blue Atlantic Technologies develops custom software, digital infrastructure and
+              intelligent systems for businesses, institutions and organizations.
+            </p>
+            <p className="prose">
+              We combine practical software engineering with advanced research and
+              experimental development through Triton Labs.
+            </p>
+            <div className="actions">
+              <a href={technologyProjectHref} className="btn btn--solid">
+                Discuss Your Project
+              </a>
+              <a href={researchProjectHref} className="btn btn--outline">
+                Discuss a Research Project
+              </a>
+            </div>
+          </div>
+          <nav aria-label="Capability areas" className="tracks">
+            <a href="#blue-atlantic-technologies" className="tracks__build">
+              <span className="mono" aria-hidden="true">
+                A
+              </span>
+              <strong>Commercial software and systems development</strong>
+              <span>Applications, operational systems and digital products for clients.</span>
+            </a>
+            <a href="#triton-labs" className="tracks__lab">
+              <span className="mono" aria-hidden="true">
+                B
+              </span>
+              <strong>Advanced research and experimental technology</strong>
+              <span>Triton Labs: research, prototypes and hard technical problems.</span>
+            </a>
+          </nav>
+        </div>
+      </section>
 
       <section
         id="blue-atlantic-technologies"
         className="section tone-white"
-        aria-labelledby="engineering-title"
+        aria-labelledby="software-title"
       >
-        <div className="shell split split--sticky">
-          <div>
-            <p className="kicker !text-[var(--tech)]">Engineering</p>
-            <h2 id="engineering-title" className="h-section">
-              Engineering and platform development
-            </h2>
-            <p className="lead">
-              The division develops the technology behind Blue Atlantic&rsquo;s platforms and
-              supports the company&rsquo;s research through Triton Labs.
-            </p>
-            <p className="prose">
-              The same engineering discipline applies to systems built for organizations with
-              real operational problems to solve.
-            </p>
-          </div>
-          <div>
-            <h3 className="h-item mb-6">What we build</h3>
-            <div className="rows">
-              {systemTypes.map((item) => (
-                <div key={item.title} className="row">
-                  <h4 className="font-semibold">{item.title}</h4>
-                  <p>{item.description}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+        <div className="shell">
+          <p className="kicker !text-[var(--tech)]">For clients</p>
+          <h2 id="software-title" className="h-section">
+            Custom Software &amp; Systems Development
+          </h2>
+          <ul className="capabilities">
+            {commercialCapabilities.map((item) => (
+              <li key={item.title}>
+                <h3>{item.title}</h3>
+                <p>{item.description}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
-      <section className="section tech-surface" aria-labelledby="focus-title">
-        <div className="shell split">
-          <div>
-            <p className="kicker">Technical focus</p>
-            <h2 id="focus-title" className="h-section">
-              Areas of focus
-            </h2>
-            <p className="lead">
-              These describe what the division works on. They are not a list of commercially
-              available services.
-            </p>
-          </div>
-          <ol className="spec">
-            {technologyFocusAreas.map((area, index) => (
-              <li key={area.title}>
-                <span className="mono" aria-hidden="true">
-                  {String(index + 1).padStart(2, "0")}
+      <section className="section section--tight tone-mist" aria-labelledby="process-title">
+        <div className="shell">
+          <h2 id="process-title" className="h-item">
+            How a project runs
+          </h2>
+          <ol className="process">
+            {developmentProcess.map((step, index) => (
+              <li key={step.title}>
+                <span className="process__step" aria-hidden="true">
+                  {index + 1}
                 </span>
-                <div>
-                  <h3>{area.title}</h3>
-                  <p>{area.description}</p>
-                </div>
+                <h3>{step.title}</h3>
+                <p>{step.description}</p>
               </li>
             ))}
           </ol>
+          <div className="section-head mt-10 !mb-0">
+            <p className="fine">Project scope and feasibility are assessed individually.</p>
+            <a href={technologyProjectHref} className="btn btn--solid">
+              Discuss Your Project
+            </a>
+          </div>
         </div>
       </section>
 
       <section id="triton-labs" className="section tone-lab on-dark" aria-labelledby="labs-title">
         <div className="shell">
-          <p className="kicker">Research and development division of Blue Atlantic Technologies</p>
-          <div className="page-intro__grid">
-            <h2 id="labs-title" className="h-display">
-              Triton Labs
-            </h2>
-            <p className="lead !mt-0">
-              Research. Intelligence. Innovation. Triton Labs pursues long-term technical
-              work on intelligent systems, computational methods and machine learning.
+          <p className="kicker">Triton Labs</p>
+          <h2 id="labs-title" className="h-display max-w-[12em]">
+            Research. Experimentation. Innovation.
+          </h2>
+          <div className="columns columns--lab">
+            <p>
+              Triton Labs is the dedicated research and development division of Blue Atlantic
+              Technologies.
+            </p>
+            <p>
+              We undertake experimental projects, explore emerging technologies and develop
+              intelligent systems designed to address complex real-world challenges.
+            </p>
+            <p>
+              Through computational research, artificial intelligence, machine learning and
+              structured experimentation, Triton Labs pursues new technological capabilities
+              for Blue Atlantic and explores collaborative research opportunities with
+              businesses, institutions and strategic partners.
             </p>
           </div>
-
-          <div className="rows mt-16">
-            {researchThemes.map((theme) => (
-              <div key={theme.title} className="row">
-                <h3 className="h-item">{theme.title}</h3>
-                <p>{theme.description}</p>
-              </div>
+          <h3 className="sr-only">Research and development capabilities</h3>
+          <ul className="matrix">
+            {researchCapabilities.map((item, index) => (
+              <li key={item}>
+                <span className="mono" aria-hidden="true">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                {item}
+              </li>
             ))}
-          </div>
+          </ul>
 
-          <div className="split mt-20">
+          <div id="research-projects" className="challenge">
             <div>
-              <h3 className="h-item">Research areas</h3>
-              <p className="fine mt-3">
-                Triton Labs is a research division. It does not provide investment
-                management, brokerage or financial advisory services.
+              <h3 className="h-section">Have a challenge that requires a new approach?</h3>
+              <p className="lead">
+                Triton Labs welcomes inquiries involving complex technical challenges,
+                experimental concepts and research-driven technology development.
+              </p>
+              <p className="prose">
+                Whether exploring a new idea, testing a technical hypothesis or developing an
+                advanced prototype, projects are evaluated according to feasibility, research
+                objectives and technical requirements.
+              </p>
+              <div className="actions">
+                <a href={researchProjectHref} className="btn btn--cyan">
+                  Discuss a Research Project
+                </a>
+              </div>
+              <p className="fine mt-4">
+                Or write to {contactEmail}. Experimental outcomes are not guaranteed, and not
+                every proposal is accepted.
               </p>
             </div>
-            <ol className="lab-index !mt-0">
-              {researchAreas.map((area, index) => (
-                <li key={area}>
-                  <span className="mono" aria-hidden="true">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  {area}
-                </li>
-              ))}
-            </ol>
-          </div>
-        </div>
-      </section>
-
-      <section className="section tone-ink on-dark" aria-labelledby="triton-title">
-        <div className="shell split split--even items-start">
-          <div>
-            <p className="kicker !text-[var(--cyan)]">Internal research initiative</p>
-            <h2 id="triton-title" className="h-section">
-              {triton.name}
-            </h2>
-            <p className="lead">{getPlatform("triton").description}</p>
-            <div className="mt-10 max-w-[20rem]">
-              <PlatformLogo id="triton" />
+            <div>
+              <h4 className="mono">Each inquiry is evaluated on</h4>
+              <ul>
+                {evaluation.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
             </div>
           </div>
-          <div>
-            <dl className="record !mt-0">
-              {triton.record.map((item) => (
-                <div key={item.term}>
-                  <dt>{item.term}</dt>
-                  <dd>{item.detail}</dd>
-                </div>
-              ))}
-            </dl>
-            <p className="fine mt-6">{getPlatform("triton").note}</p>
-          </div>
         </div>
       </section>
 
-      <section className="section tone-paper" aria-labelledby="direction-title">
+      <section className="section section--tight tone-white" aria-labelledby="triton-title">
         <div className="shell split">
           <div>
-            <p className="kicker">Long-term direction</p>
-            <h2 id="direction-title" className="h-section">
-              Where the technology work is heading
+            <p className="kicker !text-[var(--tech)]">An internal research example</p>
+            <h2 id="triton-title" className="h-section">
+              TRITON
             </h2>
           </div>
-          <div className="rows">
-            {direction.map((item) => (
-              <div key={item.title} className="row">
-                <h3 className="h-item">{item.title}</h3>
-                <p>{item.description}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="section tone-white" aria-labelledby="collaborate-title">
-        <div className="shell split">
-          <h2 id="collaborate-title" className="h-section">
-            Talk to us about technology
-          </h2>
           <div>
-            <p className="lead !mt-0">
-              If your organization has an operational problem that software could solve, or
-              you want to discuss research collaboration, we are open to a conversation.
-            </p>
-            <div className="actions">
-              <Link href="/contact" className="btn btn--solid">
-                Start a conversation
-              </Link>
-              <Link href="/companies" className="btn btn--outline">
-                View platforms
+            <ul className="ticks ticks--columns">
+              {tritonDisclosures.map((item) => (
+                <li key={item}>{item}</li>
+              ))}
+            </ul>
+            <div className="link-row">
+              <Link href="/companies#triton" className="arrow-link">
+                TRITON on the Platforms page <span aria-hidden="true">&rarr;</span>
               </Link>
             </div>
           </div>

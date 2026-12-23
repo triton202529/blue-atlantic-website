@@ -1,91 +1,80 @@
 import type { Metadata } from "next";
-import PageIntro from "@/components/PageIntro";
-import SiteFigure from "@/components/SiteFigure";
-import { soufriereSeaPhoto } from "@/lib/images";
+import Image from "next/image";
+import PhotoCredit from "@/components/PhotoCredit";
+import { portsmouthBoats } from "@/lib/images";
+import { inquiryHref, inquiryPaths } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
 import { contactEmail, contactHref } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Contact",
   description:
-    "Email Blue Atlantic about corporate matters, business partnerships, technology collaboration, platform information or institutional engagement.",
+    "Email Blue Atlantic about a technology project, a research project, business partnerships, institutional engagement or our platforms.",
   path: "/contact",
 });
-
-const inquiries = [
-  {
-    title: "Corporate matters",
-    description: "General questions about Blue Atlantic Inc. and its direction.",
-  },
-  {
-    title: "Business partnerships",
-    description:
-      "Organizations interested in strategic partnership or regional collaboration.",
-  },
-  {
-    title: "Technology collaboration",
-    description:
-      "Operational systems, automation, product development or research collaboration.",
-  },
-  {
-    title: "Platform information",
-    description:
-      "Tropicash, Tropicart, EliteHire Pro, Talkledger, Sentinel and TRITON.",
-  },
-  {
-    title: "Institutional engagement",
-    description:
-      "Government bodies, institutions and enterprise organizations exploring structured engagement.",
-  },
-];
 
 export default function ContactPage() {
   return (
     <>
-      <PageIntro
-        kicker="Contact"
-        title="Start the Conversation."
-        lead="We welcome inquiries about corporate matters, partnerships, technology and our platforms."
-      />
-
-      <section className="section tone-paper" aria-labelledby="email-title">
-        <div className="shell split">
-          <h2 id="email-title" className="h-section">
-            Write to us
-          </h2>
-          <div>
-            <a href={contactHref} className="email">
-              {contactEmail}
-            </a>
-            <p className="prose">
-              Email is the official channel for Blue Atlantic. Tell us who you are, the
-              organization you represent if any, and what you would like to discuss.
-            </p>
-            <div className="actions">
-              <a href={contactHref} className="btn btn--solid">
-                Email Blue Atlantic
-              </a>
-            </div>
-          </div>
+      <section className="contact-hero tone-ink on-dark" aria-labelledby="page-title">
+        <div className="contact-hero__text">
+          <p className="kicker">Contact</p>
+          <h1 id="page-title" className="h-page">
+            Start the Conversation.
+          </h1>
+          <p className="lead">
+            Tell us about a project, a research challenge or an opportunity to work together.
+          </p>
+          <a href={contactHref} className="email">
+            {contactEmail}
+          </a>
         </div>
+        <figure className="contact-hero__media">
+          <div>
+            <Image
+              src={portsmouthBoats.src}
+              alt={portsmouthBoats.alt}
+              fill
+              sizes="(max-width: 62rem) 100vw, 55vw"
+              preload
+            />
+          </div>
+          <figcaption>
+            <PhotoCredit image={portsmouthBoats} />
+          </figcaption>
+        </figure>
       </section>
 
-      <section className="section tone-white" aria-labelledby="inquiries-title">
-        <div className="shell split split--sticky">
-          <h2 id="inquiries-title" className="h-section">
-            What to write about
+      <section className="section tone-white" aria-labelledby="paths-title">
+        <div className="shell">
+          <h2 id="paths-title" className="h-section">
+            What can we help with?
           </h2>
-          <div className="rows">
-            {inquiries.map((item) => (
-              <div key={item.title} className="row">
-                <h3 className="h-item">{item.title}</h3>
-                <p>{item.description}</p>
-              </div>
+          <ul className="paths paths--detailed">
+            {inquiryPaths.map((path) => (
+              <li key={path.id} id={path.id}>
+                <h3 className="h-item">{path.title}</h3>
+                <p>{path.description}</p>
+                <ul className="paths__categories">
+                  {path.categories.map((category) => (
+                    <li key={category}>
+                      <a href={inquiryHref(category)}>
+                        {category} <span aria-hidden="true">&rarr;</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                <a href={path.href} className="btn btn--solid">
+                  {path.cta}
+                </a>
+              </li>
             ))}
-          </div>
-        </div>
-        <div className="shell mt-20">
-          <SiteFigure image={soufriereSeaPhoto} sizes="100vw" band />
+          </ul>
+          <p className="fine mt-10">
+            Each link opens your email application with the subject filled in. If nothing
+            opens, write to {contactEmail}. Please say who you are, the organization you
+            represent if any, and what you would like to discuss.
+          </p>
         </div>
       </section>
     </>
