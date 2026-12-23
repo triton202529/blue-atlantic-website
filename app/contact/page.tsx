@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import PhotoCredit from "@/components/PhotoCredit";
-import { portsmouthBoats } from "@/lib/images";
+import { hampsteadBeach } from "@/lib/images";
 import { inquiryHref, inquiryPaths } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
 import { contactEmail, contactHref } from "@/lib/site";
@@ -32,15 +32,16 @@ export default function ContactPage() {
         <figure className="contact-hero__media">
           <div>
             <Image
-              src={portsmouthBoats.src}
-              alt={portsmouthBoats.alt}
+              src={hampsteadBeach.src}
+              alt={hampsteadBeach.alt}
               fill
               sizes="(max-width: 62rem) 100vw, 55vw"
               preload
+              style={hampsteadBeach.position ? { objectPosition: hampsteadBeach.position } : undefined}
             />
           </div>
           <figcaption>
-            <PhotoCredit image={portsmouthBoats} />
+            <PhotoCredit image={hampsteadBeach} />
           </figcaption>
         </figure>
       </section>

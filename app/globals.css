@@ -687,7 +687,7 @@
 }
 
 .figure--panorama img {
-  object-position: 50% 58%;
+  object-position: 50% 78%;
 }
 
 @media (min-width: 48rem) {
@@ -717,7 +717,7 @@
 
 .hero__media img {
   object-fit: cover;
-  object-position: 45% 50%;
+  object-position: 42% 46%;
 }
 
 .hero__content {
@@ -769,12 +769,13 @@
     position: absolute;
     inset: 0;
     background:
-      linear-gradient(to bottom, rgba(6, 18, 31, 0.93) 0%, rgba(6, 18, 31, 0.7) 40%, rgba(6, 18, 31, 0) 64%),
-      linear-gradient(to top, rgba(6, 18, 31, 0.6) 0%, rgba(6, 18, 31, 0) 16%);
+      linear-gradient(105deg, rgba(6, 18, 31, 0.58) 0%, rgba(6, 18, 31, 0.32) 36%, rgba(6, 18, 31, 0.08) 62%, rgba(6, 18, 31, 0) 78%),
+      linear-gradient(to bottom, rgba(6, 18, 31, 0.38) 0%, rgba(6, 18, 31, 0.1) 30%, rgba(6, 18, 31, 0) 56%),
+      linear-gradient(to top, rgba(6, 18, 31, 0.34) 0%, rgba(6, 18, 31, 0) 16%);
   }
 
   .hero__media img {
-    object-position: 50% 12%;
+    object-position: 44% 48%;
   }
 
   .hero__content {
@@ -1214,6 +1215,32 @@
 .name-strip a:hover {
   text-decoration: underline;
   text-underline-offset: 0.35em;
+}
+
+.place-strip {
+  display: grid;
+  gap: 1.75rem;
+  margin-top: 2.25rem;
+}
+
+.place-strip__wide .figure__frame {
+  aspect-ratio: 16 / 9;
+}
+
+.place-strip__side .figure__frame {
+  aspect-ratio: 4 / 3;
+}
+
+@media (min-width: 62rem) {
+  .place-strip {
+    grid-template-columns: minmax(0, 8fr) minmax(0, 4fr);
+    align-items: end;
+    gap: 2rem;
+  }
+
+  .place-strip__side .figure__frame {
+    aspect-ratio: 5 / 4;
+  }
 }
 
 .feature-split {

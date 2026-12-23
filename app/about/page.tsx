@@ -1,7 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteFigure from "@/components/SiteFigure";
-import { cabritsHeadland, fortShirleyBattery } from "@/lib/images";
+import {
+  fortShirleyBuildings,
+  fortShirleyFromBay,
+  indianRiverPanorama,
+  pointeBaptiste,
+} from "@/lib/images";
 import { corporateInquiryHref } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
 import { platforms } from "@/lib/platforms";
@@ -50,7 +55,7 @@ export default function AboutPage() {
           <h1 id="about-title" className="h-display max-w-[14em]">
             Building with Purpose. Thinking Long Term.
           </h1>
-          <SiteFigure image={fortShirleyBattery} sizes="100vw" className="figure--panorama" />
+          <SiteFigure image={fortShirleyFromBay} sizes="100vw" className="figure--panorama" preload />
         </div>
       </section>
 
@@ -167,9 +172,30 @@ export default function AboutPage() {
         </div>
       </section>
 
+      <section className="section tone-white" aria-labelledby="places-title">
+        <div className="shell">
+          <p className="kicker">Portsmouth and northern Dominica</p>
+          <h2 id="places-title" className="h-section">
+            Indian River and Fort Shirley
+          </h2>
+          <div className="place-strip">
+            <SiteFigure
+              image={indianRiverPanorama}
+              sizes="(max-width: 62rem) 100vw, 46rem"
+              className="place-strip__wide"
+            />
+            <SiteFigure
+              image={fortShirleyBuildings}
+              sizes="(max-width: 62rem) 100vw, 28rem"
+              className="place-strip__side"
+            />
+          </div>
+        </div>
+      </section>
+
       <section className="tone-paper" aria-labelledby="heritage-title">
         <div className="shell feature-split">
-          <SiteFigure image={cabritsHeadland} sizes="(max-width: 62rem) 100vw, 46rem" />
+          <SiteFigure image={pointeBaptiste} sizes="(max-width: 62rem) 100vw, 46rem" />
           <div>
             <p className="kicker">Caribbean heritage</p>
             <h2 id="heritage-title" className="h-section">

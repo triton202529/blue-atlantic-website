@@ -6,7 +6,7 @@ import PlatformLogo from "@/components/PlatformLogo";
 import SiteFigure from "@/components/SiteFigure";
 import StatusLabel from "@/components/StatusLabel";
 import { commercialCapabilities, researchCapabilities } from "@/lib/divisions";
-import { fortShirleyFromBay, indianRiver, princeRupertBay, syndicateFalls } from "@/lib/images";
+import { calibishieCoast, indianRiver, princeRupertBay, syndicateFalls } from "@/lib/images";
 import { inquiryPaths, researchProjectHref, technologyProjectHref } from "@/lib/inquiries";
 import { platforms } from "@/lib/platforms";
 
@@ -53,8 +53,8 @@ export default function HomePage() {
       <section className="hero on-dark" aria-labelledby="hero-title">
         <div className="hero__media">
           <Image
-            src={fortShirleyFromBay.src}
-            alt={fortShirleyFromBay.alt}
+            src={calibishieCoast.src}
+            alt={calibishieCoast.alt}
             fill
             sizes="100vw"
             preload
@@ -79,7 +79,7 @@ export default function HomePage() {
           </div>
         </div>
         <p className="hero__credit">
-          <PhotoCredit image={fortShirleyFromBay} />
+          <PhotoCredit image={calibishieCoast} />
         </p>
       </section>
 
