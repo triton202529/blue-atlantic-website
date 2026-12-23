@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { brandAssets } from "@/lib/brand";
+import { brandAssets, ogImageAlt } from "@/lib/brand";
 import { siteConfig } from "@/lib/site";
 
 interface PageMetadataInput {
@@ -32,20 +32,13 @@ export function buildPageMetadata({
       siteName: siteConfig.name,
       title: fullTitle,
       description,
-      images: [
-        {
-          url: brandAssets.og.png,
-          width: 1200,
-          height: 630,
-          alt: `${siteConfig.name} | Caribbean Enterprise Infrastructure`,
-        },
-      ],
+      images: [{ url: brandAssets.og, width: 1200, height: 630, alt: ogImageAlt }],
     },
     twitter: {
       card: "summary_large_image",
       title: fullTitle,
       description,
-      images: [brandAssets.og.png],
+      images: [brandAssets.og],
     },
   };
 }

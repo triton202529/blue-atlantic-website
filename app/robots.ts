@@ -1,7 +1,11 @@
 import type { MetadataRoute } from "next";
-import { siteConfig } from "@/lib/site";
+import { isPreviewDeployment, siteConfig } from "@/lib/site";
 
 export default function robots(): MetadataRoute.Robots {
+  if (isPreviewDeployment) {
+    return { rules: { userAgent: "*", disallow: "/" } };
+  }
+
   return {
     rules: {
       userAgent: "*",

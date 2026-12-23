@@ -1,130 +1,170 @@
 import type { Metadata } from "next";
-import CompanyCard from "@/components/CompanyCard";
-import CompanyStructureTable from "@/components/CompanyStructureTable";
-import ContentSection from "@/components/ContentSection";
-import DivisionCard from "@/components/DivisionCard";
-import HeroSection from "@/components/HeroSection";
-import SectionHeader from "@/components/SectionHeader";
-import { blueAtlanticTechnologies, tritonLabs } from "@/lib/divisions";
+import Link from "next/link";
+import PageIntro from "@/components/PageIntro";
+import PlatformLogo from "@/components/PlatformLogo";
+import StatusLabel from "@/components/StatusLabel";
 import { buildPageMetadata } from "@/lib/page-metadata";
-import { companies, companyGroupOrder, companyGroups } from "@/lib/site";
-
-const pageDescription =
-  "Explore Blue Atlantic's platforms and systems across financial technology, digital commerce, workforce technology, intelligent systems, and productivity applications, plus the Blue Atlantic Technologies and Triton Labs divisions.";
+import { getPlatform, type Platform, type PlatformId } from "@/lib/platforms";
+import { contactHref } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Platforms and systems",
-  description: pageDescription,
+  title: "Platforms",
+  description:
+    "The Blue Atlantic platform portfolio: EliteHire Pro and Sentinel are available now; Tropicash, Tropicart and Talkledger are in development; TRITON is an internal research system.",
   path: "/companies",
 });
 
-export default function CompaniesPage() {
+function Profile({ platform }: { platform: Platform }) {
+  return (
+    <article id={platform.id} className="profile" aria-labelledby={`${platform.id}-name`}>
+      <div className="profile__logo">
+        <PlatformLogo id={platform.id} />
+      </div>
+      <div>
+        <StatusLabel status={platform.status} />
+        <h3 id={`${platform.id}-name`} className="h-section mt-3">
+          {platform.name}
+        </h3>
+        <p className="profile__category">{platform.category}</p>
+        <p className="profile__body">{platform.description}</p>
+
+        {platform.highlights ? (
+          <>
+            <h4 className="mt-6 font-semibold">Designed to support</h4>
+            <ul className="rows plain-list--columns mt-3">
+              {platform.highlights.map((item) => (
+                <li key={item} className="py-2 text-[0.9375rem]">
+                  {item}
+                </li>
+              ))}
+            </ul>
+          </>
+        ) : null}
+
+        {platform.note ? <p className="profile__note">{platform.note}</p> : null}
+
+        {platform.link ? (
+          <div className="actions !mt-6">
+            <a
+              href={platform.link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={
+                platform.status === "available" ? "btn btn--solid" : "btn btn--outline"
+              }
+            >
+              {platform.link.label}
+              <span className="sr-only"> (opens in a new tab)</span>
+            </a>
+          </div>
+        ) : null}
+      </div>
+    </article>
+  );
+}
+
+function Group({
+  id,
+  title,
+  description,
+  platformIds,
+  tone,
+}: {
+  id: string;
+  title: string;
+  description: string;
+  platformIds: readonly PlatformId[];
+  tone: string;
+}) {
+  return (
+    <section id={id} className={`section ${tone}`} aria-labelledby={`${id}-title`}>
+      <div className="shell">
+        <div className="group-head">
+          <h2 id={`${id}-title`} className="kicker">
+            {title}
+          </h2>
+          <p className="statement">{description}</p>
+        </div>
+        <div className="rows">
+          {platformIds.map((platformId) => (
+            <Profile key={platformId} platform={getPlatform(platformId)} />
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+export default function PlatformsPage() {
   return (
     <>
-      <HeroSection
-        compact
-        wide
-        eyebrow="Ecosystem"
-        headline="Blue Atlantic platforms and systems"
-        supportingCopy="Blue Atlantic develops technology platforms designed to strengthen commerce, finance, workforce, intelligence, and productivity across the Caribbean and beyond."
-        backgroundImage={{
-          src: "/images/platforms/platforms-caribbean-hero.webp",
-          sizes: "100vw",
-          treatment: "platforms",
-        }}
+      <PageIntro
+        kicker="Platforms"
+        title="A Portfolio Built for Real-World Opportunity."
+        lead="Six platforms addressing hiring, financial records, payments, commerce, note-taking and research. Each one states where it stands."
       />
-      <div className="platforms-page-surface">
-        <ContentSection
-          surface="blue"
-          dense
-          className="!bg-transparent"
-          containerClassName="!pt-10 !pb-2 md:!pt-12 md:!pb-4 lg:!pt-14 lg:!pb-4"
-        >
-          <SectionHeader
-            label="Corporate divisions"
-            title="Blue Atlantic Technologies and Triton Labs"
-            description="Blue Atlantic Technologies is the company's technology division. Triton Labs is its dedicated research and development division. They are corporate divisions of Blue Atlantic, not separately listed products."
-            className="!mb-8 md:!mb-10"
-          />
-          <div className="grid gap-5 md:grid-cols-2 md:gap-6">
-            <DivisionCard
-              division={blueAtlanticTechnologies}
-              href="/technology#blue-atlantic-technologies"
-              linkLabel="Explore Blue Atlantic Technologies"
-            />
-            <DivisionCard
-              division={tritonLabs}
-              href="/technology#triton-labs"
-              linkLabel="Explore Triton Labs"
-            />
-          </div>
-        </ContentSection>
-        <ContentSection
-          surface="blue"
-          dense
-          className="!bg-transparent"
-          containerClassName="!pt-10 !pb-8 md:!pt-12 md:!pb-10 lg:!pt-14 lg:!pb-12"
-        >
-          <SectionHeader
-            label="Portfolio"
-            title="Platforms and systems"
-            description="The portfolio below outlines Blue Atlantic's current platforms and systems, their focus areas, and their availability. Platforms that are publicly available are shown separately from those that are in development, Coming Soon, or part of ongoing research."
-            className="!mb-8 md:!mb-10"
-          />
-          <CompanyStructureTable className="ba-platforms-structure mb-10 md:mb-12 lg:mb-14" />
-          <div className="space-y-10 md:space-y-12">
-            {companyGroupOrder.map((groupId) => {
-              const group = companyGroups[groupId];
-              const groupCompanies = companies.filter(
-                (company) => company.group === groupId,
-              );
 
-              if (groupCompanies.length === 0) {
-                return null;
-              }
-
-              return (
-                <section
-                  key={groupId}
-                  aria-labelledby={`platform-group-${groupId}`}
-                >
-                  <div className="mb-5 max-w-3xl border-b border-brand-border/70 pb-4">
-                    <h3
-                      id={`platform-group-${groupId}`}
-                      className="text-xl font-semibold tracking-tight text-brand-navy md:text-2xl"
-                    >
-                      {group.title}
-                    </h3>
-                    <p className="mt-2 text-sm leading-relaxed text-brand-muted md:text-base">
-                      {group.description}
-                    </p>
-                  </div>
-                  <div className="ba-platforms-cards grid gap-5 md:grid-cols-2">
-                    {groupCompanies.map((company) => (
-                      <CompanyCard
-                        key={company.id}
-                        id={company.id}
-                        name={company.name}
-                        category={company.category}
-                        availability={company.availability}
-                        accent={company.accent}
-                        description={company.detailDescription}
-                        href={company.href}
-                        externalLink={company.externalLink}
-                        relationship={company.relationship}
-                        availabilityNote={company.availabilityNote}
-                        highlightsLabel={company.highlightsLabel}
-                        highlights={company.highlights}
-                        compact
-                      />
-                    ))}
-                  </div>
-                </section>
-              );
-            })}
+      <nav className="tone-paper" aria-label="Portfolio by status">
+        <div className="shell py-10">
+          <div className="status-index">
+            <a href="#available">
+              <strong>Available Now</strong>
+              <span>EliteHire Pro, Sentinel</span>
+            </a>
+            <a href="#in-development">
+              <strong>In Development / Coming Soon</strong>
+              <span>Tropicash, Tropicart, Talkledger</span>
+            </a>
+            <a href="#research">
+              <strong>Research and Development</strong>
+              <span>TRITON</span>
+            </a>
           </div>
-        </ContentSection>
-      </div>
+        </div>
+      </nav>
+
+      <Group
+        id="available"
+        title="Available Now"
+        description="Platforms you can use today through their own websites."
+        platformIds={["elitehire-solutions", "sentinel"]}
+        tone="tone-white"
+      />
+
+      <Group
+        id="in-development"
+        title="In Development / Coming Soon"
+        description="Platforms still being built. They are not yet commercially available."
+        platformIds={["tropicash", "tropicart", "talkledger"]}
+        tone="tone-paper"
+      />
+
+      <Group
+        id="research"
+        title="Research and Development"
+        description="Internal research, led by Triton Labs. Not offered as a commercial product."
+        platformIds={["triton"]}
+        tone="tone-lab on-dark"
+      />
+
+      <section className="section section--tight tone-white">
+        <div className="shell split">
+          <h2 className="h-section">Questions about a platform?</h2>
+          <div>
+            <p className="lead !mt-0">
+              Write to us, or read how the platforms relate to our technology division.
+            </p>
+            <div className="actions">
+              <a href={contactHref} className="btn btn--solid">
+                Email Blue Atlantic
+              </a>
+              <Link href="/technology" className="btn btn--outline">
+                Technology and research
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }

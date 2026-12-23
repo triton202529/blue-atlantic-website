@@ -1,193 +1,93 @@
 import type { Metadata } from "next";
-import Image from "next/image";
-import Button from "@/components/Button";
-import ContentSection from "@/components/ContentSection";
-import HeroSection from "@/components/HeroSection";
-import SectionHeader from "@/components/SectionHeader";
-import Card from "@/components/Card";
-import { whyAccentClasses } from "@/lib/card-themes";
-import { contactEmails } from "@/lib/site";
+import PageIntro from "@/components/PageIntro";
+import SiteFigure from "@/components/SiteFigure";
+import { soufriereSeaPhoto } from "@/lib/images";
+import { buildPageMetadata } from "@/lib/page-metadata";
+import { contactEmail, contactHref } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact Blue Atlantic",
+export const metadata: Metadata = buildPageMetadata({
+  title: "Contact",
   description:
-    "Contact Blue Atlantic through official email for platform inquiries, partnerships, technology systems, automation projects, and general company matters.",
-};
+    "Email Blue Atlantic about corporate matters, business partnerships, technology collaboration, platform information or institutional engagement.",
+  path: "/contact",
+});
 
-const contactCategories = [
+const inquiries = [
   {
-    title: "Institutional conversations",
-    description:
-      "For government entities, institutions, and enterprise organizations exploring structured engagement with Blue Atlantic on regional infrastructure and long-term development.",
+    title: "Corporate matters",
+    description: "General questions about Blue Atlantic Inc. and its direction.",
   },
   {
-    title: "Partnerships",
+    title: "Business partnerships",
     description:
-      "For organizations interested in strategic partnership, regional collaboration, ecosystem integrations, or conversations around Blue Atlantic platforms and initiatives.",
+      "Organizations interested in strategic partnership or regional collaboration.",
   },
   {
-    title: "Platform inquiries",
+    title: "Technology collaboration",
     description:
-      "For questions about Tropicash, Tropicart, EliteHire Pro, TRITON, Sentinel, Talkledger, or other platforms within the Blue Atlantic ecosystem.",
+      "Operational systems, automation, product development or research collaboration.",
   },
   {
-    title: "Technology systems and automation",
+    title: "Platform information",
     description:
-      "For businesses, institutions, and partners interested in practical systems, workflow automation, dashboards, internal tools, and product development.",
+      "Tropicash, Tropicart, EliteHire Pro, Talkledger, Sentinel and TRITON.",
   },
   {
-    title: "General company inquiries",
+    title: "Institutional engagement",
     description:
-      "For other inquiries related to Blue Atlantic, its ecosystem, public website, or future initiatives.",
+      "Government bodies, institutions and enterprise organizations exploring structured engagement.",
   },
 ];
-
-const supportTeamImage = {
-  src: "/images/contact/contact-support-team.webp",
-  alt: "Blue Atlantic support professionals collaborating with headsets and enterprise systems in a modern office.",
-} as const;
 
 export default function ContactPage() {
   return (
     <>
-      <HeroSection
-        compact
-        wide
-        eyebrow="Contact"
-        headline="Contact Blue Atlantic"
-        supportingCopy="Contact Blue Atlantic for institutional conversations, partnerships, platform inquiries, technology systems, automation projects, and general company matters related to Caribbean enterprise infrastructure."
-        backgroundImage={{
-          src: "/images/contact/contact-caribbean-hero.webp",
-          sizes: "100vw",
-          treatment: "contact",
-        }}
+      <PageIntro
+        kicker="Contact"
+        title="Start the Conversation."
+        lead="We welcome inquiries about corporate matters, partnerships, technology and our platforms."
       />
 
-      <div className="contact-page-surface">
-        <ContentSection
-          surface="blue"
-          dense
-          className="!bg-transparent"
-          containerClassName="!max-w-[88rem] !pt-10 !pb-10 md:!pt-12 md:!pb-12 lg:!pt-14 lg:!pb-14"
-        >
-          <SectionHeader
-            label="Contact"
-            title="Official contact"
-            description="For general company inquiries, platform discussions, partnerships, and technology conversations, contact Blue Atlantic through the official company email below."
-            className="!mb-8 md:!mb-10"
-          />
-          <div className="mx-auto max-w-xl md:max-w-2xl">
-            <Card
-              hover
-              className={`ba-contact-detail-card flex h-full flex-col ${whyAccentClasses[0]} !p-6 md:!p-7`}
-            >
-              <p className="type-caption font-semibold text-brand-atlantic">
-                Official email
-              </p>
-              <a
-                href={`mailto:${contactEmails.general}`}
-                className="mt-3 inline-block break-all text-lg font-semibold text-brand-navy transition-colors hover:text-brand-atlantic md:text-xl"
-              >
-                {contactEmails.general}
+      <section className="section tone-paper" aria-labelledby="email-title">
+        <div className="shell split">
+          <h2 id="email-title" className="h-section">
+            Write to us
+          </h2>
+          <div>
+            <a href={contactHref} className="email">
+              {contactEmail}
+            </a>
+            <p className="prose">
+              Email is the official channel for Blue Atlantic. Tell us who you are, the
+              organization you represent if any, and what you would like to discuss.
+            </p>
+            <div className="actions">
+              <a href={contactHref} className="btn btn--solid">
+                Email Blue Atlantic
               </a>
-              <p className="mt-4 flex-1 text-sm leading-relaxed text-brand-muted md:text-base">
-                Primary company email for institutional, platform, partnership,
-                and technology conversations.
-              </p>
-              <div className="mt-6">
-                <Button href={`mailto:${contactEmails.general}`} variant="primary">
-                  Email {contactEmails.general}
-                </Button>
-              </div>
-            </Card>
+            </div>
           </div>
-        </ContentSection>
+        </div>
+      </section>
 
-        <ContentSection
-          surface="white"
-          dense
-          className="!bg-white/70"
-          containerClassName="!max-w-[88rem] !pt-10 !pb-12 md:!pt-12 md:!pb-14 lg:!pt-14 lg:!pb-16"
-        >
-          <SectionHeader
-            label="Inquiries"
-            title="How to reach us"
-            description="Choose the inquiry category that best matches your conversation, then email Blue Atlantic through the official contact channel above."
-            className="!mb-8 md:!mb-10"
-          />
-          <div className="grid gap-5 sm:grid-cols-2 md:gap-6">
-            {contactCategories.map((category, index) => (
-              <Card
-                key={category.title}
-                hover
-                className={`${whyAccentClasses[index % whyAccentClasses.length]} h-full !p-6 md:!p-7`}
-              >
-                <h2 className="text-lg font-semibold text-brand-navy">
-                  {category.title}
-                </h2>
-                <p className="mt-3 text-sm leading-relaxed text-brand-muted">
-                  {category.description}
-                </p>
-              </Card>
+      <section className="section tone-white" aria-labelledby="inquiries-title">
+        <div className="shell split split--sticky">
+          <h2 id="inquiries-title" className="h-section">
+            What to write about
+          </h2>
+          <div className="rows">
+            {inquiries.map((item) => (
+              <div key={item.title} className="row">
+                <h3 className="h-item">{item.title}</h3>
+                <p>{item.description}</p>
+              </div>
             ))}
           </div>
-        </ContentSection>
-
-        <ContentSection
-          surface="soft"
-          dense
-          className="!bg-[rgba(244,247,251,0.78)]"
-          containerClassName="!max-w-[97rem] !pt-6 !pb-8 md:!pt-8 md:!pb-10 lg:!pt-10 lg:!pb-12"
-        >
-          <figure className="ba-contact-support-media relative m-0 w-full overflow-hidden rounded-2xl border border-brand-border bg-brand-soft shadow-brand">
-            <div className="ba-contact-support-frame relative w-full">
-              <Image
-                src={supportTeamImage.src}
-                alt={supportTeamImage.alt}
-                fill
-                sizes="(max-width: 1024px) 100vw, 97rem"
-                className="ba-contact-support-image"
-              />
-            </div>
-          </figure>
-        </ContentSection>
-
-        <ContentSection
-          surface="slate"
-          dense
-          className="!bg-[rgba(232,237,244,0.88)]"
-          containerClassName="!max-w-[88rem] !pt-10 !pb-14 md:!pt-12 md:!pb-16 lg:!pt-14 lg:!pb-20"
-        >
-          <div className="ba-contact-cta-panel mx-auto max-w-2xl px-6 py-10 text-center md:px-10 md:py-12">
-            <h2 className="text-2xl font-semibold tracking-tight text-brand-navy md:text-3xl">
-              Start the conversation
-            </h2>
-            <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-brand-muted md:text-lg">
-              Use the official Blue Atlantic contact email for inquiries related
-              to platforms, technology capability, partnerships, and Caribbean
-              enterprise development.
-            </p>
-            <div className="mt-8">
-              <Button
-                href={`mailto:${contactEmails.general}`}
-                variant="primary"
-                size="lg"
-                className="max-w-full break-all"
-              >
-                Email {contactEmails.general}
-              </Button>
-              <p className="mt-4 text-sm leading-relaxed text-brand-muted">
-                <a
-                  href={`mailto:${contactEmails.general}`}
-                  className="break-all font-medium text-brand-navy transition-colors hover:text-brand-atlantic"
-                >
-                  Or email {contactEmails.general} directly.
-                </a>
-              </p>
-            </div>
-          </div>
-        </ContentSection>
-      </div>
+        </div>
+        <div className="shell mt-20">
+          <SiteFigure image={soufriereSeaPhoto} sizes="100vw" band />
+        </div>
+      </section>
     </>
   );
 }

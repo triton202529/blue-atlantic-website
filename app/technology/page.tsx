@@ -1,317 +1,241 @@
 import type { Metadata } from "next";
-import Button from "@/components/Button";
-import Card from "@/components/Card";
-import ContentSection from "@/components/ContentSection";
-import DivisionCard from "@/components/DivisionCard";
-import HeroSection from "@/components/HeroSection";
-import OrganizationDiagram from "@/components/OrganizationDiagram";
-import SectionHeader from "@/components/SectionHeader";
-import TritonLabsPanel from "@/components/TritonLabsPanel";
-import { whyAccentClasses } from "@/lib/card-themes";
-import { blueAtlanticTechnologies } from "@/lib/divisions";
+import Link from "next/link";
+import PageIntro from "@/components/PageIntro";
+import PlatformLogo from "@/components/PlatformLogo";
+import {
+  researchAreas,
+  systemTypes,
+  technologyFocusAreas,
+  triton,
+} from "@/lib/divisions";
 import { buildPageMetadata } from "@/lib/page-metadata";
+import { getPlatform } from "@/lib/platforms";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Technology",
   description:
-    "Blue Atlantic Technologies is the technology division of Blue Atlantic Inc., developing intelligent systems, digital platforms, and software infrastructure. Triton Labs is its dedicated research and development division.",
+    "Blue Atlantic Technologies is the technology division of Blue Atlantic Inc. Triton Labs is its research and development division, where the TRITON internal research system is developed.",
   path: "/technology",
 });
 
-const connectionPoints = [
+const researchThemes = [
   {
-    title: "Technology development",
+    title: "Computational research",
     description:
-      "Software engineering and platform development across the Blue Atlantic portfolio, led by Blue Atlantic Technologies.",
-  },
-  {
-    title: "Research and innovation",
-    description:
-      "Triton Labs explores advanced computational methods, data analysis, and automation within Blue Atlantic Technologies.",
+      "Using computation and data analysis to examine questions that are hard to answer by inspection.",
   },
   {
     title: "Intelligent systems",
     description:
-      "Artificial intelligence and machine learning applied to decision support, market research, and intelligent applications.",
+      "Studying how machine learning and automation can support analysis and decisions.",
   },
   {
-    title: "Digital platforms",
+    title: "Experimental technology",
     description:
-      "Platforms such as Tropicash, Tropicart, EliteHire Pro, Sentinel, and Talkledger, each at its own stage of availability.",
-  },
-  {
-    title: "TRITON",
-    description:
-      "A core research and development initiative within Triton Labs: an intelligent trading and market research system that remains distinct from the division itself.",
-  },
-] as const;
-
-const buildCapabilities = [
-  {
-    title: "Workflow automation systems",
-    description:
-      "Automated tools for approvals, task routing, records, notifications, operating processes, and internal administration.",
-  },
-  {
-    title: "Business operations systems",
-    description:
-      "Custom systems for teams, records, workflows, internal processes, operational tracking, and day-to-day management.",
-  },
-  {
-    title: "Product platforms",
-    description:
-      "Digital products, portals, dashboards, marketplaces, and user-facing systems built from concept through deployment.",
-  },
-  {
-    title: "Admin and control dashboards",
-    description:
-      "Centralized views for reporting, user management, activity review, operational control, and oversight.",
-  },
-  {
-    title: "Financial operations tools",
-    description:
-      "Systems for tracking business finances, records, internal activity, controls, and operational accountability.",
-  },
-  {
-    title: "Intelligence and reporting systems",
-    description:
-      "Structured reporting, decision-support tools, data visibility, governance review, and operational intelligence.",
+      "Testing ideas in a research setting before anyone relies on them.",
   },
 ];
 
-const operationalPrinciples = [
+const direction = [
   {
-    title: "Automate everyday tasks",
+    title: "Strengthen the platforms",
     description:
-      "Systems that reduce repetitive work, route tasks clearly, trigger reminders, organize records, and keep daily operations moving.",
+      "Carry platforms in development toward readiness, and maintain the ones already available.",
   },
   {
-    title: "Problem-solving architecture",
+    title: "Build shared foundations",
     description:
-      "Technology shaped around the actual problem, the people using it, and the process it needs to improve.",
+      "Develop engineering practices and infrastructure that more than one product can rely on.",
   },
   {
-    title: "Caribbean standard building",
+    title: "Keep research honest",
     description:
-      "Systems built with Caribbean context, institutional discipline, and the goal of raising regional technology standards.",
+      "Treat research as research until it has been proven, and say so.",
   },
 ];
 
 export default function TechnologyPage() {
   return (
     <>
-      <HeroSection
-        compact
-        wide
-        eyebrow="Technology"
-        headline="Blue Atlantic Technologies"
-        supportingCopy="Building Technology for a Connected Future. Blue Atlantic Technologies is the technology division of Blue Atlantic Inc., developing intelligent systems, digital platforms, and software infrastructure. Its work supports Blue Atlantic initiatives and can also support businesses, institutions, and partners that need reliable systems built around real operational problems."
-        backgroundImage={{
-          src: "/images/technology/technology-caribbean-hero.webp",
-          sizes: "100vw",
-          treatment: "technology",
-        }}
+      <PageIntro
+        kicker="Technology division of Blue Atlantic Inc."
+        title="Blue Atlantic Technologies"
+        lead="Building technology for a connected future: digital platforms, software infrastructure, intelligent systems and applied research."
+        className="tech-surface"
       />
-      <div className="technology-page-surface">
-        <ContentSection
-          surface="soft"
-          dense
-          className="!bg-transparent"
-          containerClassName="!max-w-[88rem] !pt-10 !pb-6 md:!pt-12 md:!pb-8 lg:!pt-14 lg:!pb-8"
-        >
-          <SectionHeader
-            label="Technology division"
-            title="The technology division of Blue Atlantic"
-            description="Blue Atlantic Technologies develops the technology behind Blue Atlantic's platforms and supports the company's research and development work through Triton Labs."
-            className="!mb-8 md:!mb-10"
-          />
-          <div className="grid items-stretch gap-6 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:gap-8">
-            <DivisionCard
-              division={blueAtlanticTechnologies}
-              variant="detail"
-              headingLevel="h3"
-            />
-            <OrganizationDiagram />
-          </div>
-        </ContentSection>
-        <ContentSection
-          surface="white"
-          dense
-          className="!bg-white/70"
-          containerClassName="!max-w-[88rem] !pt-8 !pb-8 md:!pt-10 md:!pb-10 lg:!pt-10 lg:!pb-10"
-        >
-          <TritonLabsPanel />
-        </ContentSection>
-        <ContentSection
-          surface="soft"
-          dense
-          className="!bg-[rgba(244,247,251,0.78)]"
-          containerClassName="!max-w-[88rem] !pt-10 !pb-10 md:!pt-12 md:!pb-12 lg:!pt-12 lg:!pb-12"
-        >
-          <div className="mb-7 max-w-4xl md:mb-8">
-            <p className="section-label mb-3 text-brand-atlantic">Connections</p>
-            <h2 className="text-2xl font-semibold tracking-tight text-brand-navy md:text-3xl">
-              From research to platforms
+
+      <section
+        id="blue-atlantic-technologies"
+        className="section tone-white"
+        aria-labelledby="engineering-title"
+      >
+        <div className="shell split split--sticky">
+          <div>
+            <p className="kicker !text-[var(--tech)]">Engineering</p>
+            <h2 id="engineering-title" className="h-section">
+              Engineering and platform development
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-brand-muted md:text-lg">
-              Technology development, research, intelligent systems, and digital
-              platforms work together across Blue Atlantic, each with its own
-              role and level of maturity.
+            <p className="lead">
+              The division develops the technology behind Blue Atlantic&rsquo;s platforms and
+              supports the company&rsquo;s research through Triton Labs.
+            </p>
+            <p className="prose">
+              The same engineering discipline applies to systems built for organizations with
+              real operational problems to solve.
             </p>
           </div>
-          <div className="grid gap-5 md:grid-cols-2 md:gap-6">
-            {connectionPoints.map((point, index) => (
-              <Card
-                key={point.title}
-                hover
-                className={`${whyAccentClasses[index % whyAccentClasses.length]} !p-6 md:!p-7 ${
-                  index === connectionPoints.length - 1 ? "md:col-span-2" : ""
-                }`}
-              >
-                <h3 className="text-base font-semibold text-brand-navy">
-                  {point.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-brand-muted">
-                  {point.description}
-                </p>
-              </Card>
-            ))}
-          </div>
-        </ContentSection>
-        <ContentSection
-          surface="soft"
-          dense
-          className="!bg-transparent"
-          containerClassName="!max-w-[88rem] !pt-10 !pb-8 md:!pt-12 md:!pb-10 lg:!pt-14 lg:!pb-12"
-        >
-          <Card className="ba-technology-systems-panel card-accent-neutral bg-white !p-7 md:!p-9 lg:!p-11">
-            <div className="max-w-5xl">
-              <p className="section-label mb-3 text-brand-atlantic">Systems</p>
-              <h2 className="text-2xl font-semibold tracking-tight text-brand-navy md:text-3xl">
-                Systems for operations, automation, products, and partners
-              </h2>
-              <p className="mt-4 text-base leading-relaxed text-brand-muted md:text-lg">
-                Our technology work supports platforms such as Tropicash,
-                Tropicart, EliteHire Pro, Sentinel, and Talkledger, alongside
-                research initiatives such as TRITON. The same product discipline
-                can support organizations that need automated workflows, custom
-                tools, clearer processes, stronger oversight, and maintainable
-                systems built for real operational use.
-              </p>
+          <div>
+            <h3 className="h-item mb-6">What we build</h3>
+            <div className="rows">
+              {systemTypes.map((item) => (
+                <div key={item.title} className="row">
+                  <h4 className="font-semibold">{item.title}</h4>
+                  <p>{item.description}</p>
+                </div>
+              ))}
             </div>
-          </Card>
-        </ContentSection>
-        <ContentSection
-          surface="white"
-          dense
-          className="!bg-white/70"
-          containerClassName="!max-w-[88rem] !pt-8 !pb-12 md:!pt-10 md:!pb-14 lg:!pt-12 lg:!pb-16"
-        >
-          <div className="mb-7 max-w-4xl md:mb-8">
-            <p className="section-label mb-3 text-brand-atlantic">Technology</p>
-            <h2 className="text-2xl font-semibold tracking-tight text-brand-navy md:text-3xl">
-              Technology capabilities
+          </div>
+        </div>
+      </section>
+
+      <section className="section tech-surface" aria-labelledby="focus-title">
+        <div className="shell split">
+          <div>
+            <p className="kicker">Technical focus</p>
+            <h2 id="focus-title" className="h-section">
+              Areas of focus
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-brand-muted md:text-lg">
-              Blue Atlantic focuses on practical technology that helps
-              organizations operate better, automate repetitive work, manage
-              information clearly, solve operational problems, and build digital
-              products with long-term structure.
+            <p className="lead">
+              These describe what the division works on. They are not a list of commercially
+              available services.
             </p>
           </div>
-          <div className="mb-7 border-b border-brand-border/70 pb-7 md:mb-8 md:pb-8">
-            <h3 className="text-xl font-semibold text-brand-navy md:text-2xl">
-              What we can build
-            </h3>
-            <p className="mt-3 max-w-3xl text-sm leading-relaxed text-brand-muted md:text-base">
-              Practical systems for organizations that need better tools, automated
-              workflows, clearer processes, stronger visibility, and reliable
-              digital operations.
-            </p>
-          </div>
-          <div className="grid gap-5 md:grid-cols-2 md:gap-6 lg:gap-7">
-            {buildCapabilities.map((area, index) => (
-              <Card
-                key={area.title}
-                hover
-                className={`${whyAccentClasses[index % whyAccentClasses.length]} bg-white !p-6 md:!p-7`}
-              >
-                <span className="text-sm font-semibold tabular-nums text-brand-atlantic/60">
+          <ol className="spec">
+            {technologyFocusAreas.map((area, index) => (
+              <li key={area.title}>
+                <span className="mono" aria-hidden="true">
                   {String(index + 1).padStart(2, "0")}
                 </span>
-                <h2 className="mt-2 text-lg font-semibold text-brand-navy">
-                  {area.title}
-                </h2>
-                <p className="mt-2.5 text-sm leading-relaxed text-brand-muted">
-                  {area.description}
-                </p>
-              </Card>
+                <div>
+                  <h3>{area.title}</h3>
+                  <p>{area.description}</p>
+                </div>
+              </li>
             ))}
-          </div>
-        </ContentSection>
-        <ContentSection
-          surface="soft"
-          dense
-          className="!bg-[rgba(244,247,251,0.78)]"
-          containerClassName="!max-w-[88rem] !pt-10 !pb-12 md:!pt-12 md:!pb-14 lg:!pt-14 lg:!pb-16"
-        >
-          <div className="mb-7 max-w-4xl md:mb-8">
-            <p className="section-label mb-3 text-brand-atlantic">Approach</p>
-            <h2 className="text-2xl font-semibold tracking-tight text-brand-navy md:text-3xl">
-              Built for real operations
+          </ol>
+        </div>
+      </section>
+
+      <section id="triton-labs" className="section tone-lab on-dark" aria-labelledby="labs-title">
+        <div className="shell">
+          <p className="kicker">Research and development division of Blue Atlantic Technologies</p>
+          <div className="page-intro__grid">
+            <h2 id="labs-title" className="h-display">
+              Triton Labs
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-brand-muted md:text-lg">
-              Blue Atlantic does not approach technology as decoration. Systems
-              are designed to solve real problems, automate everyday tasks, reduce
-              manual work, improve visibility, support clear workflows, and help
-              organizations operate with stronger standards.
+            <p className="lead !mt-0">
+              Research. Intelligence. Innovation. Triton Labs pursues long-term technical
+              work on intelligent systems, computational methods and machine learning.
             </p>
           </div>
-          <div className="grid gap-5 md:grid-cols-3 md:gap-6">
-            {operationalPrinciples.map((item, index) => (
-              <Card
-                key={item.title}
-                hover
-                className={`${whyAccentClasses[index % whyAccentClasses.length]} !p-6 md:!p-7`}
-              >
-                <h3 className="text-base font-semibold text-brand-navy">
-                  {item.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-brand-muted">
-                  {item.description}
-                </p>
-              </Card>
+
+          <div className="rows mt-16">
+            {researchThemes.map((theme) => (
+              <div key={theme.title} className="row">
+                <h3 className="h-item">{theme.title}</h3>
+                <p>{theme.description}</p>
+              </div>
             ))}
           </div>
-        </ContentSection>
-        <ContentSection
-          surface="slate"
-          dense
-          className="!bg-[rgba(232,237,244,0.88)]"
-          containerClassName="!max-w-[88rem] !pt-10 !pb-14 md:!pt-12 md:!pb-16 lg:!pt-14 lg:!pb-20"
-        >
-          <div className="ba-technology-cta-panel mx-auto max-w-4xl px-6 py-10 text-center md:px-10 md:py-12">
-            <h2 className="text-2xl font-semibold tracking-tight text-brand-navy md:text-3xl">
-              Need a system built?
+
+          <div className="split mt-20">
+            <div>
+              <h3 className="h-item">Research areas</h3>
+              <p className="fine mt-3">
+                Triton Labs is a research division. It does not provide investment
+                management, brokerage or financial advisory services.
+              </p>
+            </div>
+            <ol className="lab-index !mt-0">
+              {researchAreas.map((area, index) => (
+                <li key={area}>
+                  <span className="mono" aria-hidden="true">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  {area}
+                </li>
+              ))}
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section className="section tone-ink on-dark" aria-labelledby="triton-title">
+        <div className="shell split split--even items-start">
+          <div>
+            <p className="kicker !text-[var(--cyan)]">Internal research initiative</p>
+            <h2 id="triton-title" className="h-section">
+              {triton.name}
             </h2>
-            <p className="mx-auto mt-4 max-w-3xl text-base leading-relaxed text-brand-muted md:text-lg">
-              Blue Atlantic is available for conversations with businesses,
-              institutions, and partners that need practical technology systems,
-              workflow automation, operational dashboards, or digital products
-              designed around real problems, regional context, and long-term
-              maintainability.
-            </p>
-            <div className="mt-8 flex flex-col items-center justify-center gap-4 sm:flex-row">
-              <Button href="/contact" variant="primary">
-                Start a technology conversation
-              </Button>
-              <Button href="/companies" variant="secondary">
-                View platforms and systems
-              </Button>
+            <p className="lead">{getPlatform("triton").description}</p>
+            <div className="mt-10 max-w-[20rem]">
+              <PlatformLogo id="triton" />
             </div>
           </div>
-        </ContentSection>
-      </div>
+          <div>
+            <dl className="record !mt-0">
+              {triton.record.map((item) => (
+                <div key={item.term}>
+                  <dt>{item.term}</dt>
+                  <dd>{item.detail}</dd>
+                </div>
+              ))}
+            </dl>
+            <p className="fine mt-6">{getPlatform("triton").note}</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="section tone-paper" aria-labelledby="direction-title">
+        <div className="shell split">
+          <div>
+            <p className="kicker">Long-term direction</p>
+            <h2 id="direction-title" className="h-section">
+              Where the technology work is heading
+            </h2>
+          </div>
+          <div className="rows">
+            {direction.map((item) => (
+              <div key={item.title} className="row">
+                <h3 className="h-item">{item.title}</h3>
+                <p>{item.description}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section tone-white" aria-labelledby="collaborate-title">
+        <div className="shell split">
+          <h2 id="collaborate-title" className="h-section">
+            Talk to us about technology
+          </h2>
+          <div>
+            <p className="lead !mt-0">
+              If your organization has an operational problem that software could solve, or
+              you want to discuss research collaboration, we are open to a conversation.
+            </p>
+            <div className="actions">
+              <Link href="/contact" className="btn btn--solid">
+                Start a conversation
+              </Link>
+              <Link href="/companies" className="btn btn--outline">
+                View platforms
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
