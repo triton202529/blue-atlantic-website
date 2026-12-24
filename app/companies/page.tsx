@@ -9,7 +9,7 @@ import { getPlatform, type Platform } from "@/lib/platforms";
 export const metadata: Metadata = buildPageMetadata({
   title: "Platforms",
   description:
-    "Blue Atlantic\u2019s own platforms: EliteHire Pro and Sentinel are available now; Tropicash, Tropicart and Talkledger are in development; TRITON is an internal research system.",
+    "Blue Atlantic’s portfolio of platforms, products and intelligent systems. EliteHire Pro and Sentinel are available now. Tropicash, Tropicart and Talkledger are in development. TRITON is an internal research system.",
   path: "/companies",
 });
 
@@ -28,7 +28,7 @@ function Product({ platform }: { platform: Platform }) {
         <h3 id={`${platform.id}-name`} className="product__name">
           {platform.name}
         </h3>
-        <p className="product__category">{platform.category}</p>
+        <p className="product__category">{platform.portfolioCategory ?? platform.category}</p>
         <p className="product__summary">{platform.summary}</p>
 
         <h4>{platform.status === "development" ? "Planned capabilities" : "Capabilities"}</h4>
@@ -40,8 +40,8 @@ function Product({ platform }: { platform: Platform }) {
 
         {platform.note ? <p className="product__note">{platform.note}</p> : null}
 
-        {platform.link ? (
-          <div className="product__action">
+        <div className="product__action">
+          {platform.link ? (
             <a
               href={platform.link.href}
               target="_blank"
@@ -53,8 +53,8 @@ function Product({ platform }: { platform: Platform }) {
               {platform.link.label}
               <span className="sr-only"> (opens in a new tab)</span>
             </a>
-          </div>
-        ) : null}
+          ) : null}
+        </div>
       </div>
     </article>
   );
@@ -69,9 +69,12 @@ export default function PlatformsPage() {
         <div className="shell">
           <p className="kicker">Platforms</p>
           <h1 id="page-title" className="h-page max-w-[18em]">
-            A Portfolio Built for Real-World Opportunity.
+            A Portfolio Built for <span className="headline-keep">Real-World</span> Opportunity.
           </h1>
-          <p className="lead">The products and systems Blue Atlantic builds for itself.</p>
+          <p className="lead platforms-lead">
+            Discover the platforms, products and intelligent systems developed by Blue Atlantic to
+            address real-world challenges and create new opportunities.
+          </p>
           <nav aria-label="Portfolio by status">
             <ul className="jump">
               <li>
@@ -109,7 +112,9 @@ export default function PlatformsPage() {
           <h2 id="development-title" className="kicker">
             In development
           </h2>
-          <p className="fine mb-10">These platforms are not yet commercially available.</p>
+          <p className="fine mb-10">
+            These platforms are currently in development and are not yet commercially available.
+          </p>
           <div className="products products--three">
             <Product platform={getPlatform("tropicash")} />
             <Product platform={getPlatform("tropicart")} />
@@ -151,7 +156,8 @@ export default function PlatformsPage() {
               Need something built for you?
             </h2>
             <p className="lead">
-              Our technology division develops software and systems for clients.
+              Through Blue Atlantic Technologies, we develop custom software, digital platforms and
+              intelligent systems tailored to the needs of businesses and organizations.
             </p>
           </div>
           <div className="actions !mt-0">

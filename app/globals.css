@@ -233,6 +233,14 @@
   line-height: 1.6;
 }
 
+.platforms-lead {
+  max-width: 40em;
+}
+
+.headline-keep {
+  white-space: nowrap;
+}
+
 .prose {
   max-width: 62ch;
   margin-top: 1.5rem;
@@ -1378,15 +1386,65 @@
   padding-top: 1.5rem;
 }
 
+.product__action:empty {
+  display: none;
+}
+
 @media (min-width: 48rem) {
   .products--two {
     grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+
+  .products--two .product {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 8;
+    gap: 0;
+    align-content: start;
+  }
+
+  .products--two .product__logo {
+    margin-bottom: 1.5rem;
+  }
+
+  .products--two .product__body {
+    display: contents;
+  }
+
+  .products--two .product__action {
+    align-self: end;
+    margin-top: 0;
   }
 }
 
 @media (min-width: 64rem) {
   .products--three {
     grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+  }
+
+  .products--three .product {
+    display: grid;
+    grid-template-rows: subgrid;
+    grid-row: span 9;
+    gap: 0;
+    align-content: start;
+  }
+
+  .products--three .product__logo {
+    margin-bottom: 1.5rem;
+  }
+
+  .products--three .product__body {
+    display: contents;
+  }
+
+  .products--three .product__action,
+  .products--three .product__action:empty {
+    display: block;
+    align-self: end;
+    margin-top: 0;
   }
 }
 
@@ -1849,6 +1907,27 @@
   font-weight: 600;
   letter-spacing: -0.03em;
   line-height: 1;
+}
+
+.product .logo-plate--talkledger {
+  background: var(--white);
+}
+
+.product .logo-plate--talkledger span {
+  position: relative;
+  padding-bottom: 0.28em;
+  font-size: 12cqw;
+  letter-spacing: -0.035em;
+}
+
+.product .logo-plate--talkledger span::after {
+  content: "";
+  position: absolute;
+  right: 12%;
+  bottom: 0;
+  left: 12%;
+  height: 1px;
+  background: var(--gold);
 }
 
 /* ------------------------------------------------------------------ */

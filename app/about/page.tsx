@@ -10,7 +10,7 @@ import { platforms } from "@/lib/platforms";
 export const metadata: Metadata = buildPageMetadata({
   title: "About",
   description:
-    "Blue Atlantic Inc. is a Caribbean-born enterprise group. Read about its vision, business philosophy, corporate structure and Caribbean heritage.",
+    "Blue Atlantic Inc. is a Caribbean-born enterprise group. Read about its vision, business philosophy, Technology and Research Structure, and Caribbean heritage.",
   path: "/about",
 });
 

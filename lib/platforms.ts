@@ -26,6 +26,8 @@ export interface Platform {
   category: string;
   status: PlatformStatus;
   summary: string;
+  /** Platforms-page category when it differs from the homepage label. */
+  portfolioCategory?: string;
   description: string;
   /** Clarifies what is not yet available. */
   note?: string;
@@ -41,15 +43,18 @@ export const platforms: readonly Platform[] = [
     category: "Digital wallet and payments",
     status: "development",
     summary:
-      "A Caribbean digital wallet and payment infrastructure platform, currently under development.",
+      "A Caribbean financial technology platform designed to simplify digital payments, money transfers and access to financial services.",
     capabilities: [
+      "Digital wallet management",
       "Local and regional money transfers",
-      "Wallet balance management",
-      "Future financial service integrations",
+      "Digital payment infrastructure",
+      "Merchant payment solutions",
+      "Financial service integrations",
+      "Payment and settlement infrastructure",
     ],
     description:
-      "Tropicash is a Caribbean digital wallet and payment infrastructure platform currently under development. It is planned to help individuals and businesses send and receive money locally and regionally, manage wallet balances and support future financial service integrations.",
-    note: "No payment, wallet or remittance services are offered today.",
+      "A Caribbean financial technology platform designed to simplify digital payments, money transfers and access to financial services.",
+    note: "Tropicash is currently in development. Payment, wallet and remittance services are not yet commercially available.",
   },
   {
     id: "tropicart",
@@ -57,16 +62,19 @@ export const platforms: readonly Platform[] = [
     category: "Ecommerce marketplace",
     status: "development",
     summary:
-      "A Caribbean ecommerce marketplace under development, intended to connect buyers and sellers.",
+      "A Caribbean ecommerce marketplace designed to connect consumers, retailers, wholesalers and independent businesses through a unified digital shopping experience.",
     capabilities: [
-      "Marketplace for retailers, distributors and independent businesses",
-      "Wider access to regional products",
-      "Cross-island trade",
+      "Multi-vendor marketplace",
+      "Merchant storefronts",
+      "Product and inventory management",
+      "Digital checkout and order management",
+      "Merchant management dashboards",
+      "Regional commerce and distribution",
     ],
     description:
-      "Tropicart is a Caribbean ecommerce marketplace currently under development. It is intended to connect shoppers with retailers, distributors and independent businesses, widen access to regional products and create new opportunities for cross-island trade.",
-    note: "The website is pre-launch: shopping, payments, merchant payouts and regional shipping are not yet available.",
-    link: { label: "Visit Tropicart website", href: "https://tropicart.pages.dev" },
+      "A Caribbean ecommerce marketplace designed to connect consumers, retailers, wholesalers and independent businesses through a unified digital shopping experience.",
+    note: "Tropicart is preparing for launch. Marketplace transactions, live payments, merchant payouts and regional shipping services are not yet commercially available.",
+    link: { label: "Visit Tropicart Website", href: "https://tropicart.pages.dev" },
   },
   {
     id: "elitehire-solutions",
@@ -89,17 +97,18 @@ export const platforms: readonly Platform[] = [
     id: "talkledger",
     name: "Talkledger",
     category: "Voice recording and note-taking",
+    portfolioCategory: "Voice recording and intelligent note-taking",
     status: "development",
     summary:
-      "Voice recording and intelligent note-taking, designed for transcription and organized audio notes.",
+      "An intelligent voice recording and note-taking application designed to turn conversations, meetings, interviews and personal recordings into organized, searchable audio notes and transcripts.",
     description:
-      "Talkledger is a voice recording and intelligent note-taking platform designed to support transcription and organized audio notes for conversations, interviews, meetings and personal use.",
+      "An intelligent voice recording and note-taking application designed to turn conversations, meetings, interviews and personal recordings into organized, searchable audio notes and transcripts.",
     note: "Not yet publicly launched or available for download.",
     capabilities: [
       "Voice recording",
       "Offline audio recording and playback",
       "Audio transcription",
-      "Speaker identification through transcript speaker labels",
+      "Speaker-labeled transcripts",
       "Transcript search",
       "Transcript translation",
       "Audio playback controls",
