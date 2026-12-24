@@ -1,5 +1,4 @@
 import Image from "next/image";
-import PhotoCredit from "@/components/PhotoCredit";
 import type { SiteImage } from "@/lib/images";
 
 interface SiteFigureProps {
@@ -9,7 +8,7 @@ interface SiteFigureProps {
   preload?: boolean;
 }
 
-/** Photograph with its attribution. */
+/** Photograph. Attribution required by the license is published on the legal page. */
 export default function SiteFigure({
   image,
   sizes,
@@ -28,9 +27,6 @@ export default function SiteFigure({
           style={image.position ? { objectPosition: image.position } : undefined}
         />
       </div>
-      <figcaption>
-        <PhotoCredit image={image} />
-      </figcaption>
     </figure>
   );
 }

@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import PhotoCredit from "@/components/PhotoCredit";
 import PlatformLogo from "@/components/PlatformLogo";
 import SiteFigure from "@/components/SiteFigure";
 import StatusLabel from "@/components/StatusLabel";
 import { commercialCapabilities, researchCapabilities } from "@/lib/divisions";
-import { calibishieCoast, indianRiver, princeRupertBay, syndicateFalls } from "@/lib/images";
+import { calibishieCoast, indianRiver } from "@/lib/images";
 import { inquiryPaths, researchProjectHref, technologyProjectHref } from "@/lib/inquiries";
 import { platforms } from "@/lib/platforms";
 
@@ -61,7 +60,7 @@ export default function HomePage() {
           />
         </div>
         <div className="shell hero__content">
-          <p className="kicker !text-[var(--gold-light)]">Blue Atlantic Inc.</p>
+          <p className="kicker hero__kicker">Blue Atlantic Inc.</p>
           <h1 id="hero-title" className="h-display">
             Building the Future of Caribbean Enterprise.
           </h1>
@@ -78,9 +77,6 @@ export default function HomePage() {
             </a>
           </div>
         </div>
-        <p className="hero__credit">
-          <PhotoCredit image={calibishieCoast} />
-        </p>
       </section>
 
       <section className="section section--tight tone-paper" aria-labelledby="intro-title">
@@ -185,18 +181,8 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="section tone-paper" aria-labelledby="roots-title">
+      <section className="section section--tight tone-paper" aria-labelledby="roots-title">
         <div className="shell roots">
-          <SiteFigure
-            image={princeRupertBay}
-            sizes="(max-width: 62rem) 100vw, 52rem"
-            className="roots__bay"
-          />
-          <SiteFigure
-            image={syndicateFalls}
-            sizes="(max-width: 62rem) 50vw, 26rem"
-            className="roots__falls"
-          />
           <div className="roots__text">
             <p className="kicker">Portsmouth, Dominica and beyond</p>
             <h2 id="roots-title" className="h-section">
@@ -213,7 +199,7 @@ export default function HomePage() {
           </div>
           <SiteFigure
             image={indianRiver}
-            sizes="(max-width: 62rem) 100vw, 44rem"
+            sizes="(max-width: 62rem) 100vw, 40rem"
             className="roots__river"
           />
         </div>

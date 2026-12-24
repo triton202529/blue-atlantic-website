@@ -1,6 +1,7 @@
 /**
  * Site photography: genuine photographs of Dominica. Sources, licenses and
  * modifications are recorded in docs/BA_WEB_03_PHOTOGRAPHY_REGISTER.md.
+ * Required public attribution is published on the Legal information page.
  * A place shown in a photograph is not owned or occupied by Blue Atlantic.
  */
 
@@ -83,6 +84,7 @@ export const indianRiver: SiteImage = {
   sourceUrl: "https://commons.wikimedia.org/wiki/File:Auf_dem_Indian_River.jpg",
   license: "CC BY 4.0",
   licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+  position: "50% 46%",
 };
 
 export const syndicateFalls: SiteImage = {

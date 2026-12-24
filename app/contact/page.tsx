@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import PhotoCredit from "@/components/PhotoCredit";
 import { hampsteadBeach } from "@/lib/images";
 import { inquiryHref, inquiryPaths } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
@@ -40,9 +39,6 @@ export default function ContactPage() {
               style={hampsteadBeach.position ? { objectPosition: hampsteadBeach.position } : undefined}
             />
           </div>
-          <figcaption>
-            <PhotoCredit image={hampsteadBeach} />
-          </figcaption>
         </figure>
       </section>
 

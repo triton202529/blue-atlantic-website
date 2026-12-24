@@ -1,5 +1,12 @@
 import type { Metadata } from "next";
 import PageIntro from "@/components/PageIntro";
+import {
+  calibishieCoast,
+  hampsteadBeach,
+  indianRiver,
+  indianRiverPanorama,
+  pointeBaptiste,
+} from "@/lib/images";
 import { buildPageMetadata } from "@/lib/page-metadata";
 
 export const metadata: Metadata = buildPageMetadata({
@@ -48,6 +55,34 @@ const legalSections = [
   },
 ];
 
+const photographCredits = [
+  {
+    title: "Calibishie (Dominica)",
+    image: calibishieCoast,
+    use: "Homepage",
+  },
+  {
+    title: "Auf dem Indian River",
+    image: indianRiver,
+    use: "Homepage",
+  },
+  {
+    title: "Indian River",
+    image: indianRiverPanorama,
+    use: "About",
+  },
+  {
+    title: "Pointe Baptiste, Dominica 001",
+    image: pointeBaptiste,
+    use: "About",
+  },
+  {
+    title: "Hampstead Beach (Dominica)",
+    image: hampsteadBeach,
+    use: "Contact",
+  },
+];
+
 export default function LegalPage() {
   return (
     <>
@@ -66,6 +101,9 @@ export default function LegalPage() {
                   <a href={`#${section.id}`}>{section.title}</a>
                 </li>
               ))}
+              <li>
+                <a href="#photograph-attribution">Photograph attribution</a>
+              </li>
             </ul>
           </nav>
           <div className="rows">
@@ -75,6 +113,33 @@ export default function LegalPage() {
                 <p className="prose !mt-3">{section.content}</p>
               </section>
             ))}
+            <section id="photograph-attribution" className="py-8">
+              <h2 className="h-item">Photograph attribution</h2>
+              <p className="prose !mt-3">
+                Some photographs on this website are used under Creative Commons licenses
+                that require attribution. Each notice below identifies the work, the
+                creator, the source, and the license. The displayed files have been resized
+                and re-encoded, and the page layout may crop them. Adaptations of works
+                licensed under CC BY-SA 3.0 remain available under that same license. Each
+                license includes the licensor&apos;s disclaimer of warranties. These notices
+                do not imply that a photographer endorses Blue Atlantic Inc.
+              </p>
+              <ul className="photo-attribution">
+                {photographCredits.map((credit) => (
+                  <li key={credit.image.src}>
+                    {credit.title}. {credit.use}. Photograph by{" "}
+                    <a href={credit.image.sourceUrl} target="_blank" rel="noopener noreferrer">
+                      {credit.image.author}
+                    </a>
+                    ,{" "}
+                    <a href={credit.image.licenseUrl} target="_blank" rel="noopener noreferrer">
+                      {credit.image.license}
+                    </a>
+                    . Resized; may be cropped.
+                  </li>
+                ))}
+              </ul>
+            </section>
           </div>
         </div>
       </section>

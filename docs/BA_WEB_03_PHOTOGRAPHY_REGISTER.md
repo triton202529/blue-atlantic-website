@@ -21,9 +21,9 @@ are generated office scenes, not photographs, and are not used.
 | 4 | `indian-river-panorama.webp` | Indian River, Portsmouth | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | About, complementary |
 | 5 | `fort-shirley-buildings.webp` | Fort Shirley buildings | CareAhLine | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | About, complementary |
 | 6 | `hampstead-beach.webp` | Hampstead Beach | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Contact |
-| 7 | `prince-rupert-bay-portsmouth.webp` | Prince Rupert Bay and Portsmouth | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Home, Caribbean Roots |
+| 7 | `prince-rupert-bay-portsmouth.webp` | Prince Rupert Bay and Portsmouth | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Retained asset; not displayed after BA-WEB-03A |
 | 8 | `indian-river.webp` | Indian River, Portsmouth | Kay von der Küste | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Home, Caribbean Roots |
-| 9 | `syndicate-falls.webp` | Syndicate Falls | CareAhLine | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Home, Caribbean Roots |
+| 9 | `syndicate-falls.webp` | Syndicate Falls | CareAhLine | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Retained asset; not displayed after BA-WEB-03A |
 
 No photograph appears on more than one page. Calibishie, Pointe Baptiste and Hampstead are
 on the north coast of Dominica and are labeled that way. They are not labeled as Portsmouth.
@@ -43,7 +43,9 @@ on the north coast of Dominica and are labeled that way. They are not labeled as
 | 9 | `Syndicate Falls Dominica 2026.jpg` | [Commons](https://commons.wikimedia.org/wiki/File:Syndicate_Falls_Dominica_2026.jpg) | GPS 15.517314, -61.429386 | 1416x2048 | `93d7926ade84fab7d50fe086311c5bbfc71bb4ee` |
 
 CC0 files are self-declared by the uploader. That declaration has not been independently
-confirmed. CC BY and CC BY-SA files require the visible credit already shown on the page.
+confirmed. Commons metadata for the displayed CC0 files records `AttributionRequired: false`.
+CC BY and CC BY-SA files require attribution. Since BA-WEB-03A that attribution is published
+on the Legal information page, not beside the photographs. See the attribution section below.
 
 ## Modifications
 
@@ -68,8 +70,31 @@ served by the site.
 
 ## Attribution
 
-Each photograph carries a visible credit: place, author linked to the source page, license
-linked to its terms, and "resized; may be cropped."
+BA-WEB-03A removed visible photographic captions from the public pages. Descriptive alt text
+remains.
+
+Checked on 23 December 2026 against the Creative Commons legal codes and the Commons
+`AttributionRequired` metadata:
+
+| Work | License | Attribution required | Centralized attribution |
+|---|---|---|---|
+| Calibishie (Dominica) | CC BY-SA 3.0 | Yes | Permitted. The license allows the credit in any reasonable manner. |
+| Auf dem Indian River | CC BY 4.0 | Yes | Permitted. Section 3(a)(2) allows a URI to a resource that contains the required information. |
+| Indian River | CC BY-SA 3.0 | Yes | Permitted, same basis as the other CC BY-SA 3.0 works. |
+| Pointe Baptiste, Dominica 001 | CC BY-SA 3.0 | Yes | Permitted. |
+| Hampstead Beach (Dominica) | CC BY-SA 3.0 | Yes | Permitted. |
+| Fort Shirley, Dominica, 2026 | CC0 1.0 | No | Public credit is not required. |
+| Fort Shirley, Dominica, 2026 (telephoto) | CC0 1.0 | No | Public credit is not required. |
+| Portsmouth (Dominica), Prince Rupert Bay | CC BY-SA 3.0 | Yes, if displayed | Not displayed after BA-WEB-03A. |
+| Syndicate Falls Dominica 2026 | CC0 1.0 | No | Not displayed after BA-WEB-03A. |
+
+The Legal information page, linked from the footer of every page, lists each displayed work
+that requires attribution: title, creator linked to the Commons source, license linked to its
+terms, and the notice that the file was resized and may be cropped. CC BY-SA adaptations
+remain available under CC BY-SA 3.0. No author requested a different attribution method.
+
+Prince Rupert Bay and Syndicate Falls remain in the repository as approved assets. They are
+no longer requested by a public page.
 
 ## Removed from the public site in this phase
 
