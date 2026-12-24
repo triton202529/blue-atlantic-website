@@ -28,7 +28,7 @@ const philosophy = [
   {
     title: "Responsible innovation",
     description:
-      "We say what is available, what is still being built and what is research.",
+      "We pursue innovation with integrity, accountability and a commitment to creating lasting value.",
   },
   {
     title: "Technology-enabled growth",
@@ -124,9 +124,9 @@ export default function AboutPage() {
         <div className="shell">
           <div className="section-head">
             <div>
-              <p className="kicker">Corporate structure</p>
+              <p className="kicker">Technology &amp; research</p>
               <h2 id="structure-title" className="h-section">
-                Our Corporate Structure
+                Our Technology and Research Structure
               </h2>
             </div>
             <Link href="/technology" className="arrow-link">
@@ -192,13 +192,15 @@ export default function AboutPage() {
             </h2>
             <div className="prose">
               <p>
-                The region shapes which problems we take on: moving money, reaching
-                customers, finding work and keeping accountable records.
+                Our Caribbean heritage shapes our perspective, our ambitions and the
+                opportunities we pursue. We believe the region has the talent, creativity
+                and potential to build businesses and technologies that extend far beyond
+                its shores.
               </p>
               <p>
-                Our strategic direction is to carry platforms in development toward
-                readiness, grow client work we can deliver well, deepen research through
-                Triton Labs and take on new areas with care.
+                From developing digital platforms and enterprise systems to exploring
+                emerging technologies through Triton Labs, Blue Atlantic is committed to
+                building lasting capabilities with regional roots and a global outlook.
               </p>
             </div>
             <div className="actions">

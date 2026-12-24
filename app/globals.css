@@ -845,7 +845,7 @@
 
   .heritage__photo .figure__frame {
     aspect-ratio: auto;
-    height: clamp(320px, 27vw, 380px);
+    height: clamp(340px, 28vw, 400px);
   }
 }
 
@@ -1204,6 +1204,10 @@
 }
 
 @media (min-width: 72rem) {
+  .chain {
+    container-type: inline-size;
+  }
+
   .chain,
   .chain li {
     display: flex;
@@ -1211,19 +1215,21 @@
 
   .chain li {
     flex: 1;
+    min-width: 0;
     align-items: flex-start;
   }
 
   .chain ul {
     display: flex;
     flex: 1;
-    margin: 2.5rem 0 0;
+    min-width: 0;
+    margin: 2.75rem 0 0;
     padding: 0;
     border: 0;
   }
 
   .chain__node {
-    width: 15rem;
+    width: calc((100cqw - 4.5rem) / 4);
     flex: none;
     margin: 0;
   }
@@ -1233,7 +1239,7 @@
     width: 1.5rem;
     height: 1px;
     flex: none;
-    margin-top: 2.25rem;
+    margin-top: 2.35rem;
     background: var(--gold);
   }
 }
