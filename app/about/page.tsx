@@ -1,12 +1,8 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import SiteFigure from "@/components/SiteFigure";
-import {
-  fortShirleyBuildings,
-  fortShirleyFromBay,
-  indianRiverPanorama,
-  pointeBaptiste,
-} from "@/lib/images";
+import { fortShirleyFromBay, pointeBaptiste } from "@/lib/images";
 import { corporateInquiryHref } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
 import { platforms } from "@/lib/platforms";
@@ -49,13 +45,23 @@ const philosophy = [
 export default function AboutPage() {
   return (
     <>
-      <section className="masthead tone-paper" aria-labelledby="about-title">
-        <div className="shell">
-          <p className="kicker">About Blue Atlantic</p>
-          <h1 id="about-title" className="h-display max-w-[14em]">
-            Building with Purpose. Thinking Long Term.
+      <section className="about-hero on-dark" aria-labelledby="about-title">
+        <div className="about-hero__media">
+          <Image
+            src={fortShirleyFromBay.src}
+            alt={fortShirleyFromBay.alt}
+            fill
+            sizes="100vw"
+            preload
+          />
+        </div>
+        <div className="shell about-hero__content">
+          <p className="kicker about-hero__kicker">About Blue Atlantic</p>
+          <h1 id="about-title" className="h-display">
+            Building with Purpose.
+            <br />
+            Thinking Long Term.
           </h1>
-          <SiteFigure image={fortShirleyFromBay} sizes="100vw" className="figure--panorama" preload />
         </div>
       </section>
 
@@ -87,9 +93,9 @@ export default function AboutPage() {
           <h2 id="vision-title" className="h-page mx-auto max-w-[18em]">
             To build a diversified and enduring Caribbean enterprise group.
           </h2>
-          <p className="lead mx-auto">
-            This is the ambition that guides our decisions. It describes where we intend to
-            go, not where we claim to be today.
+          <p className="vision-note">
+            Our vision guides the businesses we develop, the technologies we create and the
+            opportunities we pursue for the long term.
           </p>
         </div>
       </section>
@@ -120,7 +126,7 @@ export default function AboutPage() {
             <div>
               <p className="kicker">Corporate structure</p>
               <h2 id="structure-title" className="h-section">
-                Clear lines between company, divisions and research
+                Our Corporate Structure
               </h2>
             </div>
             <Link href="/technology" className="arrow-link">
@@ -172,30 +178,13 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="section tone-white" aria-labelledby="places-title">
-        <div className="shell">
-          <p className="kicker">Portsmouth and northern Dominica</p>
-          <h2 id="places-title" className="h-section">
-            Indian River and Fort Shirley
-          </h2>
-          <div className="place-strip">
-            <SiteFigure
-              image={indianRiverPanorama}
-              sizes="(max-width: 62rem) 100vw, 46rem"
-              className="place-strip__wide"
-            />
-            <SiteFigure
-              image={fortShirleyBuildings}
-              sizes="(max-width: 62rem) 100vw, 28rem"
-              className="place-strip__side"
-            />
-          </div>
-        </div>
-      </section>
-
       <section className="tone-paper" aria-labelledby="heritage-title">
-        <div className="shell feature-split">
-          <SiteFigure image={pointeBaptiste} sizes="(max-width: 62rem) 100vw, 46rem" />
+        <div className="shell heritage">
+          <SiteFigure
+            image={pointeBaptiste}
+            sizes="(max-width: 62rem) 100vw, 36rem"
+            className="heritage__photo"
+          />
           <div>
             <p className="kicker">Caribbean heritage</p>
             <h2 id="heritage-title" className="h-section">

@@ -4,7 +4,6 @@ import {
   calibishieCoast,
   hampsteadBeach,
   indianRiver,
-  indianRiverPanorama,
   pointeBaptiste,
 } from "@/lib/images";
 import { buildPageMetadata } from "@/lib/page-metadata";
@@ -65,11 +64,6 @@ const photographCredits = [
     title: "Auf dem Indian River",
     image: indianRiver,
     use: "Homepage",
-  },
-  {
-    title: "Indian River",
-    image: indianRiverPanorama,
-    use: "About",
   },
   {
     title: "Pointe Baptiste, Dominica 001",
