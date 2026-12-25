@@ -816,6 +816,10 @@
   padding-block: var(--section-y);
 }
 
+.heritage__photo {
+  width: min(100%, 28rem);
+}
+
 .heritage__photo .figure__frame {
   aspect-ratio: 16 / 9;
 }
@@ -849,6 +853,10 @@
   .heritage {
     grid-template-columns: minmax(0, 45fr) minmax(0, 55fr);
     gap: clamp(2.25rem, 4vw, 3.75rem);
+  }
+
+  .heritage__photo {
+    width: auto;
   }
 
   .heritage__photo .figure__frame {
@@ -1066,21 +1074,165 @@
   color: var(--atlantic);
 }
 
+.roots__river {
+  width: 15.5rem;
+  max-width: 100%;
+  justify-self: start;
+}
+
 .roots__river .figure__frame {
   aspect-ratio: 16 / 9;
 }
 
-@media (min-width: 62rem) {
-  .roots {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-    gap: clamp(2rem, 3.5vw, 3.25rem);
+@media (min-width: 40rem) {
+  .roots__river {
+    width: 29rem;
   }
 }
 
-@media (min-width: 80rem) {
-  .roots__river .figure__frame {
-    aspect-ratio: auto;
-    height: clamp(350px, 26vw, 390px);
+@media (min-width: 62rem) {
+  .roots__river {
+    width: 27.5rem;
+  }
+}
+
+@media (min-width: 62rem) {
+  .roots {
+    grid-template-columns: minmax(0, 1.35fr) auto;
+    gap: clamp(2rem, 3.5vw, 3.25rem);
+  }
+
+  .roots__river {
+    justify-self: end;
+  }
+}
+
+.heritage__signature {
+  margin: 1.15rem 0 0;
+  color: var(--atlantic);
+  font-size: clamp(1.125rem, 1.6vw, 1.375rem);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
+}
+
+.contact-signature {
+  margin: 1.15rem 0 0;
+  color: var(--gold-light);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.4;
+}
+
+.brand-close {
+  padding-block: clamp(2.75rem, 5vw, 4rem);
+}
+
+.brand-close__grid {
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+}
+
+.brand-close__title {
+  max-width: 16em;
+  margin: 0;
+  font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+}
+
+.brand-close__text {
+  max-width: 36em;
+  margin: 1rem 0 0;
+  color: var(--on-dark-muted);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.brand-close .actions {
+  margin-top: 1.5rem;
+}
+
+.brand-close__photo {
+  width: 15rem;
+  max-width: 100%;
+}
+
+.brand-close__photo .figure__frame {
+  aspect-ratio: 16 / 9;
+}
+
+@media (min-width: 40rem) {
+  .brand-close__photo {
+    width: 18rem;
+  }
+}
+
+@media (min-width: 62rem) {
+  .brand-close__grid {
+    grid-template-columns: minmax(0, 1.45fr) auto;
+    gap: clamp(2rem, 4vw, 3.5rem);
+  }
+
+  .brand-close__photo {
+    justify-self: end;
+  }
+}
+
+/* CSS-only editorial treatment. Adjust the custom properties to retune it. */
+.photo-editorial {
+  --photo-rotate: -1.5deg;
+  --photo-glow-color: rgba(21, 95, 153, 0.34);
+  --photo-glow-spread: 1.6rem;
+  --photo-edge: rgba(6, 18, 31, 0.28);
+  position: relative;
+  isolation: isolate;
+  padding: 0.9rem;
+}
+
+.photo-editorial--right {
+  --photo-rotate: 1.5deg;
+}
+
+.photo-editorial::before {
+  content: "";
+  position: absolute;
+  inset: 0.15rem;
+  z-index: 0;
+  border-radius: 1.25rem;
+  background: radial-gradient(ellipse at center, var(--photo-glow-color), transparent 72%);
+  pointer-events: none;
+}
+
+.photo-editorial .figure__frame {
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  transform: rotate(var(--photo-rotate));
+  box-shadow: 0 0 var(--photo-glow-spread) rgba(18, 74, 122, 0.22);
+}
+
+.photo-editorial .figure__frame img {
+  -webkit-mask-image: radial-gradient(ellipse 82% 78% at 50% 48%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(ellipse 82% 78% at 50% 48%, #000 62%, transparent 100%);
+}
+
+.photo-editorial .figure__frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 58%, var(--photo-edge) 100%);
+}
+
+@media (max-width: 40rem) {
+  .photo-editorial {
+    --photo-rotate: 0deg;
+    padding: 0.55rem;
   }
 }
 

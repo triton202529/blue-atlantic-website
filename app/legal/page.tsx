@@ -5,6 +5,7 @@ import {
   hampsteadBeach,
   indianRiver,
   pointeBaptiste,
+  princeRupertBay,
 } from "@/lib/images";
 import { buildPageMetadata } from "@/lib/page-metadata";
 
@@ -63,6 +64,11 @@ const photographCredits = [
   {
     title: "Auf dem Indian River",
     image: indianRiver,
+    use: "Homepage",
+  },
+  {
+    title: "Portsmouth (Dominica)",
+    image: princeRupertBay,
     use: "Homepage",
   },
   {

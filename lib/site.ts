@@ -3,6 +3,12 @@ export const intendedProductionUrl = "https://blueatlantic.co";
 
 export const contactEmail = "contact@blueatlantic.co";
 
+/** Approved client-facing slogan. Preserve wording and punctuation. */
+export const clientSlogan = "Your future looks bright with Blue Atlantic.";
+
+/** Approved corporate brand signature. Preserve wording and punctuation. */
+export const brandSignature = "Caribbean roots. Global ambitions. A brighter future.";
+
 export const contactHref = `mailto:${contactEmail}`;
 
 /** Owner-approved WhatsApp contact. International form has no punctuation. */

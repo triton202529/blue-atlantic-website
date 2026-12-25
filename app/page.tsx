@@ -5,9 +5,10 @@ import PlatformLogo from "@/components/PlatformLogo";
 import SiteFigure from "@/components/SiteFigure";
 import StatusLabel from "@/components/StatusLabel";
 import { commercialCapabilities, researchCapabilities } from "@/lib/divisions";
-import { calibishieCoast, indianRiver } from "@/lib/images";
+import { calibishieCoast, indianRiver, princeRupertBay } from "@/lib/images";
 import { inquiryPaths, researchProjectHref, technologyProjectHref } from "@/lib/inquiries";
 import { platforms } from "@/lib/platforms";
+import { clientSlogan } from "@/lib/site";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -199,8 +200,9 @@ export default function HomePage() {
           </div>
           <SiteFigure
             image={indianRiver}
-            sizes="(max-width: 62rem) 100vw, 40rem"
+            sizes="(max-width: 40rem) 15rem, 27rem"
             className="roots__river"
+            treatment="right"
           />
         </div>
       </section>
@@ -253,6 +255,32 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section className="brand-close tone-navy on-dark" aria-labelledby="brand-close-title">
+        <div className="shell brand-close__grid">
+          <div>
+            <p className="kicker">Blue Atlantic</p>
+            <h2 id="brand-close-title" className="brand-close__title">
+              {clientSlogan}
+            </h2>
+            <p className="brand-close__text">
+              We build businesses, develop technology and create opportunities that help
+              people and organizations move confidently into the future.
+            </p>
+            <div className="actions">
+              <Link href="/contact" className="btn btn--light">
+                Connect with Blue Atlantic
+              </Link>
+            </div>
+          </div>
+          <SiteFigure
+            image={princeRupertBay}
+            sizes="(max-width: 40rem) 15rem, 18rem"
+            className="brand-close__photo"
+            treatment="left"
+          />
         </div>
       </section>
     </>

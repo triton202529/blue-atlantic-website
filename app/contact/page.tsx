@@ -5,6 +5,7 @@ import { hampsteadBeach } from "@/lib/images";
 import { contactInquiryPaths, inquiryHref } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
 import {
+  clientSlogan,
   contactEmail,
   contactHref,
   whatsappDisplay,
@@ -31,6 +32,7 @@ export default function ContactPage() {
             Tell us about a project, a research challenge, a business opportunity or a
             potential partnership.
           </p>
+          <p className="contact-signature">{clientSlogan}</p>
           <ul className="contact-channels">
             <li>
               <p className="contact-channels__label">Email us</p>

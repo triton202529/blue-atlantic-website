@@ -6,6 +6,7 @@ import { fortShirleyFromBay, pointeBaptiste } from "@/lib/images";
 import { corporateInquiryHref } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
 import { platforms } from "@/lib/platforms";
+import { brandSignature } from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "About",
@@ -184,12 +185,14 @@ export default function AboutPage() {
             image={pointeBaptiste}
             sizes="(max-width: 62rem) 100vw, 36rem"
             className="heritage__photo"
+            treatment="left"
           />
           <div>
             <p className="kicker">Caribbean heritage</p>
             <h2 id="heritage-title" className="h-section">
               Rooted here, looking outward
             </h2>
+            <p className="heritage__signature">{brandSignature}</p>
             <div className="prose">
               <p>
                 Our Caribbean heritage shapes our perspective, our ambitions and the

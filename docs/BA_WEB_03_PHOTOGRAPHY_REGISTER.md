@@ -21,12 +21,13 @@ are generated office scenes, not photographs, and are not used.
 | 4 | `indian-river-panorama.webp` | Indian River, Portsmouth | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Retained asset; not displayed after BA-WEB-03B |
 | 5 | `fort-shirley-buildings.webp` | Fort Shirley buildings | CareAhLine | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Retained asset; not displayed after BA-WEB-03B |
 | 6 | `hampstead-beach.webp` | Hampstead Beach | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Contact |
-| 7 | `prince-rupert-bay-portsmouth.webp` | Prince Rupert Bay and Portsmouth | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Retained asset; not displayed after BA-WEB-03A |
+| 7 | `prince-rupert-bay-portsmouth.webp` | Prince Rupert Bay and Portsmouth | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Home, closing brand section |
 | 8 | `indian-river.webp` | Indian River, Portsmouth | Kay von der Küste | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Home, Caribbean Roots |
 | 9 | `syndicate-falls.webp` | Syndicate Falls | CareAhLine | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Retained asset; not displayed after BA-WEB-03A |
 
 No photograph appears on more than one page. Calibishie, Pointe Baptiste and Hampstead are
 on the north coast of Dominica and are labeled that way. They are not labeled as Portsmouth.
+Prince Rupert Bay is shown on the homepage closing section and is labeled as Portsmouth.
 
 ## Sources and evidence
 
