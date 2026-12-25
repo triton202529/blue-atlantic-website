@@ -1,0 +1,34 @@
+{
+  "vercelCli": false,
+  "githubCli": false,
+  "localVercelDirectory": false,
+  "githubRepository": "triton202529/blue-atlantic-website",
+  "githubDefaultBranch": "main",
+  "githubHomepage": "https://blue-atlantic-website.vercel.app",
+  "githubVisibility": "public",
+  "recentPublicDeployments": "Preview deployments by vercel[bot] observed on 23 December 2026",
+  "liveHost": "Vercel",
+  "liveTitle": "Blue Atlantic | Caribbean Enterprise Infrastructure",
+  "apexHttps": 200,
+  "wwwHttps": "307 to https://blueatlantic.co/",
+  "httpApex": "308 to https://blueatlantic.co/",
+  "liveHsts": "max-age=63072000",
+  "nameservers": [
+    "ns1.vercel-dns.com",
+    "ns2.vercel-dns.com"
+  ],
+  "apexA": [
+    "64.29.17.65",
+    "64.29.17.1"
+  ],
+  "wwwA": [
+    "216.198.79.65",
+    "64.29.17.65"
+  ],
+  "mx": "smtp.google.com preference 1",
+  "dkim": "google._domainkey.blueatlantic.co present",
+  "spf": "not observed",
+  "dmarc": "not observed",
+  "googleSiteVerificationTxtCount": 2,
+  "dashboardSettings": "unverified"
+}
