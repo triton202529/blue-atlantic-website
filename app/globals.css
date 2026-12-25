@@ -2269,8 +2269,52 @@
   height: auto;
 }
 
-.product .logo-plate--talkledger {
+.product .logo-plate--talkledger,
+.talkledger-showcase .logo-plate--talkledger {
   background: #0b1d38;
+}
+
+.talkledger-showcase {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+.talkledger-showcase__identity,
+.talkledger-showcase__detail {
+  min-width: 0;
+}
+
+.talkledger-showcase__logo {
+  width: 100%;
+  margin-bottom: 1.5rem;
+}
+
+.talkledger-showcase .product__summary {
+  margin-top: 0;
+}
+
+.talkledger-showcase h4 {
+  margin-top: 1.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.talkledger-showcase .ticks {
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 62rem) {
+  .talkledger-showcase {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+  }
+
+  .talkledger-showcase__logo {
+    margin-bottom: 1.75rem;
+  }
 }
 
 /* ------------------------------------------------------------------ */

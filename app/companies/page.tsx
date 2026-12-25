@@ -32,9 +32,11 @@ function Product({ platform }: { platform: Platform }) {
         <p className="product__summary">{platform.summary}</p>
 
         <h4>
-          {platform.status === "development" || platform.status === "ready"
-            ? "Planned capabilities"
-            : "Capabilities"}
+          {platform.status === "ready"
+            ? "Key features"
+            : platform.status === "development"
+              ? "Planned capabilities"
+              : "Capabilities"}
         </h4>
         <ul className="ticks">
           {platform.capabilities.map((item) => (
@@ -59,6 +61,37 @@ function Product({ platform }: { platform: Platform }) {
             </a>
           ) : null}
         </div>
+      </div>
+    </article>
+  );
+}
+
+function TalkledgerShowcase({ platform }: { platform: Platform }) {
+  return (
+    <article
+      id={platform.id}
+      className="talkledger-showcase"
+      aria-labelledby={`${platform.id}-name`}
+    >
+      <div className="talkledger-showcase__identity">
+        <div className="talkledger-showcase__logo">
+          <PlatformLogo id={platform.id} />
+        </div>
+        <StatusLabel status={platform.status} />
+        <h3 id={`${platform.id}-name`} className="product__name">
+          {platform.name}
+        </h3>
+        <p className="product__category">{platform.portfolioCategory ?? platform.category}</p>
+      </div>
+      <div className="talkledger-showcase__detail">
+        <p className="product__summary">{platform.description}</p>
+        <h4>Key features</h4>
+        <ul className="ticks ticks--columns">
+          {platform.capabilities.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+        {platform.note ? <p className="product__note">{platform.note}</p> : null}
       </div>
     </article>
   );
@@ -122,9 +155,7 @@ export default function PlatformsPage() {
           <p className="fine mb-10">
             Talkledger is ready for launch and is not yet publicly available for download.
           </p>
-          <div className="products products--two">
-            <Product platform={getPlatform("talkledger")} />
-          </div>
+          <TalkledgerShowcase platform={getPlatform("talkledger")} />
         </div>
       </section>
 
