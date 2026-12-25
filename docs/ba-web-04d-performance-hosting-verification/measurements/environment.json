@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-25",
+  "host": "local Windows 10 workstation",
+  "cpu": "AMD Ryzen 3 3200U, 2 cores / 4 threads",
+  "memoryBytes": 6352457728,
+  "browser": "Microsoft Edge 159.0.4402.78",
+  "lighthouse": "13.9.1",
+  "node": "used for isolated production server",
+  "baselineBuildId": "dGy5g2uhMD-8VDUgNzRzg",
+  "finalBuildId": "0w0ukeRaOVwBwVnD0mFRB",
+  "baselineUrl": "http://localhost:3210",
+  "throttlingMethod": "simulate",
+  "desktopConfig": {
+    "source": "lighthouse/core/config/desktop-config.js",
+    "formFactor": "desktop",
+    "screen": { "width": 1350, "height": 940, "deviceScaleFactor": 1, "mobile": false },
+    "throttling": {
+      "rttMs": 40,
+      "throughputKbps": 10240,
+      "cpuSlowdownMultiplier": 1
+    }
+  },
+  "mobileConfig": {
+    "source": "lighthouse default",
+    "formFactor": "mobile",
+    "screen": { "width": 412, "height": 823, "deviceScaleFactor": 1.75, "mobile": true },
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "cpuSlowdownMultiplier": 4
+    }
+  },
+  "notes": [
+    "BA-WEB-04C desktop runs used a 1440x900 desktop screen with default mobile Slow 4G and 4x CPU throttling.",
+    "BA-WEB-04D certification uses the official Lighthouse desktop and mobile configurations.",
+    "Laboratory results are not real-world Core Web Vitals certification.",
+    "Full Lighthouse JSON reports were generated locally and reduced to compact summaries to avoid oversized repository artifacts."
+  ]
+}

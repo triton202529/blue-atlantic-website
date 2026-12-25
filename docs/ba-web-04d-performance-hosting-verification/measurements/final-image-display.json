@@ -1,0 +1,2942 @@
+[
+  {
+    "width": 320,
+    "route": "/",
+    "overflow": {
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Turquoise water, a rocky sea stack and the curving coast at Calibishie, seen from beneath palm fronds",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=640&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 320,
+        "naturalHeight": 168,
+        "displayWidth": 320,
+        "displayHeight": 240,
+        "top": 68
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 278,
+        "displayHeight": 110,
+        "top": 4128
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 64,
+        "displayHeight": 64,
+        "top": 4370
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 150,
+        "displayHeight": 150,
+        "top": 4546
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 172,
+        "displayHeight": 172,
+        "top": 4754
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 245,
+        "displayHeight": 245,
+        "top": 4936
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 206,
+        "displayHeight": 94,
+        "top": 5230
+      },
+      {
+        "alt": "Still water on the Indian River beneath overhanging trees, roots and palms",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 15rem, 28rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 230,
+        "displayHeight": 130,
+        "top": 6031
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 8791
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "route": "/about",
+    "overflow": {
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Fort Shirley on its forested headland in the Cabrits, seen across the water of Prince Rupert Bay",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=640&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 320,
+        "naturalHeight": 240,
+        "displayWidth": 320,
+        "displayHeight": 480,
+        "top": 68
+      },
+      {
+        "alt": "Sunset at Pointe Baptiste on Dominica's north coast: a palm above a cliff, surf breaking on the rocks, and the coastline beyond",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 22rem, (max-width: 62rem) 28rem, 36rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 262,
+        "displayHeight": 148,
+        "top": 4023
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 5018
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "route": "/companies",
+    "overflow": {
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 207,
+        "naturalHeight": 207,
+        "displayWidth": 150,
+        "displayHeight": 150,
+        "top": 652
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 320,
+        "naturalHeight": 320,
+        "displayWidth": 245,
+        "displayHeight": 245,
+        "top": 1226
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 223,
+        "naturalHeight": 223,
+        "displayWidth": 172,
+        "displayHeight": 172,
+        "top": 2058
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 278,
+        "displayHeight": 110,
+        "top": 3167
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 64,
+        "displayHeight": 64,
+        "top": 3940
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 206,
+        "displayHeight": 94,
+        "top": 4962
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 6306
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "route": "/technology",
+    "overflow": {
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 206,
+        "displayHeight": 94,
+        "top": 8427
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 9982
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "route": "/contact",
+    "overflow": {
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Pale sand, palms and a forested headland at Hampstead Beach on Dominica's north coast",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=384&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "(max-width: 62rem) 100vw, 59vw",
+        "naturalWidth": 320,
+        "naturalHeight": 179,
+        "displayWidth": 320,
+        "displayHeight": 256,
+        "top": 673
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 3217
+      }
+    ]
+  },
+  {
+    "width": 320,
+    "route": "/legal",
+    "overflow": {
+      "scrollWidth": 320,
+      "clientWidth": 320
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 12461
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "route": "/",
+    "overflow": {
+      "scrollWidth": 375,
+      "clientWidth": 375
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Turquoise water, a rocky sea stack and the curving coast at Calibishie, seen from beneath palm fronds",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=640&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 375,
+        "naturalHeight": 197,
+        "displayWidth": 375,
+        "displayHeight": 281,
+        "top": 68
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 333,
+        "displayHeight": 132,
+        "top": 3985
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 77,
+        "displayHeight": 77,
+        "top": 4253
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 180,
+        "displayHeight": 180,
+        "top": 4442
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 206,
+        "displayHeight": 206,
+        "top": 4670
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 293,
+        "displayHeight": 293,
+        "top": 4867
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 246,
+        "displayHeight": 113,
+        "top": 5198
+      },
+      {
+        "alt": "Still water on the Indian River beneath overhanging trees, roots and palms",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 15rem, 28rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 230,
+        "displayHeight": 130,
+        "top": 5936
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 8393
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "route": "/about",
+    "overflow": {
+      "scrollWidth": 375,
+      "clientWidth": 375
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Fort Shirley on its forested headland in the Cabrits, seen across the water of Prince Rupert Bay",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=640&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 375,
+        "naturalHeight": 281,
+        "displayWidth": 375,
+        "displayHeight": 480,
+        "top": 68
+      },
+      {
+        "alt": "Sunset at Pointe Baptiste on Dominica's north coast: a palm above a cliff, surf breaking on the rocks, and the coastline beyond",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 22rem, (max-width: 62rem) 28rem, 36rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 317,
+        "displayHeight": 179,
+        "top": 3670
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 4668
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "route": "/companies",
+    "overflow": {
+      "scrollWidth": 375,
+      "clientWidth": 375
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 207,
+        "naturalHeight": 207,
+        "displayWidth": 180,
+        "displayHeight": 180,
+        "top": 648
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 320,
+        "naturalHeight": 320,
+        "displayWidth": 293,
+        "displayHeight": 293,
+        "top": 1235
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 223,
+        "naturalHeight": 223,
+        "displayWidth": 206,
+        "displayHeight": 206,
+        "top": 2068
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 333,
+        "displayHeight": 132,
+        "top": 3128
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 77,
+        "displayHeight": 77,
+        "top": 3903
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 246,
+        "displayHeight": 113,
+        "top": 4868
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 6136
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "route": "/technology",
+    "overflow": {
+      "scrollWidth": 375,
+      "clientWidth": 375
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 246,
+        "displayHeight": 113,
+        "top": 7737
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 9118
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "route": "/contact",
+    "overflow": {
+      "scrollWidth": 375,
+      "clientWidth": 375
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Pale sand, palms and a forested headland at Hampstead Beach on Dominica's north coast",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=384&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "(max-width: 62rem) 100vw, 59vw",
+        "naturalWidth": 374,
+        "naturalHeight": 209,
+        "displayWidth": 375,
+        "displayHeight": 256,
+        "top": 620
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 2946
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "route": "/legal",
+    "overflow": {
+      "scrollWidth": 375,
+      "clientWidth": 375
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10787
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "overflow": {
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Turquoise water, a rocky sea stack and the curving coast at Calibishie, seen from beneath palm fronds",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=640&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 390,
+        "naturalHeight": 205,
+        "displayWidth": 390,
+        "displayHeight": 293,
+        "top": 68
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 348,
+        "displayHeight": 138,
+        "top": 3927
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 80,
+        "displayHeight": 80,
+        "top": 4203
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 188,
+        "displayHeight": 188,
+        "top": 4396
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 216,
+        "displayHeight": 216,
+        "top": 4629
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 306,
+        "displayHeight": 306,
+        "top": 4830
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 258,
+        "displayHeight": 118,
+        "top": 5171
+      },
+      {
+        "alt": "Still water on the Indian River beneath overhanging trees, roots and palms",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 15rem, 28rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 230,
+        "displayHeight": 130,
+        "top": 5915
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 8343
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/about",
+    "overflow": {
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Fort Shirley on its forested headland in the Cabrits, seen across the water of Prince Rupert Bay",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=640&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 390,
+        "naturalHeight": 292,
+        "displayWidth": 390,
+        "displayHeight": 480,
+        "top": 68
+      },
+      {
+        "alt": "Sunset at Pointe Baptiste on Dominica's north coast: a palm above a cliff, surf breaking on the rocks, and the coastline beyond",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 22rem, (max-width: 62rem) 28rem, 36rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 332,
+        "displayHeight": 187,
+        "top": 3586
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 4564
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/companies",
+    "overflow": {
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 207,
+        "naturalHeight": 207,
+        "displayWidth": 188,
+        "displayHeight": 188,
+        "top": 618
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 320,
+        "naturalHeight": 320,
+        "displayWidth": 306,
+        "displayHeight": 306,
+        "top": 1181
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 223,
+        "naturalHeight": 223,
+        "displayWidth": 216,
+        "displayHeight": 216,
+        "top": 2022
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 348,
+        "displayHeight": 138,
+        "top": 3089
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 80,
+        "displayHeight": 80,
+        "top": 3872
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 258,
+        "displayHeight": 118,
+        "top": 4842
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 6087
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/technology",
+    "overflow": {
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 258,
+        "displayHeight": 118,
+        "top": 7515
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 8902
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/contact",
+    "overflow": {
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Pale sand, palms and a forested headland at Hampstead Beach on Dominica's north coast",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=640&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "(max-width: 62rem) 100vw, 59vw",
+        "naturalWidth": 390,
+        "naturalHeight": 218,
+        "displayWidth": 390,
+        "displayHeight": 256,
+        "top": 620
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 2946
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "route": "/legal",
+    "overflow": {
+      "scrollWidth": 390,
+      "clientWidth": 390
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10422
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/",
+    "overflow": {
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Turquoise water, a rocky sea stack and the curving coast at Calibishie, seen from beneath palm fronds",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=828&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 768,
+        "naturalHeight": 404,
+        "displayWidth": 768,
+        "displayHeight": 495,
+        "top": 68
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 335,
+        "displayHeight": 133,
+        "top": 2680
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 77,
+        "displayHeight": 77,
+        "top": 2708
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 181,
+        "displayHeight": 181,
+        "top": 2898
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 208,
+        "displayHeight": 208,
+        "top": 2885
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 295,
+        "displayHeight": 295,
+        "top": 3083
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 248,
+        "displayHeight": 113,
+        "top": 3174
+      },
+      {
+        "alt": "Still water on the Indian River beneath overhanging trees, roots and palms",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 15rem, 28rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 441,
+        "displayHeight": 256,
+        "top": 3747
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 5725
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/about",
+    "overflow": {
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Fort Shirley on its forested headland in the Cabrits, seen across the water of Prince Rupert Bay",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=828&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 768,
+        "naturalHeight": 576,
+        "displayWidth": 768,
+        "displayHeight": 480,
+        "top": 68
+      },
+      {
+        "alt": "Sunset at Pointe Baptiste on Dominica's north coast: a palm above a cliff, surf breaking on the rocks, and the coastline beyond",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 22rem, (max-width: 62rem) 28rem, 36rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 425,
+        "displayHeight": 247,
+        "top": 2881
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 3695
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/companies",
+    "overflow": {
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 223,
+        "naturalHeight": 223,
+        "displayWidth": 179,
+        "displayHeight": 179,
+        "top": 473
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 320,
+        "naturalHeight": 320,
+        "displayWidth": 292,
+        "displayHeight": 292,
+        "top": 416
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=640&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 448,
+        "naturalHeight": 448,
+        "displayWidth": 432,
+        "displayHeight": 432,
+        "top": 1312
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 331,
+        "displayHeight": 131,
+        "top": 2329
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 76,
+        "displayHeight": 76,
+        "top": 2357
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 354,
+        "displayHeight": 162,
+        "top": 3334
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 4326
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/technology",
+    "overflow": {
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 330,
+        "displayHeight": 151,
+        "top": 4979
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 6042
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/contact",
+    "overflow": {
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "Pale sand, palms and a forested headland at Hampstead Beach on Dominica's north coast",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=828&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "(max-width: 62rem) 100vw, 59vw",
+        "naturalWidth": 768,
+        "naturalHeight": 429,
+        "displayWidth": 768,
+        "displayHeight": 256,
+        "top": 556
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 2629
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "route": "/legal",
+    "overflow": {
+      "scrollWidth": 768,
+      "clientWidth": 768
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 10
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 7274
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "route": "/",
+    "overflow": {
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "Turquoise water, a rocky sea stack and the curving coast at Calibishie, seen from beneath palm fronds",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=1080&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 1024,
+        "naturalHeight": 538,
+        "displayWidth": 1024,
+        "displayHeight": 800,
+        "top": 80
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 287,
+        "displayHeight": 114,
+        "top": 2408
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 66,
+        "displayHeight": 66,
+        "top": 2432
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 155,
+        "displayHeight": 155,
+        "top": 2387
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 178,
+        "displayHeight": 178,
+        "top": 2606
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 253,
+        "displayHeight": 253,
+        "top": 2569
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 213,
+        "displayHeight": 97,
+        "top": 2647
+      },
+      {
+        "alt": "Still water on the Indian River beneath overhanging trees, roots and palms",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 15rem, 28rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 417,
+        "displayHeight": 242,
+        "top": 3015
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 4757
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "route": "/about",
+    "overflow": {
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "Fort Shirley on its forested headland in the Cabrits, seen across the water of Prince Rupert Bay",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=1080&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 1024,
+        "naturalHeight": 768,
+        "displayWidth": 1024,
+        "displayHeight": 520,
+        "top": 80
+      },
+      {
+        "alt": "Sunset at Pointe Baptiste on Dominica's north coast: a palm above a cliff, surf breaking on the rocks, and the coastline beyond",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 22rem, (max-width: 62rem) 28rem, 36rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 381,
+        "displayHeight": 350,
+        "top": 2715
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 3264
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "route": "/companies",
+    "overflow": {
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 352,
+        "naturalHeight": 352,
+        "displayWidth": 242,
+        "displayHeight": 242,
+        "top": 516
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 447,
+        "naturalHeight": 447,
+        "displayWidth": 394,
+        "displayHeight": 394,
+        "top": 440
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 320,
+        "naturalHeight": 320,
+        "displayWidth": 226,
+        "displayHeight": 226,
+        "top": 1484
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=640&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 640,
+        "naturalHeight": 277,
+        "displayWidth": 448,
+        "displayHeight": 178,
+        "top": 2065
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=256&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 152,
+        "naturalHeight": 152,
+        "displayWidth": 103,
+        "displayHeight": 103,
+        "top": 2102
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 321,
+        "displayHeight": 146,
+        "top": 3200
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 3924
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "route": "/technology",
+    "overflow": {
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 270,
+        "displayHeight": 123,
+        "top": 4271
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 5045
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "route": "/contact",
+    "overflow": {
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "Pale sand, palms and a forested headland at Hampstead Beach on Dominica's north coast",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=640&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "(max-width: 62rem) 100vw, 59vw",
+        "naturalWidth": 604,
+        "naturalHeight": 337,
+        "displayWidth": 597,
+        "displayHeight": 638,
+        "top": 80
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 1711
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "route": "/legal",
+    "overflow": {
+      "scrollWidth": 1024,
+      "clientWidth": 1024
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 7843
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "overflow": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "Turquoise water, a rocky sea stack and the curving coast at Calibishie, seen from beneath palm fronds",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=1440&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 1440,
+        "naturalHeight": 758,
+        "displayWidth": 1440,
+        "displayHeight": 800,
+        "top": 80
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 403,
+        "displayHeight": 160,
+        "top": 2355
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 93,
+        "displayHeight": 93,
+        "top": 2388
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 218,
+        "displayHeight": 218,
+        "top": 2326
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 250,
+        "displayHeight": 250,
+        "top": 2592
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 355,
+        "displayHeight": 355,
+        "top": 2539
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 298,
+        "displayHeight": 136,
+        "top": 2649
+      },
+      {
+        "alt": "Still water on the Indian River beneath overhanging trees, roots and palms",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 15rem, 28rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 417,
+        "displayHeight": 242,
+        "top": 3074
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 4863
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/about",
+    "overflow": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "Fort Shirley on its forested headland in the Cabrits, seen across the water of Prince Rupert Bay",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=1440&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 1440,
+        "naturalHeight": 1080,
+        "displayWidth": 1440,
+        "displayHeight": 576,
+        "top": 80
+      },
+      {
+        "alt": "Sunset at Pointe Baptiste on Dominica's north coast: a palm above a cliff, surf breaking on the rocks, and the coastline beyond",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 22rem, (max-width: 62rem) 28rem, 36rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 532,
+        "displayHeight": 414,
+        "top": 2774
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 3346
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/companies",
+    "overflow": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 352,
+        "naturalHeight": 352,
+        "displayWidth": 336,
+        "displayHeight": 336,
+        "top": 586
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 447,
+        "naturalHeight": 447,
+        "displayWidth": 547,
+        "displayHeight": 547,
+        "top": 480
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 320,
+        "naturalHeight": 320,
+        "displayWidth": 311,
+        "displayHeight": 311,
+        "top": 1609
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 622,
+        "displayHeight": 248,
+        "top": 2258
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 143,
+        "displayHeight": 143,
+        "top": 2310
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 354,
+        "displayHeight": 162,
+        "top": 3422
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 4205
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/technology",
+    "overflow": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 371,
+        "displayHeight": 169,
+        "top": 4402
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 5314
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/contact",
+    "overflow": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "Pale sand, palms and a forested headland at Hampstead Beach on Dominica's north coast",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=1080&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "(max-width: 62rem) 100vw, 59vw",
+        "naturalWidth": 849,
+        "naturalHeight": 474,
+        "displayWidth": 840,
+        "displayHeight": 671,
+        "top": 80
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 1747
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "route": "/legal",
+    "overflow": {
+      "scrollWidth": 1440,
+      "clientWidth": 1440
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 6832
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "route": "/",
+    "overflow": {
+      "scrollWidth": 1920,
+      "clientWidth": 1920
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "Turquoise water, a rocky sea stack and the curving coast at Calibishie, seen from beneath palm fronds",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=1920&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 1920,
+        "naturalHeight": 1010,
+        "displayWidth": 1920,
+        "displayHeight": 800,
+        "top": 80
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 403,
+        "displayHeight": 160,
+        "top": 2359
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 93,
+        "displayHeight": 93,
+        "top": 2393
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 218,
+        "displayHeight": 218,
+        "top": 2331
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 250,
+        "displayHeight": 250,
+        "top": 2597
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 355,
+        "displayHeight": 355,
+        "top": 2544
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 298,
+        "displayHeight": 136,
+        "top": 2653
+      },
+      {
+        "alt": "Still water on the Indian River beneath overhanging trees, roots and palms",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 15rem, 28rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 417,
+        "displayHeight": 242,
+        "top": 3081
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 4873
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "route": "/about",
+    "overflow": {
+      "scrollWidth": 1920,
+      "clientWidth": 1920
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "Fort Shirley on its forested headland in the Cabrits, seen across the water of Prince Rupert Bay",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=1920&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "100vw",
+        "naturalWidth": 1920,
+        "naturalHeight": 1440,
+        "displayWidth": 1920,
+        "displayHeight": 648,
+        "top": 80
+      },
+      {
+        "alt": "Sunset at Pointe Baptiste on Dominica's north coast: a palm above a cliff, surf breaking on the rocks, and the coastline beyond",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 22rem, (max-width: 62rem) 28rem, 36rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 531,
+        "displayHeight": 413,
+        "top": 2860
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 3434
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "route": "/companies",
+    "overflow": {
+      "scrollWidth": 1920,
+      "clientWidth": 1920
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "EliteHire Pro logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
+        "naturalWidth": 352,
+        "naturalHeight": 352,
+        "displayWidth": 336,
+        "displayHeight": 336,
+        "top": 588
+      },
+      {
+        "alt": "Sentinel logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 20rem, 35rem",
+        "naturalWidth": 447,
+        "naturalHeight": 447,
+        "displayWidth": 547,
+        "displayHeight": 547,
+        "top": 482
+      },
+      {
+        "alt": "Talkledger icon",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
+        "naturalWidth": 320,
+        "naturalHeight": 320,
+        "displayWidth": 311,
+        "displayHeight": 311,
+        "top": 1613
+      },
+      {
+        "alt": "Tropicash logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 62rem) 90vw, 40rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 622,
+        "displayHeight": 248,
+        "top": 2263
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "9.5rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 143,
+        "displayHeight": 143,
+        "top": 2315
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 354,
+        "displayHeight": 162,
+        "top": 3430
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 4215
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "route": "/technology",
+    "overflow": {
+      "scrollWidth": 1920,
+      "clientWidth": 1920
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "TRITON logo",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+        "naturalWidth": 0,
+        "naturalHeight": 0,
+        "displayWidth": 371,
+        "displayHeight": 169,
+        "top": 4405
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 5318
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "route": "/contact",
+    "overflow": {
+      "scrollWidth": 1920,
+      "clientWidth": 1920
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "Pale sand, palms and a forested headland at Hampstead Beach on Dominica's north coast",
+        "src": "http://localhost:3210/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=1200&q=75",
+        "loading": null,
+        "fetchPriority": "high",
+        "sizes": "(max-width: 62rem) 100vw, 59vw",
+        "naturalWidth": 1132,
+        "naturalHeight": 632,
+        "displayWidth": 1120,
+        "displayHeight": 705,
+        "top": 80
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 1784
+      }
+    ]
+  },
+  {
+    "width": 1920,
+    "route": "/legal",
+    "overflow": {
+      "scrollWidth": 1920,
+      "clientWidth": 1920
+    },
+    "images": [
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "eager",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 16
+      },
+      {
+        "alt": "",
+        "src": "http://localhost:3210/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "loading": "lazy",
+        "fetchPriority": null,
+        "sizes": null,
+        "naturalWidth": 48,
+        "naturalHeight": 48,
+        "displayWidth": 48,
+        "displayHeight": 48,
+        "top": 6837
+      }
+    ]
+  }
+]

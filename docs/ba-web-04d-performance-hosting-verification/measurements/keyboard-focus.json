@@ -1,0 +1,58 @@
+[
+  {
+    "tag": "A",
+    "text": "Skip to content",
+    "outline": "2px solid rgb(18, 74, 122)",
+    "outlineWidth": "2px",
+    "boxShadow": "none"
+  },
+  {
+    "tag": "A",
+    "text": "Blue Atlantic",
+    "outline": "2px solid rgb(211, 179, 115)",
+    "outlineWidth": "2px",
+    "boxShadow": "none"
+  },
+  {
+    "tag": "A",
+    "text": "Home",
+    "outline": "2px solid rgb(211, 179, 115)",
+    "outlineWidth": "2px",
+    "boxShadow": "none"
+  },
+  {
+    "tag": "A",
+    "text": "About",
+    "outline": "2px solid rgb(211, 179, 115)",
+    "outlineWidth": "2px",
+    "boxShadow": "none"
+  },
+  {
+    "tag": "A",
+    "text": "Platforms",
+    "outline": "2px solid rgb(211, 179, 115)",
+    "outlineWidth": "2px",
+    "boxShadow": "none"
+  },
+  {
+    "tag": "A",
+    "text": "Technology",
+    "outline": "2px solid rgb(211, 179, 115)",
+    "outlineWidth": "2px",
+    "boxShadow": "none"
+  },
+  {
+    "tag": "A",
+    "text": "Contact",
+    "outline": "2px solid rgb(211, 179, 115)",
+    "outlineWidth": "2px",
+    "boxShadow": "none"
+  },
+  {
+    "tag": "A",
+    "text": "Connect",
+    "outline": "2px solid rgb(211, 179, 115)",
+    "outlineWidth": "2px",
+    "boxShadow": "none"
+  }
+]

@@ -1,0 +1,1469 @@
+{
+  "desktop": {
+    "/": {
+      "performance": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 501,
+        "max": 504,
+        "median": 502,
+        "values": [
+          501,
+          504,
+          502
+        ]
+      },
+      "fcpMs": {
+        "min": 258,
+        "max": 261,
+        "median": 259,
+        "values": [
+          261,
+          259,
+          258
+        ]
+      },
+      "tbtMs": {
+        "min": 5,
+        "max": 7,
+        "median": 7,
+        "values": [
+          5,
+          7,
+          7
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0.0002,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0.0002
+        ]
+      },
+      "speedIndexMs": {
+        "min": 360,
+        "max": 386,
+        "median": 379,
+        "values": [
+          360,
+          379,
+          386
+        ]
+      },
+      "ttfbMs": {
+        "min": 6,
+        "max": 8,
+        "median": 7,
+        "values": [
+          8,
+          7,
+          6
+        ]
+      },
+      "imageBytes": 136154,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+          "transferSize": 1988,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=1440&q=75",
+          "transferSize": 78130,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=640&q=75",
+          "transferSize": 6519,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=256&q=75",
+          "transferSize": 5465,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+          "transferSize": 2512,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+          "transferSize": 2386,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+          "transferSize": 3720,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=384&q=75",
+          "transferSize": 2764,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=640&q=75",
+          "transferSize": 32670,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/about": {
+      "performance": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 478,
+        "max": 499,
+        "median": 478,
+        "values": [
+          499,
+          478,
+          478
+        ]
+      },
+      "fcpMs": {
+        "min": 222,
+        "max": 231,
+        "median": 230,
+        "values": [
+          231,
+          230,
+          222
+        ]
+      },
+      "tbtMs": {
+        "min": 0,
+        "max": 7,
+        "median": 5,
+        "values": [
+          0,
+          5,
+          7
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0.0002,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0.0002
+        ]
+      },
+      "speedIndexMs": {
+        "min": 319,
+        "max": 388,
+        "median": 349,
+        "values": [
+          388,
+          349,
+          319
+        ]
+      },
+      "ttfbMs": {
+        "min": 3,
+        "max": 7,
+        "median": 4,
+        "values": [
+          7,
+          3,
+          4
+        ]
+      },
+      "imageBytes": 107976,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+          "transferSize": 1988,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=1440&q=75",
+          "transferSize": 87849,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=640&q=75",
+          "transferSize": 18139,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/companies": {
+      "performance": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 454,
+        "max": 460,
+        "median": 458,
+        "values": [
+          460,
+          458,
+          454
+        ]
+      },
+      "fcpMs": {
+        "min": 255,
+        "max": 259,
+        "median": 258,
+        "values": [
+          259,
+          255,
+          258
+        ]
+      },
+      "tbtMs": {
+        "min": 2,
+        "max": 10,
+        "median": 6,
+        "values": [
+          6,
+          10,
+          2
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0.001,
+        "median": 0.001,
+        "values": [
+          0,
+          0.001,
+          0.001
+        ]
+      },
+      "speedIndexMs": {
+        "min": 291,
+        "max": 342,
+        "median": 302,
+        "values": [
+          291,
+          342,
+          302
+        ]
+      },
+      "ttfbMs": {
+        "min": 3,
+        "max": 5,
+        "median": 5,
+        "values": [
+          5,
+          5,
+          3
+        ]
+      },
+      "imageBytes": 25354,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+          "transferSize": 1988,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+          "transferSize": 2512,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+          "transferSize": 3720,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+          "transferSize": 2386,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=640&q=75",
+          "transferSize": 6519,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=256&q=75",
+          "transferSize": 5465,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=384&q=75",
+          "transferSize": 2764,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/technology": {
+      "performance": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 255,
+        "max": 262,
+        "median": 257,
+        "values": [
+          255,
+          262,
+          257
+        ]
+      },
+      "fcpMs": {
+        "min": 255,
+        "max": 262,
+        "median": 257,
+        "values": [
+          255,
+          262,
+          257
+        ]
+      },
+      "tbtMs": {
+        "min": 0,
+        "max": 6,
+        "median": 0,
+        "values": [
+          6,
+          0,
+          0
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0.0002,
+        "median": 0.0002,
+        "values": [
+          0.0002,
+          0.0002,
+          0
+        ]
+      },
+      "speedIndexMs": {
+        "min": 294,
+        "max": 351,
+        "median": 322,
+        "values": [
+          322,
+          294,
+          351
+        ]
+      },
+      "ttfbMs": {
+        "min": 4,
+        "max": 7,
+        "median": 5,
+        "values": [
+          7,
+          5,
+          4
+        ]
+      },
+      "imageBytes": 1988,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+          "transferSize": 1988,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/contact": {
+      "performance": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 359,
+        "max": 394,
+        "median": 365,
+        "values": [
+          365,
+          359,
+          394
+        ]
+      },
+      "fcpMs": {
+        "min": 219,
+        "max": 373,
+        "median": 225,
+        "values": [
+          225,
+          219,
+          373
+        ]
+      },
+      "tbtMs": {
+        "min": 0,
+        "max": 5,
+        "median": 2,
+        "values": [
+          5,
+          0,
+          2
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "speedIndexMs": {
+        "min": 290,
+        "max": 424,
+        "median": 324,
+        "values": [
+          290,
+          324,
+          424
+        ]
+      },
+      "ttfbMs": {
+        "min": 3,
+        "max": 4,
+        "median": 4,
+        "values": [
+          4,
+          4,
+          3
+        ]
+      },
+      "imageBytes": 36106,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+          "transferSize": 1988,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=828&q=75",
+          "transferSize": 34118,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/legal": {
+      "performance": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 254,
+        "max": 257,
+        "median": 255,
+        "values": [
+          257,
+          255,
+          254
+        ]
+      },
+      "fcpMs": {
+        "min": 254,
+        "max": 257,
+        "median": 255,
+        "values": [
+          257,
+          255,
+          254
+        ]
+      },
+      "tbtMs": {
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "speedIndexMs": {
+        "min": 280,
+        "max": 320,
+        "median": 308,
+        "values": [
+          320,
+          280,
+          308
+        ]
+      },
+      "ttfbMs": {
+        "min": 6,
+        "max": 6,
+        "median": 6,
+        "values": [
+          6,
+          6,
+          6
+        ]
+      },
+      "imageBytes": 1988,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+          "transferSize": 1988,
+          "mimeType": "image/avif"
+        }
+      ]
+    }
+  },
+  "mobile": {
+    "/": {
+      "performance": {
+        "min": 99,
+        "max": 100,
+        "median": 99,
+        "values": [
+          99,
+          99,
+          100
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 1447,
+        "max": 1525,
+        "median": 1522,
+        "values": [
+          1525,
+          1522,
+          1447
+        ]
+      },
+      "fcpMs": {
+        "min": 918,
+        "max": 920,
+        "median": 918,
+        "values": [
+          920,
+          918,
+          918
+        ]
+      },
+      "tbtMs": {
+        "min": 68,
+        "max": 114,
+        "median": 101,
+        "values": [
+          114,
+          101,
+          68
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "speedIndexMs": {
+        "min": 918,
+        "max": 920,
+        "median": 918,
+        "values": [
+          920,
+          918,
+          918
+        ]
+      },
+      "ttfbMs": {
+        "min": 5,
+        "max": 5,
+        "median": 5,
+        "values": [
+          5,
+          5,
+          5
+        ]
+      },
+      "imageBytes": 36264,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+          "transferSize": 3864,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=750&q=75",
+          "transferSize": 24679,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=750&q=75",
+          "transferSize": 7721,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/about": {
+      "performance": {
+        "min": 96,
+        "max": 100,
+        "median": 99,
+        "values": [
+          99,
+          100,
+          96
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 1444,
+        "max": 1445,
+        "median": 1445,
+        "values": [
+          1445,
+          1444,
+          1445
+        ]
+      },
+      "fcpMs": {
+        "min": 769,
+        "max": 770,
+        "median": 770,
+        "values": [
+          770,
+          769,
+          770
+        ]
+      },
+      "tbtMs": {
+        "min": 62,
+        "max": 211,
+        "median": 97,
+        "values": [
+          97,
+          62,
+          211
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0.0143,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0.0143
+        ]
+      },
+      "speedIndexMs": {
+        "min": 1185,
+        "max": 1484,
+        "median": 1453,
+        "values": [
+          1453,
+          1484,
+          1185
+        ]
+      },
+      "ttfbMs": {
+        "min": 4,
+        "max": 6,
+        "median": 6,
+        "values": [
+          6,
+          4,
+          6
+        ]
+      },
+      "imageBytes": 52251,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+          "transferSize": 3863,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=750&q=75",
+          "transferSize": 30249,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=640&q=75",
+          "transferSize": 18139,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/companies": {
+      "performance": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 918,
+        "max": 923,
+        "median": 918,
+        "values": [
+          918,
+          918,
+          923
+        ]
+      },
+      "fcpMs": {
+        "min": 918,
+        "max": 923,
+        "median": 918,
+        "values": [
+          918,
+          918,
+          923
+        ]
+      },
+      "tbtMs": {
+        "min": 69,
+        "max": 84,
+        "median": 76,
+        "values": [
+          84,
+          69,
+          76
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "speedIndexMs": {
+        "min": 918,
+        "max": 923,
+        "median": 918,
+        "values": [
+          918,
+          918,
+          923
+        ]
+      },
+      "ttfbMs": {
+        "min": 5,
+        "max": 6,
+        "median": 6,
+        "values": [
+          6,
+          6,
+          5
+        ]
+      },
+      "imageBytes": 21470,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+          "transferSize": 3863,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+          "transferSize": 2512,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+          "transferSize": 3720,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=640&q=75",
+          "transferSize": 3654,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=750&q=75",
+          "transferSize": 7721,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/technology": {
+      "performance": {
+        "min": 96,
+        "max": 99,
+        "median": 96,
+        "values": [
+          99,
+          96,
+          96
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 915,
+        "max": 920,
+        "median": 917,
+        "values": [
+          915,
+          917,
+          920
+        ]
+      },
+      "fcpMs": {
+        "min": 915,
+        "max": 920,
+        "median": 917,
+        "values": [
+          915,
+          917,
+          920
+        ]
+      },
+      "tbtMs": {
+        "min": 137,
+        "max": 244,
+        "median": 219,
+        "values": [
+          137,
+          219,
+          244
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "speedIndexMs": {
+        "min": 915,
+        "max": 920,
+        "median": 917,
+        "values": [
+          915,
+          917,
+          920
+        ]
+      },
+      "ttfbMs": {
+        "min": 3,
+        "max": 6,
+        "median": 4,
+        "values": [
+          3,
+          6,
+          4
+        ]
+      },
+      "imageBytes": 3863,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+          "transferSize": 3863,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/contact": {
+      "performance": {
+        "min": 92,
+        "max": 99,
+        "median": 94,
+        "values": [
+          94,
+          92,
+          99
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 1447,
+        "max": 2076,
+        "median": 1448,
+        "values": [
+          2076,
+          1447,
+          1448
+        ]
+      },
+      "fcpMs": {
+        "min": 769,
+        "max": 878,
+        "median": 773,
+        "values": [
+          769,
+          878,
+          773
+        ]
+      },
+      "tbtMs": {
+        "min": 128,
+        "max": 355,
+        "median": 249,
+        "values": [
+          249,
+          355,
+          128
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0.0307,
+        "median": 0.0307,
+        "values": [
+          0.0307,
+          0.0307,
+          0
+        ]
+      },
+      "speedIndexMs": {
+        "min": 994,
+        "max": 1453,
+        "median": 1077,
+        "values": [
+          994,
+          1077,
+          1453
+        ]
+      },
+      "ttfbMs": {
+        "min": 3,
+        "max": 4,
+        "median": 4,
+        "values": [
+          4,
+          4,
+          3
+        ]
+      },
+      "imageBytes": 32072,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+          "transferSize": 3863,
+          "mimeType": "image/avif"
+        },
+        {
+          "url": "/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=750&q=75",
+          "transferSize": 28209,
+          "mimeType": "image/avif"
+        }
+      ]
+    },
+    "/legal": {
+      "performance": {
+        "min": 97,
+        "max": 100,
+        "median": 100,
+        "values": [
+          97,
+          100,
+          100
+        ]
+      },
+      "accessibility": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "bestPractices": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "seo": {
+        "min": 100,
+        "max": 100,
+        "median": 100,
+        "values": [
+          100,
+          100,
+          100
+        ]
+      },
+      "lcpMs": {
+        "min": 913,
+        "max": 917,
+        "median": 915,
+        "values": [
+          913,
+          917,
+          915
+        ]
+      },
+      "fcpMs": {
+        "min": 913,
+        "max": 917,
+        "median": 915,
+        "values": [
+          913,
+          917,
+          915
+        ]
+      },
+      "tbtMs": {
+        "min": 69,
+        "max": 195,
+        "median": 75,
+        "values": [
+          195,
+          69,
+          75
+        ]
+      },
+      "cls": {
+        "min": 0,
+        "max": 0,
+        "median": 0,
+        "values": [
+          0,
+          0,
+          0
+        ]
+      },
+      "speedIndexMs": {
+        "min": 913,
+        "max": 1293,
+        "median": 1261,
+        "values": [
+          913,
+          1293,
+          1261
+        ]
+      },
+      "ttfbMs": {
+        "min": 5,
+        "max": 7,
+        "median": 6,
+        "values": [
+          6,
+          7,
+          5
+        ]
+      },
+      "imageBytes": 3863,
+      "jsBytes": 152732,
+      "images": [
+        {
+          "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+          "transferSize": 3863,
+          "mimeType": "image/avif"
+        }
+      ]
+    }
+  },
+  "categories": {}
+}

@@ -1,0 +1,756 @@
+[
+  {
+    "file": "home-desktop-pass1.json",
+    "route": "/",
+    "formFactor": "desktop",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 40,
+      "throughputKbps": 10240,
+      "requestLatencyMs": 0,
+      "downloadThroughputKbps": 0,
+      "uploadThroughputKbps": 0,
+      "cpuSlowdownMultiplier": 1
+    },
+    "screenEmulation": {
+      "mobile": false,
+      "width": 1350,
+      "height": 940,
+      "deviceScaleFactor": 1,
+      "disabled": false
+    },
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.5 s",
+    "lcpMs": 501.4484,
+    "fcp": "0.3 s",
+    "fcpMs": 261.4484,
+    "cls": 0,
+    "tbt": "10 ms",
+    "tbtMs": 5,
+    "speedIndex": "0.4 s",
+    "speedIndexMs": 359.5527195821595,
+    "ttfbMs": 8,
+    "totalBytes": 434165,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.1 s",
+    "mainThread": "0.4 s",
+    "jsBytes": 152732,
+    "imageBytes": 136154,
+    "fontBytes": 84223,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "transferSize": 1988,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=1440&q=75",
+        "transferSize": 78130,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=640&q=75",
+        "transferSize": 6519,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=256&q=75",
+        "transferSize": 5465,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+        "transferSize": 2512,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+        "transferSize": 2386,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+        "transferSize": 3720,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=384&q=75",
+        "transferSize": 2764,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=640&q=75",
+        "transferSize": 32670,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "about-desktop-pass1.json",
+    "route": "/about",
+    "formFactor": "desktop",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 40,
+      "throughputKbps": 10240,
+      "requestLatencyMs": 0,
+      "downloadThroughputKbps": 0,
+      "uploadThroughputKbps": 0,
+      "cpuSlowdownMultiplier": 1
+    },
+    "screenEmulation": {
+      "mobile": false,
+      "width": 1350,
+      "height": 940,
+      "deviceScaleFactor": 1,
+      "disabled": false
+    },
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.5 s",
+    "lcpMs": 499.2872,
+    "fcp": "0.2 s",
+    "fcpMs": 230.6436,
+    "cls": 0,
+    "tbt": "0 ms",
+    "tbtMs": 0,
+    "speedIndex": "0.4 s",
+    "speedIndexMs": 387.91940871046245,
+    "ttfbMs": 7,
+    "totalBytes": 402206,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.1 s",
+    "mainThread": "0.4 s",
+    "jsBytes": 152732,
+    "imageBytes": 107976,
+    "fontBytes": 84223,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "transferSize": 1988,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=1440&q=75",
+        "transferSize": 87849,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=640&q=75",
+        "transferSize": 18139,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "platforms-desktop-pass1.json",
+    "route": "/companies",
+    "formFactor": "desktop",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 40,
+      "throughputKbps": 10240,
+      "requestLatencyMs": 0,
+      "downloadThroughputKbps": 0,
+      "uploadThroughputKbps": 0,
+      "cpuSlowdownMultiplier": 1
+    },
+    "screenEmulation": {
+      "mobile": false,
+      "width": 1350,
+      "height": 940,
+      "deviceScaleFactor": 1,
+      "disabled": false
+    },
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.5 s",
+    "lcpMs": 459.88430000000005,
+    "fcp": "0.3 s",
+    "fcpMs": 259.2562,
+    "cls": 0,
+    "tbt": "10 ms",
+    "tbtMs": 6,
+    "speedIndex": "0.3 s",
+    "speedIndexMs": 290.8389776669655,
+    "ttfbMs": 5,
+    "totalBytes": 321843,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.1 s",
+    "mainThread": "0.4 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 25354,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "transferSize": 1988,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+        "transferSize": 2512,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+        "transferSize": 3720,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+        "transferSize": 2386,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=640&q=75",
+        "transferSize": 6519,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=256&q=75",
+        "transferSize": 5465,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=384&q=75",
+        "transferSize": 2764,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "technology-desktop-pass1.json",
+    "route": "/technology",
+    "formFactor": "desktop",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 40,
+      "throughputKbps": 10240,
+      "requestLatencyMs": 0,
+      "downloadThroughputKbps": 0,
+      "uploadThroughputKbps": 0,
+      "cpuSlowdownMultiplier": 1
+    },
+    "screenEmulation": {
+      "mobile": false,
+      "width": 1350,
+      "height": 940,
+      "deviceScaleFactor": 1,
+      "disabled": false
+    },
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.3 s",
+    "lcpMs": 255.28789999999998,
+    "fcp": "0.3 s",
+    "fcpMs": 255.28789999999998,
+    "cls": 0.0002288924420018844,
+    "tbt": "10 ms",
+    "tbtMs": 5.5,
+    "speedIndex": "0.3 s",
+    "speedIndexMs": 322.09196864415935,
+    "ttfbMs": 7,
+    "totalBytes": 298528,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.1 s",
+    "mainThread": "0.4 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 1988,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "transferSize": 1988,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "contact-desktop-pass1.json",
+    "route": "/contact",
+    "formFactor": "desktop",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 40,
+      "throughputKbps": 10240,
+      "requestLatencyMs": 0,
+      "downloadThroughputKbps": 0,
+      "uploadThroughputKbps": 0,
+      "cpuSlowdownMultiplier": 1
+    },
+    "screenEmulation": {
+      "mobile": false,
+      "width": 1350,
+      "height": 940,
+      "deviceScaleFactor": 1,
+      "disabled": false
+    },
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.4 s",
+    "lcpMs": 364.7468,
+    "fcp": "0.2 s",
+    "fcpMs": 224.7468,
+    "cls": 0,
+    "tbt": "0 ms",
+    "tbtMs": 4.5,
+    "speedIndex": "0.3 s",
+    "speedIndexMs": 289.5898633340359,
+    "ttfbMs": 4,
+    "totalBytes": 329896,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.1 s",
+    "mainThread": "0.3 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 36106,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "transferSize": 1988,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=828&q=75",
+        "transferSize": 34118,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "legal-desktop-pass1.json",
+    "route": "/legal",
+    "formFactor": "desktop",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 40,
+      "throughputKbps": 10240,
+      "requestLatencyMs": 0,
+      "downloadThroughputKbps": 0,
+      "uploadThroughputKbps": 0,
+      "cpuSlowdownMultiplier": 1
+    },
+    "screenEmulation": {
+      "mobile": false,
+      "width": 1350,
+      "height": 940,
+      "deviceScaleFactor": 1,
+      "disabled": false
+    },
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.3 s",
+    "lcpMs": 256.6914,
+    "fcp": "0.3 s",
+    "fcpMs": 256.6914,
+    "cls": 0,
+    "tbt": "0 ms",
+    "tbtMs": 0,
+    "speedIndex": "0.3 s",
+    "speedIndexMs": 319.57603583317905,
+    "ttfbMs": 6,
+    "totalBytes": 301926,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.1 s",
+    "mainThread": "0.3 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 1988,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+        "transferSize": 1988,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "home-mobile-pass1.json",
+    "route": "/",
+    "formFactor": "mobile",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "1.5 s",
+    "lcpMs": 1524.859625,
+    "fcp": "0.9 s",
+    "fcpMs": 919.8877,
+    "cls": 0,
+    "tbt": "110 ms",
+    "tbtMs": 114.05615000000023,
+    "speedIndex": "0.9 s",
+    "speedIndexMs": 919.8877,
+    "ttfbMs": 5,
+    "totalBytes": 316382,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.5 s",
+    "mainThread": "1.6 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 36264,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+        "transferSize": 3864,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=750&q=75",
+        "transferSize": 24679,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=750&q=75",
+        "transferSize": 7721,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "about-mobile-pass1.json",
+    "route": "/about",
+    "formFactor": "mobile",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "1.4 s",
+    "lcpMs": 1445.0084,
+    "fcp": "0.8 s",
+    "fcpMs": 770.0083999999999,
+    "cls": 0,
+    "tbt": "100 ms",
+    "tbtMs": 96.5,
+    "speedIndex": "1.5 s",
+    "speedIndexMs": 1453.2151679972717,
+    "ttfbMs": 6,
+    "totalBytes": 322179,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.5 s",
+    "mainThread": "1.1 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 52251,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+        "transferSize": 3863,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=750&q=75",
+        "transferSize": 30249,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=640&q=75",
+        "transferSize": 18139,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "platforms-mobile-pass1.json",
+    "route": "/companies",
+    "formFactor": "mobile",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "performance": 100,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.9 s",
+    "lcpMs": 917.6656,
+    "fcp": "0.9 s",
+    "fcpMs": 917.6656,
+    "cls": 0,
+    "tbt": "80 ms",
+    "tbtMs": 83.66719999999998,
+    "speedIndex": "0.9 s",
+    "speedIndexMs": 917.6656,
+    "ttfbMs": 6,
+    "totalBytes": 293657,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.5 s",
+    "mainThread": "1.4 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 21470,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+        "transferSize": 3863,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+        "transferSize": 2512,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+        "transferSize": 3720,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=640&q=75",
+        "transferSize": 3654,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=750&q=75",
+        "transferSize": 7721,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "technology-mobile-pass1.json",
+    "route": "/technology",
+    "formFactor": "mobile",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.9 s",
+    "lcpMs": 914.5426,
+    "fcp": "0.9 s",
+    "fcpMs": 914.5426,
+    "cls": 0,
+    "tbt": "140 ms",
+    "tbtMs": 137,
+    "speedIndex": "0.9 s",
+    "speedIndexMs": 914.5426,
+    "ttfbMs": 3,
+    "totalBytes": 276101,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.5 s",
+    "mainThread": "1.3 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 3863,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+        "transferSize": 3863,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "contact-mobile-pass1.json",
+    "route": "/contact",
+    "formFactor": "mobile",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "performance": 94,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "2.1 s",
+    "lcpMs": 2076.06415,
+    "fcp": "0.8 s",
+    "fcpMs": 769.3761,
+    "cls": 0.03065471576338969,
+    "tbt": "250 ms",
+    "tbtMs": 249.46792499999992,
+    "speedIndex": "1.0 s",
+    "speedIndexMs": 994.1061628470596,
+    "ttfbMs": 4,
+    "totalBytes": 301560,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.5 s",
+    "mainThread": "1.5 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 32072,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+        "transferSize": 3863,
+        "mimeType": "image/avif"
+      },
+      {
+        "url": "/_next/image?url=%2Fimages%2Fdominica%2Fhampstead-beach.webp&w=750&q=75",
+        "transferSize": 28209,
+        "mimeType": "image/avif"
+      }
+    ]
+  },
+  {
+    "file": "legal-mobile-pass1.json",
+    "route": "/legal",
+    "formFactor": "mobile",
+    "pass": "pass1",
+    "lighthouseVersion": "13.9.1",
+    "throttling": {
+      "rttMs": 150,
+      "throughputKbps": 1638.4,
+      "requestLatencyMs": 562.5,
+      "downloadThroughputKbps": 1474.5600000000002,
+      "uploadThroughputKbps": 675,
+      "cpuSlowdownMultiplier": 4
+    },
+    "screenEmulation": {
+      "mobile": true,
+      "width": 412,
+      "height": 823,
+      "deviceScaleFactor": 1.75,
+      "disabled": false
+    },
+    "performance": 97,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100,
+    "lcp": "0.9 s",
+    "lcpMs": 913.2180000000001,
+    "fcp": "0.9 s",
+    "fcpMs": 913.2180000000001,
+    "cls": 0,
+    "tbt": "200 ms",
+    "tbtMs": 195.39099999999985,
+    "speedIndex": "0.9 s",
+    "speedIndexMs": 913.2180000000001,
+    "ttfbMs": 6,
+    "totalBytes": 279499,
+    "lcpElement": null,
+    "renderBlocking": null,
+    "unusedJs": "Est savings of 30 KiB",
+    "bootup": "0.4 s",
+    "mainThread": "1.2 s",
+    "jsBytes": 152732,
+    "fontBytes": 84223,
+    "imageBytes": 3863,
+    "images": [
+      {
+        "url": "/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=96&q=75",
+        "transferSize": 3863,
+        "mimeType": "image/avif"
+      }
+    ]
+  }
+]

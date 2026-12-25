@@ -1,0 +1,40 @@
+{
+  "vercelCliInstalled": false,
+  "githubCliInstalled": false,
+  "localVercelDirectory": false,
+  "dashboardAccess": "unavailable",
+  "dashboardSettingsIndependentlyVerified": false,
+  "ownerSuppliedDashboardObservations": {
+    "classification": "owner-supplied, not independently verified in this phase",
+    "project": "blue-atlantic-website",
+    "connectedRepository": "triton202529/blue-atlantic-website",
+    "productionBranch": "main",
+    "corporateDomain": "blueatlantic.co",
+    "domainVerification": "Verified, owner-supplied",
+    "existingProductionDeployment": "Ready, owner-supplied",
+    "existingProductionCommit": "a82e595",
+    "existingProductionCommitDescription": "BA-W-011G: remove secondary public contact email",
+    "subscription": "Hobby",
+    "webAnalytics": "Disabled, owner-supplied",
+    "instantRollbackControl": "Visible, owner-supplied; does not independently establish rollback eligibility for a future deployment",
+    "githubPreviewDeployments": "Present, owner-supplied"
+  },
+  "publiclyObserved": {
+    "liveHost": "Vercel",
+    "liveTitleUnchangedFromEarlierSite": true,
+    "apexHttps": 200,
+    "wwwHttps": "307 to https://blueatlantic.co/",
+    "httpApex": "308 to https://blueatlantic.co/",
+    "liveHsts": "max-age=63072000",
+    "nameservers": ["ns1.vercel-dns.com", "ns2.vercel-dns.com"],
+    "apexAObserved": ["216.198.79.1", "64.29.17.1"],
+    "wwwAObserved": ["216.198.79.65", "216.198.79.1"],
+    "mx": "smtp.google.com preference 1",
+    "dkim": "google._domainkey.blueatlantic.co present",
+    "spf": "not observed in this lookup; absence is not proven",
+    "dmarc": "not observed in this lookup; absence is not proven",
+    "googleSiteVerificationTxtCount": 2
+  },
+  "dnsChanged": false,
+  "emailInfrastructureChanged": false
+}

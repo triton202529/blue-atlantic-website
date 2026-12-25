@@ -1,0 +1,23 @@
+{
+  "npmAuditOmitDev": { "total": 0 },
+  "npmAuditFull": {
+    "moderate": 7,
+    "packages": [
+      "minimatch",
+      "@typescript-eslint/typescript-estree",
+      "@typescript-eslint/parser",
+      "@typescript-eslint/eslint-plugin",
+      "@typescript-eslint/type-utils",
+      "@typescript-eslint/utils",
+      "typescript-eslint"
+    ],
+    "rootCause": "development-tooling minimatch 10.2.5 range; minimatch 11 major upgrade remains deferred"
+  },
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+  "cspChanged": false,
+  "unsafeInlineRequired": true,
+  "reason": "Next.js 16 static App Router output includes inline flight scripts and JSON-LD. Fill images and object-position use inline style attributes. Nonce CSP requires dynamic rendering. Hash/SRI support is experimental.",
+  "fullyHardened": false,
+  "localHsts": null,
+  "productionHttpsHstsForNewRelease": "outstanding until an authorized hosted deployment exists"
+}
