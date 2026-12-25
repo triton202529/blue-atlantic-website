@@ -63,6 +63,7 @@ export default function ContactPage() {
               fill
               sizes="(max-width: 62rem) 100vw, 55vw"
               preload
+              fetchPriority="high"
               style={hampsteadBeach.position ? { objectPosition: hampsteadBeach.position } : undefined}
             />
           </div>

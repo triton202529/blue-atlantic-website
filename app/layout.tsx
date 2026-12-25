@@ -3,7 +3,7 @@ import { Geist_Mono, Schibsted_Grotesk } from "next/font/google";
 import SiteFooter from "@/components/SiteFooter";
 import SiteHeader from "@/components/SiteHeader";
 import { brandAssets, ogImageAlt } from "@/lib/brand";
-import { isPreviewDeployment, siteConfig } from "@/lib/site";
+import { contactEmail, isPreviewDeployment, siteConfig } from "@/lib/site";
 import "./globals.css";
 
 const sans = Schibsted_Grotesk({
@@ -58,6 +58,29 @@ export const viewport: Viewport = {
   themeColor: "#06121f",
 };
 
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${siteConfig.url}/#organization`,
+      name: "Blue Atlantic Inc.",
+      url: siteConfig.url,
+      email: contactEmail,
+      description: siteConfig.description,
+      logo: `${siteConfig.url}${brandAssets.seal}`,
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${siteConfig.url}/#website`,
+      name: siteConfig.name,
+      url: siteConfig.url,
+      description: siteConfig.description,
+      publisher: { "@id": `${siteConfig.url}/#organization` },
+    },
+  ],
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -70,6 +93,12 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
     >
       <body className="flex min-h-full flex-col">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
+          }}
+        />
         <a href="#main-content" className="skip-link">
           Skip to content
         </a>

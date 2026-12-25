@@ -58,6 +58,7 @@ export default function HomePage() {
             fill
             sizes="100vw"
             preload
+            fetchPriority="high"
           />
         </div>
         <div className="shell hero__content">

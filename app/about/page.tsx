@@ -54,6 +54,7 @@ export default function AboutPage() {
             fill
             sizes="100vw"
             preload
+            fetchPriority="high"
           />
         </div>
         <div className="shell about-hero__content">
