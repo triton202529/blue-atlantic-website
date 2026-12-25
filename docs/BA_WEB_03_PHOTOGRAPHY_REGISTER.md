@@ -21,13 +21,13 @@ are generated office scenes, not photographs, and are not used.
 | 4 | `indian-river-panorama.webp` | Indian River, Portsmouth | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Retained asset; not displayed after BA-WEB-03B |
 | 5 | `fort-shirley-buildings.webp` | Fort Shirley buildings | CareAhLine | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Retained asset; not displayed after BA-WEB-03B |
 | 6 | `hampstead-beach.webp` | Hampstead Beach | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Contact |
-| 7 | `prince-rupert-bay-portsmouth.webp` | Prince Rupert Bay and Portsmouth | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Home, closing brand section |
+| 7 | `prince-rupert-bay-portsmouth.webp` | Prince Rupert Bay and Portsmouth | Hans Hillewaert | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) | Retained asset; not displayed after the final homepage polish |
 | 8 | `indian-river.webp` | Indian River, Portsmouth | Kay von der Küste | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Home, Caribbean Roots |
 | 9 | `syndicate-falls.webp` | Syndicate Falls | CareAhLine | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) | Retained asset; not displayed after BA-WEB-03A |
 
 No photograph appears on more than one page. Calibishie, Pointe Baptiste and Hampstead are
 on the north coast of Dominica and are labeled that way. They are not labeled as Portsmouth.
-Prince Rupert Bay is shown on the homepage closing section and is labeled as Portsmouth.
+Indian River remains the Portsmouth photograph on the homepage.
 
 ## Sources and evidence
 
@@ -86,7 +86,7 @@ Checked on 23 December 2026 against the Creative Commons legal codes and the Com
 | Hampstead Beach (Dominica) | CC BY-SA 3.0 | Yes | Permitted. |
 | Fort Shirley, Dominica, 2026 | CC0 1.0 | No | Public credit is not required. |
 | Fort Shirley, Dominica, 2026 (telephoto) | CC0 1.0 | No | Not displayed after BA-WEB-03B. Public credit is not required. |
-| Portsmouth (Dominica), Prince Rupert Bay | CC BY-SA 3.0 | Yes, if displayed | Not displayed after BA-WEB-03A. |
+| Portsmouth (Dominica), Prince Rupert Bay | CC BY-SA 3.0 | Yes, if displayed | Not displayed after the final homepage polish. |
 | Syndicate Falls Dominica 2026 | CC0 1.0 | No | Not displayed after BA-WEB-03A. |
 
 The Legal information page, linked from the footer of every page, lists each displayed work
@@ -96,7 +96,8 @@ remain available under CC BY-SA 3.0. No author requested a different attribution
 
 Prince Rupert Bay and Syndicate Falls remain in the repository as approved assets. They are
 no longer requested by a public page. After BA-WEB-03B, Indian River panorama and the Fort
-Shirley telephoto are also retained and no longer displayed.
+Shirley telephoto are also retained and no longer displayed. The final homepage polish
+removed Prince Rupert Bay from the closing brand section and did not replace it.
 
 ## Removed from the public site in this phase
 

@@ -50,16 +50,10 @@ export default function TechnologyPage() {
           </div>
           <nav aria-label="Capability areas" className="tracks">
             <a href="#blue-atlantic-technologies" className="tracks__build">
-              <span className="mono" aria-hidden="true">
-                A
-              </span>
               <strong>Commercial software and systems development</strong>
               <span>Applications, operational systems and digital products for clients.</span>
             </a>
             <a href="#triton-labs" className="tracks__lab">
-              <span className="mono" aria-hidden="true">
-                B
-              </span>
               <strong>Advanced research and experimental technology</strong>
               <span>Triton Labs: research, prototypes and hard technical problems.</span>
             </a>
@@ -69,7 +63,7 @@ export default function TechnologyPage() {
 
       <section
         id="blue-atlantic-technologies"
-        className="section tone-white"
+        className="section section--tight tone-white"
         aria-labelledby="software-title"
       >
         <div className="shell">
@@ -90,7 +84,7 @@ export default function TechnologyPage() {
 
       <section
         id="industries"
-        className="section tone-mist"
+        className="section section--tight tone-mist"
         aria-labelledby="industries-title"
       >
         <div className="shell">
@@ -141,37 +135,29 @@ export default function TechnologyPage() {
         </div>
       </section>
 
-      <section id="triton-labs" className="section tone-lab on-dark" aria-labelledby="labs-title">
+      <section id="triton-labs" className="section section--tight tone-lab on-dark" aria-labelledby="labs-title">
         <div className="shell">
           <p className="kicker">Triton Labs</p>
-          <h2 id="labs-title" className="h-display max-w-[12em]">
-            Research. Experimentation. Innovation.
+          <h2 id="labs-title" className="h-labs">
+            Research. <br />
+            Experimentation. <br />
+            Innovation.
           </h2>
-          <div className="columns columns--lab">
+          <div className="labs-intro">
             <p>
               Triton Labs is the dedicated research and development division of Blue Atlantic
               Technologies.
             </p>
             <p>
-              We undertake experimental projects, explore emerging technologies and develop
-              intelligent systems designed to address complex real-world challenges.
-            </p>
-            <p>
-              Through computational research, artificial intelligence, machine learning and
-              structured experimentation, Triton Labs pursues new technological capabilities
-              for Blue Atlantic and explores collaborative research opportunities with
-              businesses, institutions and strategic partners.
+              It develops and explores new technological capabilities for Blue Atlantic, and
+              explores research collaborations and experimental projects with businesses,
+              institutions and strategic partners.
             </p>
           </div>
           <h3 className="sr-only">Research and development capabilities</h3>
           <ul className="matrix">
-            {researchCapabilities.map((item, index) => (
-              <li key={item}>
-                <span className="mono" aria-hidden="true">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                {item}
-              </li>
+            {researchCapabilities.map((item) => (
+              <li key={item}>{item}</li>
             ))}
           </ul>
 
@@ -249,7 +235,7 @@ export default function TechnologyPage() {
 
       <section
         id="next-invitation"
-        className="section tone-navy on-dark"
+        className="section section--tight tone-navy on-dark"
         aria-labelledby="invitation-title"
       >
         <div className="shell invitation">
