@@ -1,0 +1,273 @@
+{
+  "routes": {
+    "/": {
+      "status": 200,
+      "title": "Blue Atlantic | A Caribbean-born Enterprise Group"
+    },
+    "/about": {
+      "status": 200,
+      "title": "About | Blue Atlantic"
+    },
+    "/companies": {
+      "status": 200,
+      "title": "Platforms | Blue Atlantic"
+    },
+    "/technology": {
+      "status": 200,
+      "title": "Technology | Blue Atlantic"
+    },
+    "/contact": {
+      "status": 200,
+      "title": "Contact | Blue Atlantic"
+    },
+    "/legal": {
+      "status": 200,
+      "title": "Legal information | Blue Atlantic"
+    },
+    "/robots.txt": {
+      "status": 200,
+      "title": null
+    },
+    "/sitemap.xml": {
+      "status": 200,
+      "title": null
+    },
+    "/icon.png": {
+      "status": 200,
+      "title": null
+    },
+    "/apple-icon.png": {
+      "status": 200,
+      "title": null
+    },
+    "/no-such-page": {
+      "status": 404,
+      "title": "Page not found | Blue Atlantic"
+    }
+  },
+  "headers": {
+    "cache-control": "s-maxage=31536000",
+    "connection": "keep-alive",
+    "content-encoding": "gzip",
+    "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Fri, 25 Dec 2026 20:17:02 GMT",
+    "etag": "\"rv5ooswigm1cx5\"",
+    "keep-alive": "timeout=5",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "transfer-encoding": "chunked",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch, Accept-Encoding",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1, 1",
+    "x-nextjs-stale-time": "300"
+  },
+  "legal": {
+    "comingSoon": false,
+    "privacy": true,
+    "triton": true,
+    "calibishie": true,
+    "indianRiver": true,
+    "pointe": true,
+    "hampstead": true,
+    "fortShirley": true,
+    "email": true,
+    "whatsapp": true,
+    "canonical": true,
+    "localhost": false,
+    "talkledgerDev": true
+  },
+  "contact": {
+    "email": true,
+    "whatsapp": true,
+    "display": true,
+    "srOnly": true,
+    "subjects": {
+      "Technology%20project%20inquiry": true,
+      "Research%20project%20inquiry": true,
+      "Corporate%20inquiry": true,
+      "Custom%20software%20and%20applications": true,
+      "General%20corporate%20inquiries": true
+    }
+  },
+  "seo": {
+    "robots": "User-Agent: *\nAllow: /\n\nSitemap: https://blueatlantic.co/sitemap.xml\n",
+    "sitemapHasLegal": true,
+    "sitemapLocalhost": false,
+    "robotsLocalhost": false,
+    "notFoundNoindex": true,
+    "homeCanonical": true,
+    "slogan": true,
+    "talkledgerDev": true,
+    "readyForLaunch": false,
+    "buildId": "aPFtdM0iVbasaPDVse1VA"
+  },
+  "issues": [],
+  "linkCount": 80,
+  "internal": [
+    {
+      "href": "/",
+      "status": 200
+    },
+    {
+      "href": "/_next/static/chunks/0d5-zwjgwmyyy.js",
+      "status": 200
+    },
+    {
+      "href": "/_next/static/chunks/1_87tx9r-m3u3.css",
+      "status": 200
+    },
+    {
+      "href": "/_next/static/chunks/347tel8ls-42e.css",
+      "status": 200
+    },
+    {
+      "href": "/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2",
+      "status": 200
+    },
+    {
+      "href": "/_next/static/media/838cd4d798071da2-s.p.2jzsgj8n6g-5b.woff2",
+      "status": 200
+    },
+    {
+      "href": "/_next/static/media/ded494f396ddea9f-s.p.3j3x29wbycqkn.woff2",
+      "status": 200
+    },
+    {
+      "href": "/about",
+      "status": 200
+    },
+    {
+      "href": "/apple-icon.png",
+      "status": 200
+    },
+    {
+      "href": "/companies",
+      "status": 200
+    },
+    {
+      "href": "/companies#elitehire-solutions",
+      "status": 200
+    },
+    {
+      "href": "/companies#sentinel",
+      "status": 200
+    },
+    {
+      "href": "/companies#talkledger",
+      "status": 200
+    },
+    {
+      "href": "/companies#triton",
+      "status": 200
+    },
+    {
+      "href": "/companies#tropicart",
+      "status": 200
+    },
+    {
+      "href": "/companies#tropicash",
+      "status": 200
+    },
+    {
+      "href": "/contact",
+      "status": 200
+    },
+    {
+      "href": "/favicon.ico?favicon.2vob68tjqpejf.ico",
+      "status": 200
+    },
+    {
+      "href": "/icon.png",
+      "status": 200
+    },
+    {
+      "href": "/legal",
+      "status": 200
+    },
+    {
+      "href": "/technology",
+      "status": 200
+    },
+    {
+      "href": "/technology#blue-atlantic-technologies",
+      "status": 200
+    },
+    {
+      "href": "/technology#research-projects",
+      "status": 200
+    },
+    {
+      "href": "/technology#triton-labs",
+      "status": 200
+    }
+  ],
+  "external": [
+    {
+      "href": "https://blueatlantic.co",
+      "status": 200
+    },
+    {
+      "href": "https://blueatlantic.co/about",
+      "status": 200
+    },
+    {
+      "href": "https://blueatlantic.co/companies",
+      "status": 200
+    },
+    {
+      "href": "https://blueatlantic.co/contact",
+      "status": 200
+    },
+    {
+      "href": "https://blueatlantic.co/legal",
+      "status": 200
+    },
+    {
+      "href": "https://blueatlantic.co/technology",
+      "status": 200
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Auf_dem_Indian_River.jpg",
+      "status": 200
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Calibishie_(Dominica).jpg",
+      "status": 200
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Hampstead_Beach_(Dominica).jpg",
+      "status": 200
+    },
+    {
+      "href": "https://commons.wikimedia.org/wiki/File:Pointe_Baptiste,_Dominica_001.jpg",
+      "status": 200
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "status": 200
+    },
+    {
+      "href": "https://creativecommons.org/licenses/by/4.0/",
+      "status": 200
+    },
+    {
+      "href": "https://elitehirepro.co/",
+      "status": 200
+    },
+    {
+      "href": "https://sentinel-xi-seven.vercel.app/",
+      "status": 200
+    },
+    {
+      "href": "https://tropicart.pages.dev",
+      "status": 200
+    },
+    {
+      "href": "https://wa.me/18697672334?text=Hello%20Blue%20Atlantic%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services%20or%20discuss%20a%20potential%20business%20opportunity.",
+      "status": 200
+    }
+  ]
+}
