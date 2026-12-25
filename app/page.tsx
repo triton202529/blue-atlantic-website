@@ -201,7 +201,7 @@ export default function HomePage() {
           </div>
           <SiteFigure
             image={indianRiver}
-            sizes="(max-width: 40rem) 15rem, 27rem"
+            sizes="(max-width: 40rem) 15rem, 28rem"
             className="roots__river"
             treatment="right"
           />

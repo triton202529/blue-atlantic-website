@@ -184,7 +184,7 @@ export default function AboutPage() {
         <div className="shell heritage">
           <SiteFigure
             image={pointeBaptiste}
-            sizes="(max-width: 62rem) 100vw, 36rem"
+            sizes="(max-width: 40rem) 22rem, (max-width: 62rem) 28rem, 36rem"
             className="heritage__photo"
             treatment="left"
           />

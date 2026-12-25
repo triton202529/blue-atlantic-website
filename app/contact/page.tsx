@@ -61,7 +61,7 @@ export default function ContactPage() {
               src={hampsteadBeach.src}
               alt={hampsteadBeach.alt}
               fill
-              sizes="(max-width: 62rem) 100vw, 55vw"
+              sizes="(max-width: 62rem) 100vw, 59vw"
               preload
               fetchPriority="high"
               style={hampsteadBeach.position ? { objectPosition: hampsteadBeach.position } : undefined}

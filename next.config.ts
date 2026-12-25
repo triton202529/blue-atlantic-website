@@ -23,6 +23,12 @@ const nextConfig: NextConfig = {
   turbopack: {
     root: projectRoot,
   },
+  images: {
+    // Keep Next.js defaults and add common laptop widths so full-bleed heroes
+    // are not forced up to 1920px when the displayed width is 1440px or 1536px.
+    deviceSizes: [640, 750, 828, 1080, 1200, 1440, 1536, 1920, 2048, 3840],
+    formats: ["image/avif", "image/webp"],
+  },
   async headers() {
     return [
       {

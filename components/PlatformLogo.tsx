@@ -11,25 +11,48 @@ const tropicartFont = Plus_Jakarta_Sans({
 
 const logoBase = "/brand/ecosystem";
 
-/** Supplied logo files with their intrinsic dimensions. */
+/** Supplied logo files with their intrinsic dimensions and measured display sizes. */
 const imageLogos: Partial<
-  Record<PlatformId, { src: string; alt: string; width: number; height: number }>
+  Record<
+    PlatformId,
+    { src: string; alt: string; width: number; height: number; sizes: string }
+  >
 > = {
-  tropicash: { src: `${logoBase}/tropicash-logo.png`, alt: "Tropicash logo", width: 1536, height: 664 },
+  tropicash: {
+    src: `${logoBase}/tropicash-logo.png`,
+    alt: "Tropicash logo",
+    width: 1536,
+    height: 664,
+    sizes: "(max-width: 62rem) 90vw, 40rem",
+  },
   "elitehire-solutions": {
     src: `${logoBase}/elitehire-logo.png`,
     alt: "EliteHire Pro logo",
     width: 1536,
     height: 1536,
+    sizes: "(max-width: 40rem) 13rem, (max-width: 62rem) 14rem, 22rem",
   },
-  sentinel: { src: `${logoBase}/sentinel-logo.png`, alt: "Sentinel logo", width: 512, height: 512 },
+  sentinel: {
+    src: `${logoBase}/sentinel-logo.png`,
+    alt: "Sentinel logo",
+    width: 512,
+    height: 512,
+    sizes: "(max-width: 62rem) 20rem, 35rem",
+  },
   talkledger: {
     src: `${logoBase}/talkledger-icon.png`,
     alt: "Talkledger icon",
     width: 1024,
     height: 1024,
+    sizes: "(max-width: 40rem) 14rem, (max-width: 62rem) 28rem, 20rem",
   },
-  triton: { src: `${logoBase}/triton-logo.png`, alt: "TRITON logo", width: 580, height: 265 },
+  triton: {
+    src: `${logoBase}/triton-logo.png`,
+    alt: "TRITON logo",
+    width: 580,
+    height: 265,
+    sizes: "(max-width: 40rem) 17rem, (max-width: 62rem) 23rem, 24rem",
+  },
 };
 
 /**
@@ -42,7 +65,7 @@ export default function PlatformLogo({ id }: { id: PlatformId }) {
   return (
     <div className={`logo-plate logo-plate--${id}`}>
       {logo ? (
-        <Image {...logo} alt={logo.alt} sizes="(max-width: 56rem) 90vw, 30rem" />
+        <Image {...logo} alt={logo.alt} sizes={logo.sizes} />
       ) : id === "tropicart" ? (
         <>
           <Image
@@ -50,7 +73,7 @@ export default function PlatformLogo({ id }: { id: PlatformId }) {
             alt=""
             width={512}
             height={512}
-            sizes="8rem"
+            sizes="9.5rem"
           />
           <span
             role="img"
