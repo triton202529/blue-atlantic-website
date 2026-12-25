@@ -1,0 +1,541 @@
+{
+  "layout": [],
+  "console": [],
+  "axe": [],
+  "routes": {
+    "/": {
+      "status": 200,
+      "title": "Blue Atlantic | A Caribbean-born Enterprise Group"
+    },
+    "/about": {
+      "status": 200,
+      "title": "About | Blue Atlantic"
+    },
+    "/companies": {
+      "status": 200,
+      "title": "Platforms | Blue Atlantic"
+    },
+    "/technology": {
+      "status": 200,
+      "title": "Technology | Blue Atlantic"
+    },
+    "/contact": {
+      "status": 200,
+      "title": "Contact | Blue Atlantic"
+    },
+    "/legal": {
+      "status": 200,
+      "title": "Legal information | Blue Atlantic"
+    },
+    "/no-such-page": {
+      "status": 404,
+      "title": "Page not found | Blue Atlantic"
+    },
+    "/no-such-page-fetch": {
+      "status": 404
+    }
+  },
+  "links": {
+    "#main-content": "in-page",
+    "/": "200",
+    "/about": "200",
+    "/companies": "200",
+    "/technology": "200",
+    "/contact": "200",
+    "mailto:contact@blueatlantic.co": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Technology%20project%20inquiry": "skipped-protocol",
+    "/technology#blue-atlantic-technologies": "200",
+    "/technology#triton-labs": "200",
+    "/companies#tropicash": "200",
+    "/companies#tropicart": "200",
+    "/companies#elitehire-solutions": "200",
+    "/companies#talkledger": "200",
+    "/companies#sentinel": "200",
+    "/companies#triton": "200",
+    "mailto:contact@blueatlantic.co?subject=Research%20project%20inquiry": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Corporate%20inquiry": "skipped-protocol",
+    "/technology#research-projects": "200",
+    "https://wa.me/18697672334?text=Hello%20Blue%20Atlantic%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services%20or%20discuss%20a%20potential%20business%20opportunity.": "200",
+    "/legal": "200",
+    "#available": "in-page",
+    "#ready-for-launch": "in-page",
+    "#in-development": "in-page",
+    "#research": "in-page",
+    "https://elitehirepro.co/": "200",
+    "https://sentinel-xi-seven.vercel.app/": "200",
+    "https://tropicart.pages.dev": "200",
+    "mailto:contact@blueatlantic.co?subject=Platform%20inquiry": "skipped-protocol",
+    "#blue-atlantic-technologies": "in-page",
+    "#triton-labs": "in-page",
+    "mailto:contact@blueatlantic.co?subject=Custom%20software%20and%20applications": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Business%20systems%20and%20automation": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Digital%20product%20development": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=AI%20and%20intelligent%20systems": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Technology%20infrastructure%20and%20integration": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Experimental%20technology%20projects": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Artificial%20intelligence%20and%20machine%20learning": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Prototype%20and%20proof-of-concept%20development": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Applied%20research%20collaborations": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Advanced%20technical%20challenges": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=General%20corporate%20inquiries": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Business%20and%20strategic%20partnerships": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Financial%20institutions%20and%20industry%20relationships": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Institutional%20collaborations": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Platform%20and%20product%20inquiries": "skipped-protocol",
+    "#about-this-page": "in-page",
+    "#informational-website": "in-page",
+    "#permitted-use": "in-page",
+    "#intellectual-property": "in-page",
+    "#accuracy-and-availability": "in-page",
+    "#external-links": "in-page",
+    "#platform-availability": "in-page",
+    "#regulated-services": "in-page",
+    "#research-and-triton": "in-page",
+    "#privacy": "in-page",
+    "#contact-communications": "in-page",
+    "#limitations": "in-page",
+    "#contact": "in-page",
+    "#photograph-attribution": "in-page",
+    "https://commons.wikimedia.org/wiki/File:Calibishie_(Dominica).jpg": "200",
+    "https://creativecommons.org/licenses/by-sa/3.0/": "200",
+    "https://commons.wikimedia.org/wiki/File:Auf_dem_Indian_River.jpg": "200",
+    "https://creativecommons.org/licenses/by/4.0/": "200",
+    "https://commons.wikimedia.org/wiki/File:Pointe_Baptiste,_Dominica_001.jpg": "200",
+    "https://commons.wikimedia.org/wiki/File:Hampstead_Beach_(Dominica).jpg": "200"
+  },
+  "contact": {
+    "emails": [
+      {
+        "text": "Connect",
+        "href": "mailto:contact@blueatlantic.co"
+      },
+      {
+        "text": "contact@blueatlantic.co",
+        "href": "mailto:contact@blueatlantic.co"
+      },
+      {
+        "text": "Custom software and applications →",
+        "href": "mailto:contact@blueatlantic.co?subject=Custom%20software%20and%20applications"
+      },
+      {
+        "text": "Business systems and automation →",
+        "href": "mailto:contact@blueatlantic.co?subject=Business%20systems%20and%20automation"
+      },
+      {
+        "text": "Digital product development →",
+        "href": "mailto:contact@blueatlantic.co?subject=Digital%20product%20development"
+      },
+      {
+        "text": "AI and intelligent systems →",
+        "href": "mailto:contact@blueatlantic.co?subject=AI%20and%20intelligent%20systems"
+      },
+      {
+        "text": "Technology infrastructure and integration →",
+        "href": "mailto:contact@blueatlantic.co?subject=Technology%20infrastructure%20and%20integration"
+      },
+      {
+        "text": "Discuss a Technology Project",
+        "href": "mailto:contact@blueatlantic.co?subject=Technology%20project%20inquiry"
+      },
+      {
+        "text": "Experimental technology projects →",
+        "href": "mailto:contact@blueatlantic.co?subject=Experimental%20technology%20projects"
+      },
+      {
+        "text": "Artificial intelligence and machine learning →",
+        "href": "mailto:contact@blueatlantic.co?subject=Artificial%20intelligence%20and%20machine%20learning"
+      },
+      {
+        "text": "Prototype and proof-of-concept development →",
+        "href": "mailto:contact@blueatlantic.co?subject=Prototype%20and%20proof-of-concept%20development"
+      },
+      {
+        "text": "Applied research collaborations →",
+        "href": "mailto:contact@blueatlantic.co?subject=Applied%20research%20collaborations"
+      },
+      {
+        "text": "Advanced technical challenges →",
+        "href": "mailto:contact@blueatlantic.co?subject=Advanced%20technical%20challenges"
+      },
+      {
+        "text": "Discuss a Research Project",
+        "href": "mailto:contact@blueatlantic.co?subject=Research%20project%20inquiry"
+      },
+      {
+        "text": "General corporate inquiries →",
+        "href": "mailto:contact@blueatlantic.co?subject=General%20corporate%20inquiries"
+      },
+      {
+        "text": "Business and strategic partnerships →",
+        "href": "mailto:contact@blueatlantic.co?subject=Business%20and%20strategic%20partnerships"
+      },
+      {
+        "text": "Financial institutions and industry relationships →",
+        "href": "mailto:contact@blueatlantic.co?subject=Financial%20institutions%20and%20industry%20relationships"
+      },
+      {
+        "text": "Institutional collaborations →",
+        "href": "mailto:contact@blueatlantic.co?subject=Institutional%20collaborations"
+      },
+      {
+        "text": "Platform and product inquiries →",
+        "href": "mailto:contact@blueatlantic.co?subject=Platform%20and%20product%20inquiries"
+      },
+      {
+        "text": "Contact Blue Atlantic",
+        "href": "mailto:contact@blueatlantic.co?subject=Corporate%20inquiry"
+      },
+      {
+        "text": "Email contact@blueatlantic.co",
+        "href": "mailto:contact@blueatlantic.co"
+      },
+      {
+        "text": "contact@blueatlantic.co",
+        "href": "mailto:contact@blueatlantic.co"
+      }
+    ],
+    "whatsapp": [
+      {
+        "text": "+1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "href": "https://wa.me/18697672334?text=Hello%20Blue%20Atlantic%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services%20or%20discuss%20a%20potential%20business%20opportunity."
+      },
+      {
+        "text": "WhatsApp +1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "href": "https://wa.me/18697672334?text=Hello%20Blue%20Atlantic%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services%20or%20discuss%20a%20potential%20business%20opportunity."
+      },
+      {
+        "text": "WhatsApp: +1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "href": "https://wa.me/18697672334?text=Hello%20Blue%20Atlantic%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services%20or%20discuss%20a%20potential%20business%20opportunity."
+      }
+    ]
+  },
+  "legal": {
+    "intro": true,
+    "initial": false,
+    "attorney": false,
+    "lastUpdated": true,
+    "lastUpdatedDate": "2026-12-25",
+    "lastUpdatedDisplay": "25 December 2026",
+    "privacyPurpose": true,
+    "retention": true,
+    "privacyContact": true,
+    "externalAffiliated": true,
+    "whatsappMention": true,
+    "commons": true,
+    "creativeCommons": true,
+    "availability": true,
+    "talkledgerDev": false,
+    "triton": true,
+    "tritonNotAvailable": true,
+    "email": true,
+    "whatsapp": true,
+    "secureChannel": true,
+    "photos": true,
+    "sloganAbsentOnLegal": true,
+    "index": [
+      {
+        "text": "About this page",
+        "href": "#about-this-page"
+      },
+      {
+        "text": "Informational website",
+        "href": "#informational-website"
+      },
+      {
+        "text": "Permitted website use",
+        "href": "#permitted-use"
+      },
+      {
+        "text": "Intellectual property",
+        "href": "#intellectual-property"
+      },
+      {
+        "text": "Accuracy and availability",
+        "href": "#accuracy-and-availability"
+      },
+      {
+        "text": "External websites and third-party links",
+        "href": "#external-links"
+      },
+      {
+        "text": "Platform availability",
+        "href": "#platform-availability"
+      },
+      {
+        "text": "No regulated financial services",
+        "href": "#regulated-services"
+      },
+      {
+        "text": "Research, technology services and TRITON",
+        "href": "#research-and-triton"
+      },
+      {
+        "text": "Privacy notice",
+        "href": "#privacy"
+      },
+      {
+        "text": "Contact communications",
+        "href": "#contact-communications"
+      },
+      {
+        "text": "Limitations of liability",
+        "href": "#limitations"
+      },
+      {
+        "text": "Contact",
+        "href": "#contact"
+      },
+      {
+        "text": "Photograph attribution",
+        "href": "#photograph-attribution"
+      }
+    ],
+    "sidebarSticky": "sticky",
+    "anchors": [
+      {
+        "id": "about-this-page",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "informational-website",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "permitted-use",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "intellectual-property",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "accuracy-and-availability",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "external-links",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "platform-availability",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "regulated-services",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "research-and-triton",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "privacy",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "contact-communications",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "limitations",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "contact",
+        "found": true,
+        "top": 80,
+        "visible": true
+      },
+      {
+        "id": "photograph-attribution",
+        "found": true,
+        "top": 80,
+        "visible": true
+      }
+    ],
+    "mobile": {
+      "overflow": false,
+      "lastUpdated": true,
+      "intro": true,
+      "indexVisible": true
+    }
+  },
+  "platforms": {
+    "cards": [
+      {
+        "id": "elitehire-solutions",
+        "status": "Available Now",
+        "note": null,
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+        "imgAlt": "EliteHire Pro logo"
+      },
+      {
+        "id": "sentinel",
+        "status": "Available Now",
+        "note": null,
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+        "imgAlt": "Sentinel logo"
+      },
+      {
+        "id": "talkledger",
+        "status": "Ready for Launch",
+        "note": "Ready for launch. Not yet publicly available for download.",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+        "imgAlt": "Talkledger icon"
+      },
+      {
+        "id": "tropicash",
+        "status": "In Development",
+        "note": "Tropicash is currently in development. Payment, wallet and remittance services are not yet commercially available.",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+        "imgAlt": "Tropicash logo"
+      },
+      {
+        "id": "tropicart",
+        "status": "In Development",
+        "note": "Tropicart is preparing for launch. Marketplace transactions, live payments, merchant payouts and regional shipping services are not yet commercially available.",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+        "imgAlt": ""
+      },
+      {
+        "id": "triton",
+        "status": "Research & Development",
+        "note": "TRITON is not commercially available. It offers no public trading access and is not an investment, brokerage or advisory service.",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+        "imgAlt": "TRITON logo"
+      }
+    ],
+    "readyHeading": true,
+    "talkledgerReady": true,
+    "approvedNote": true,
+    "download": false,
+    "talkledgerDev": false,
+    "tropicash": true,
+    "triton": true,
+    "jump": [
+      "#available",
+      "#ready-for-launch",
+      "#in-development",
+      "#research"
+    ],
+    "mobile": {
+      "overflow": false,
+      "status": "Ready for Launch",
+      "note": "Ready for launch. Not yet publicly available for download.",
+      "icon": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+      "iconComplete": true
+    },
+    "iconStatus": 200,
+    "iconType": "image/png"
+  },
+  "home": {
+    "items": [
+      {
+        "name": "Tropicash",
+        "status": "In Development",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75"
+      },
+      {
+        "name": "Tropicart",
+        "status": "In Development",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75"
+      },
+      {
+        "name": "EliteHire Pro",
+        "status": "Available Now",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75"
+      },
+      {
+        "name": "Talkledger",
+        "status": "Ready for Launch",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75"
+      },
+      {
+        "name": "Sentinel",
+        "status": "Available Now",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75"
+      },
+      {
+        "name": "TRITON",
+        "status": "Research & Development",
+        "img": "/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75"
+      }
+    ],
+    "slogan": true,
+    "talkledgerDev": false
+  },
+  "headers": {
+    "cache-control": "s-maxage=31536000",
+    "content-encoding": "gzip",
+    "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Fri, 25 Dec 2026 21:21:54 GMT",
+    "etag": "\"jwslri19ze1do6\"",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1\n1",
+    "x-nextjs-stale-time": "300"
+  },
+  "seo": {
+    "/": {
+      "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+      "description": "Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.",
+      "canonical": "https://blueatlantic.co"
+    },
+    "/about": {
+      "title": "About | Blue Atlantic",
+      "description": "Blue Atlantic Inc. is a Caribbean-born enterprise group. Read about its vision, business philosophy, Technology and Research Structure, and Caribbean heritage.",
+      "canonical": "https://blueatlantic.co/about"
+    },
+    "/companies": {
+      "title": "Platforms | Blue Atlantic",
+      "description": "Blue Atlantic’s portfolio of platforms, products and intelligent systems. EliteHire Pro and Sentinel are available now. Talkledger is ready for launch and is not yet publicly available for download. Tropicash and Tropicart are in development. TRITON is an internal research system.",
+      "canonical": "https://blueatlantic.co/companies"
+    },
+    "/technology": {
+      "title": "Technology | Blue Atlantic",
+      "description": "Blue Atlantic Technologies develops custom software, digital systems and infrastructure, and business technology solutions for clients. Triton Labs undertakes research and experimental development.",
+      "canonical": "https://blueatlantic.co/technology"
+    },
+    "/contact": {
+      "title": "Contact | Blue Atlantic",
+      "description": "Contact Blue Atlantic by email or WhatsApp about a technology project, a research project, business partnerships, institutional engagement or our platforms.",
+      "canonical": "https://blueatlantic.co/contact"
+    },
+    "/legal": {
+      "title": "Legal information | Blue Atlantic",
+      "description": "Terms of use, privacy notice, intellectual property, platform disclosures and photograph attribution for the Blue Atlantic Inc. corporate website.",
+      "canonical": "https://blueatlantic.co/legal"
+    },
+    "robotsTxt": "User-Agent: *\nAllow: /\n\nSitemap: https://blueatlantic.co/sitemap.xml\n",
+    "sitemapHasLegal": true
+  }
+}
