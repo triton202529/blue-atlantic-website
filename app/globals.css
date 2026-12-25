@@ -2297,6 +2297,27 @@
   font-weight: 600;
 }
 
+.legal-copy ul {
+  padding-left: 1.15rem;
+}
+
+.legal-copy li + li {
+  margin-top: 0.45rem;
+}
+
+.legal-copy a {
+  color: var(--atlantic);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+@media (min-width: 62rem) {
+  .legal-index {
+    max-height: calc(100vh - var(--header-h) - 4rem);
+    overflow: auto;
+  }
+}
+
 .photo-attribution {
   margin: 1rem 0 0;
   padding: 0;
