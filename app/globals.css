@@ -1893,7 +1893,7 @@
 
 .email {
   display: inline-block;
-  margin-top: 1.5rem;
+  margin-top: 0.35rem;
   padding-block: 0.625rem;
   font-size: clamp(1.25rem, 2.2vw, 1.75rem);
   font-weight: 600;
@@ -1904,6 +1904,70 @@
   text-decoration-color: var(--gold);
   text-decoration-thickness: 2px;
   text-underline-offset: 0.3em;
+}
+
+.contact-channels {
+  display: grid;
+  gap: 1.25rem;
+  margin: 1.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact-channels__label {
+  margin: 0;
+  color: var(--on-dark-muted);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.whatsapp-link {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 0.35rem;
+  padding-block: 0.5rem;
+  color: #8ee0b0;
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.whatsapp-link__icon {
+  width: 1.15em;
+  height: 1.15em;
+  flex: none;
+}
+
+.whatsapp-link:hover {
+  color: #b7f0cd;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+}
+
+.contact-close {
+  margin-top: 2.5rem;
+}
+
+.contact-close__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1rem;
+}
+
+.contact-close__links a {
+  display: inline-flex;
+  min-height: 2.75rem;
+  align-items: center;
+  color: var(--atlantic);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
 }
 
 /* ------------------------------------------------------------------ */
@@ -2138,7 +2202,8 @@
 }
 
 .site-footer li a,
-.site-footer__email {
+.site-footer__email,
+.site-footer__whatsapp {
   display: inline-flex;
   min-height: 2.75rem;
   align-items: center;
@@ -2146,8 +2211,37 @@
   font-size: 0.9375rem;
 }
 
+.site-footer__contact {
+  min-width: 0;
+}
+
+.site-footer__email,
+.site-footer__whatsapp {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.site-footer__whatsapp {
+  gap: 0.45rem;
+  align-items: center;
+}
+
+.site-footer__whatsapp-number {
+  white-space: nowrap;
+}
+
+.site-footer__whatsapp-icon {
+  width: 1rem;
+  height: 1rem;
+  flex: none;
+  color: #8ee0b0;
+}
+
 .site-footer li a:hover,
-.site-footer__email:hover {
+.site-footer__email:hover,
+.site-footer__whatsapp:hover {
   color: var(--white);
   text-decoration: underline;
   text-underline-offset: 0.3em;
@@ -2166,7 +2260,7 @@
 
 @media (min-width: 62rem) {
   .site-footer__grid {
-    grid-template-columns: minmax(0, 4fr) repeat(3, minmax(0, 2fr)) max-content;
+    grid-template-columns: minmax(12.5rem, 4fr) repeat(3, minmax(6.5rem, 2fr)) minmax(13.5rem, 2.8fr);
   }
 
   .site-footer__brand,

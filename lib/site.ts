@@ -5,6 +5,13 @@ export const contactEmail = "contact@blueatlantic.co";
 
 export const contactHref = `mailto:${contactEmail}`;
 
+/** Owner-approved WhatsApp contact. International form has no punctuation. */
+export const whatsappDisplay = "+1 (869) 767-2334";
+export const whatsappInternational = "18697672334";
+export const whatsappMessage =
+  "Hello Blue Atlantic, I would like to learn more about your services or discuss a potential business opportunity.";
+export const whatsappHref = `https://wa.me/${whatsappInternational}?text=${encodeURIComponent(whatsappMessage)}`;
+
 /** Resolves the public site URL from NEXT_PUBLIC_SITE_URL or the production domain. */
 export function getSiteUrl(): string {
   const envUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim();

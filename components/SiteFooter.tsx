@@ -2,7 +2,15 @@ import Image from "next/image";
 import Link from "next/link";
 import { brandAssets } from "@/lib/brand";
 import { platforms } from "@/lib/platforms";
-import { contactEmail, contactHref, mainNavLinks, siteConfig } from "@/lib/site";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
+import {
+  contactEmail,
+  contactHref,
+  mainNavLinks,
+  siteConfig,
+  whatsappDisplay,
+  whatsappHref,
+} from "@/lib/site";
 
 const technologyLinks = [
   { href: "/technology#blue-atlantic-technologies", label: "Software development" },
@@ -60,6 +68,18 @@ export default function SiteFooter() {
             <h2>Contact</h2>
             <a href={contactHref} className="site-footer__email">
               {contactEmail}
+            </a>
+            <a
+              href={whatsappHref}
+              className="site-footer__whatsapp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <WhatsAppIcon className="site-footer__whatsapp-icon" />
+              <span>
+                WhatsApp: <span className="site-footer__whatsapp-number">{whatsappDisplay}</span>
+              </span>
+              <span className="sr-only"> (opens WhatsApp in a new tab)</span>
             </a>
             <ul>
               <li>

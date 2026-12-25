@@ -1,14 +1,20 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import WhatsAppIcon from "@/components/WhatsAppIcon";
 import { hampsteadBeach } from "@/lib/images";
-import { inquiryHref, inquiryPaths } from "@/lib/inquiries";
+import { contactInquiryPaths, inquiryHref } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
-import { contactEmail, contactHref } from "@/lib/site";
+import {
+  contactEmail,
+  contactHref,
+  whatsappDisplay,
+  whatsappHref,
+} from "@/lib/site";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Contact",
   description:
-    "Email Blue Atlantic about a technology project, a research project, business partnerships, institutional engagement or our platforms.",
+    "Contact Blue Atlantic by email or WhatsApp about a technology project, a research project, business partnerships, institutional engagement or our platforms.",
   path: "/contact",
 });
 
@@ -22,11 +28,30 @@ export default function ContactPage() {
             Start the Conversation.
           </h1>
           <p className="lead">
-            Tell us about a project, a research challenge or an opportunity to work together.
+            Tell us about a project, a research challenge, a business opportunity or a
+            potential partnership.
           </p>
-          <a href={contactHref} className="email">
-            {contactEmail}
-          </a>
+          <ul className="contact-channels">
+            <li>
+              <p className="contact-channels__label">Email us</p>
+              <a href={contactHref} className="email">
+                {contactEmail}
+              </a>
+            </li>
+            <li>
+              <p className="contact-channels__label">Chat on WhatsApp</p>
+              <a
+                href={whatsappHref}
+                className="whatsapp-link"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <WhatsAppIcon className="whatsapp-link__icon" />
+                <span>{whatsappDisplay}</span>
+                <span className="sr-only"> (opens WhatsApp in a new tab)</span>
+              </a>
+            </li>
+          </ul>
         </div>
         <figure className="contact-hero__media">
           <div>
@@ -48,7 +73,7 @@ export default function ContactPage() {
             What can we help with?
           </h2>
           <ul className="paths paths--detailed">
-            {inquiryPaths.map((path) => (
+            {contactInquiryPaths.map((path) => (
               <li key={path.id} id={path.id}>
                 <h3 className="h-item">{path.title}</h3>
                 <p>{path.description}</p>
@@ -67,11 +92,20 @@ export default function ContactPage() {
               </li>
             ))}
           </ul>
-          <p className="fine mt-10">
-            Each link opens your email application with the subject filled in. If nothing
-            opens, write to {contactEmail}. Please say who you are, the organization you
-            represent if any, and what you would like to discuss.
-          </p>
+          <div className="contact-close">
+            <p className="fine">
+              When contacting us, please include your name, organization where applicable,
+              and a brief description of your inquiry. You may also reach us directly by
+              email or WhatsApp.
+            </p>
+            <p className="contact-close__links">
+              <a href={contactHref}>Email {contactEmail}</a>
+              <a href={whatsappHref} target="_blank" rel="noopener noreferrer">
+                WhatsApp {whatsappDisplay}
+                <span className="sr-only"> (opens WhatsApp in a new tab)</span>
+              </a>
+            </p>
+          </div>
         </div>
       </section>
     </>
