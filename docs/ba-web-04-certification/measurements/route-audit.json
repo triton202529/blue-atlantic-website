@@ -1,0 +1,468 @@
+{
+  "layout": [],
+  "console": [],
+  "axe": [],
+  "routes": {
+    "/": {
+      "status": 200,
+      "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+      "refresh": "http://localhost:3200/"
+    },
+    "/about": {
+      "status": 200,
+      "title": "About | Blue Atlantic",
+      "refresh": "http://localhost:3200/about"
+    },
+    "/companies": {
+      "status": 200,
+      "title": "Platforms | Blue Atlantic",
+      "refresh": "http://localhost:3200/companies"
+    },
+    "/technology": {
+      "status": 200,
+      "title": "Technology | Blue Atlantic",
+      "refresh": "http://localhost:3200/technology"
+    },
+    "/contact": {
+      "status": 200,
+      "title": "Contact | Blue Atlantic",
+      "refresh": "http://localhost:3200/contact"
+    },
+    "/legal": {
+      "status": 200,
+      "title": "Legal information | Blue Atlantic",
+      "refresh": "http://localhost:3200/legal"
+    },
+    "/no-such-page": {
+      "status": 404,
+      "title": "Page not found | Blue Atlantic",
+      "refresh": "http://localhost:3200/no-such-page"
+    },
+    "/no-such-page-fetch": {
+      "status": 404
+    }
+  },
+  "links": {
+    "#main-content": "in-page",
+    "/": "200",
+    "/about": "200",
+    "/companies": "200",
+    "/technology": "200",
+    "/contact": "200",
+    "mailto:contact@blueatlantic.co": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Technology%20project%20inquiry": "skipped-protocol",
+    "/technology#blue-atlantic-technologies": "200",
+    "/technology#triton-labs": "200",
+    "/companies#tropicash": "200",
+    "/companies#tropicart": "200",
+    "/companies#elitehire-solutions": "200",
+    "/companies#talkledger": "200",
+    "/companies#sentinel": "200",
+    "/companies#triton": "200",
+    "mailto:contact@blueatlantic.co?subject=Research%20project%20inquiry": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Corporate%20inquiry": "skipped-protocol",
+    "/technology#research-projects": "200",
+    "https://wa.me/18697672334?text=Hello%20Blue%20Atlantic%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services%20or%20discuss%20a%20potential%20business%20opportunity.": "200",
+    "/legal": "200",
+    "#available": "in-page",
+    "#in-development": "in-page",
+    "#research": "in-page",
+    "https://elitehirepro.co/": "200",
+    "https://sentinel-xi-seven.vercel.app/": "200",
+    "https://tropicart.pages.dev": "200",
+    "mailto:contact@blueatlantic.co?subject=Platform%20inquiry": "skipped-protocol",
+    "#blue-atlantic-technologies": "in-page",
+    "#triton-labs": "in-page",
+    "mailto:contact@blueatlantic.co?subject=Custom%20software%20and%20applications": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Business%20systems%20and%20automation": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Digital%20product%20development": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=AI%20and%20intelligent%20systems": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Technology%20infrastructure%20and%20integration": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Experimental%20technology%20projects": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Artificial%20intelligence%20and%20machine%20learning": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Prototype%20and%20proof-of-concept%20development": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Applied%20research%20collaborations": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Advanced%20technical%20challenges": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=General%20corporate%20inquiries": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Business%20and%20strategic%20partnerships": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Financial%20institutions%20and%20industry%20relationships": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Institutional%20collaborations": "skipped-protocol",
+    "mailto:contact@blueatlantic.co?subject=Platform%20and%20product%20inquiries": "skipped-protocol",
+    "#informational-website": "in-page",
+    "#regulated-services": "in-page",
+    "#platform-information": "in-page",
+    "#future-services": "in-page",
+    "#privacy": "in-page",
+    "#intellectual-property": "in-page",
+    "#photograph-attribution": "in-page",
+    "https://commons.wikimedia.org/wiki/File:Calibishie_(Dominica).jpg": "200",
+    "https://creativecommons.org/licenses/by-sa/3.0/": "200",
+    "https://commons.wikimedia.org/wiki/File:Auf_dem_Indian_River.jpg": "200",
+    "https://creativecommons.org/licenses/by/4.0/": "200",
+    "https://commons.wikimedia.org/wiki/File:Pointe_Baptiste,_Dominica_001.jpg": "200",
+    "https://commons.wikimedia.org/wiki/File:Hampstead_Beach_(Dominica).jpg": "200"
+  },
+  "contact": {
+    "emails": [
+      {
+        "text": "Connect",
+        "href": "mailto:contact@blueatlantic.co",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "contact@blueatlantic.co",
+        "href": "mailto:contact@blueatlantic.co",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Custom software and applications →",
+        "href": "mailto:contact@blueatlantic.co?subject=Custom%20software%20and%20applications",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Business systems and automation →",
+        "href": "mailto:contact@blueatlantic.co?subject=Business%20systems%20and%20automation",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Digital product development →",
+        "href": "mailto:contact@blueatlantic.co?subject=Digital%20product%20development",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "AI and intelligent systems →",
+        "href": "mailto:contact@blueatlantic.co?subject=AI%20and%20intelligent%20systems",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Technology infrastructure and integration →",
+        "href": "mailto:contact@blueatlantic.co?subject=Technology%20infrastructure%20and%20integration",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Discuss a Technology Project",
+        "href": "mailto:contact@blueatlantic.co?subject=Technology%20project%20inquiry",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Experimental technology projects →",
+        "href": "mailto:contact@blueatlantic.co?subject=Experimental%20technology%20projects",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Artificial intelligence and machine learning →",
+        "href": "mailto:contact@blueatlantic.co?subject=Artificial%20intelligence%20and%20machine%20learning",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Prototype and proof-of-concept development →",
+        "href": "mailto:contact@blueatlantic.co?subject=Prototype%20and%20proof-of-concept%20development",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Applied research collaborations →",
+        "href": "mailto:contact@blueatlantic.co?subject=Applied%20research%20collaborations",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Advanced technical challenges →",
+        "href": "mailto:contact@blueatlantic.co?subject=Advanced%20technical%20challenges",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Discuss a Research Project",
+        "href": "mailto:contact@blueatlantic.co?subject=Research%20project%20inquiry",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "General corporate inquiries →",
+        "href": "mailto:contact@blueatlantic.co?subject=General%20corporate%20inquiries",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Business and strategic partnerships →",
+        "href": "mailto:contact@blueatlantic.co?subject=Business%20and%20strategic%20partnerships",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Financial institutions and industry relationships →",
+        "href": "mailto:contact@blueatlantic.co?subject=Financial%20institutions%20and%20industry%20relationships",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Institutional collaborations →",
+        "href": "mailto:contact@blueatlantic.co?subject=Institutional%20collaborations",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Platform and product inquiries →",
+        "href": "mailto:contact@blueatlantic.co?subject=Platform%20and%20product%20inquiries",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Contact Blue Atlantic",
+        "href": "mailto:contact@blueatlantic.co?subject=Corporate%20inquiry",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "Email contact@blueatlantic.co",
+        "href": "mailto:contact@blueatlantic.co",
+        "target": null,
+        "rel": null
+      },
+      {
+        "text": "contact@blueatlantic.co",
+        "href": "mailto:contact@blueatlantic.co",
+        "target": null,
+        "rel": null
+      }
+    ],
+    "whatsapp": [
+      {
+        "text": "+1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "href": "https://wa.me/18697672334?text=Hello%20Blue%20Atlantic%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services%20or%20discuss%20a%20potential%20business%20opportunity.",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "text": "WhatsApp +1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "href": "https://wa.me/18697672334?text=Hello%20Blue%20Atlantic%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services%20or%20discuss%20a%20potential%20business%20opportunity.",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      },
+      {
+        "text": "WhatsApp: +1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "href": "https://wa.me/18697672334?text=Hello%20Blue%20Atlantic%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20services%20or%20discuss%20a%20potential%20business%20opportunity.",
+        "target": "_blank",
+        "rel": "noopener noreferrer"
+      }
+    ]
+  },
+  "seo": {
+    "/": {
+      "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+      "description": "Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.",
+      "canonical": "https://blueatlantic.co",
+      "robots": "index, follow",
+      "ogTitle": "Blue Atlantic | A Caribbean-born Enterprise Group",
+      "ogDescription": "Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.",
+      "ogUrl": "https://blueatlantic.co",
+      "ogImage": "https://blueatlantic.co/brand/blue-atlantic-og.png",
+      "twitterCard": "summary_large_image",
+      "themeColor": "#06121f",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://blueatlantic.co/#organization\",\"name\":\"Blue Atlantic Inc.\",\"url\":\"https://blueatlantic.co\",\"email\":\"contact@blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"logo\":\"https://blueatlantic.co/brand/blue-atlantic-company-logo-display.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://blueatlantic.co/#website\",\"name\":\"Blue Atlantic\",\"url\":\"https://blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"publisher\":{\"@id\":\"https://blueatlantic.co/#organization\"}}]}"
+      ],
+      "localhost": false
+    },
+    "/about": {
+      "title": "About | Blue Atlantic",
+      "description": "Blue Atlantic Inc. is a Caribbean-born enterprise group. Read about its vision, business philosophy, Technology and Research Structure, and Caribbean heritage.",
+      "canonical": "https://blueatlantic.co/about",
+      "robots": "index, follow",
+      "ogTitle": "About | Blue Atlantic",
+      "ogDescription": "Blue Atlantic Inc. is a Caribbean-born enterprise group. Read about its vision, business philosophy, Technology and Research Structure, and Caribbean heritage.",
+      "ogUrl": "https://blueatlantic.co/about",
+      "ogImage": "https://blueatlantic.co/brand/blue-atlantic-og.png",
+      "twitterCard": "summary_large_image",
+      "themeColor": "#06121f",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://blueatlantic.co/#organization\",\"name\":\"Blue Atlantic Inc.\",\"url\":\"https://blueatlantic.co\",\"email\":\"contact@blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"logo\":\"https://blueatlantic.co/brand/blue-atlantic-company-logo-display.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://blueatlantic.co/#website\",\"name\":\"Blue Atlantic\",\"url\":\"https://blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"publisher\":{\"@id\":\"https://blueatlantic.co/#organization\"}}]}"
+      ],
+      "localhost": false
+    },
+    "/companies": {
+      "title": "Platforms | Blue Atlantic",
+      "description": "Blue Atlantic’s portfolio of platforms, products and intelligent systems. EliteHire Pro and Sentinel are available now. Tropicash, Tropicart and Talkledger are in development. TRITON is an internal research system.",
+      "canonical": "https://blueatlantic.co/companies",
+      "robots": "index, follow",
+      "ogTitle": "Platforms | Blue Atlantic",
+      "ogDescription": "Blue Atlantic’s portfolio of platforms, products and intelligent systems. EliteHire Pro and Sentinel are available now. Tropicash, Tropicart and Talkledger are in development. TRITON is an internal research system.",
+      "ogUrl": "https://blueatlantic.co/companies",
+      "ogImage": "https://blueatlantic.co/brand/blue-atlantic-og.png",
+      "twitterCard": "summary_large_image",
+      "themeColor": "#06121f",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://blueatlantic.co/#organization\",\"name\":\"Blue Atlantic Inc.\",\"url\":\"https://blueatlantic.co\",\"email\":\"contact@blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"logo\":\"https://blueatlantic.co/brand/blue-atlantic-company-logo-display.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://blueatlantic.co/#website\",\"name\":\"Blue Atlantic\",\"url\":\"https://blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"publisher\":{\"@id\":\"https://blueatlantic.co/#organization\"}}]}"
+      ],
+      "localhost": false
+    },
+    "/technology": {
+      "title": "Technology | Blue Atlantic",
+      "description": "Blue Atlantic Technologies develops custom software, digital systems and infrastructure, and business technology solutions for clients. Triton Labs undertakes research and experimental development.",
+      "canonical": "https://blueatlantic.co/technology",
+      "robots": "index, follow",
+      "ogTitle": "Technology | Blue Atlantic",
+      "ogDescription": "Blue Atlantic Technologies develops custom software, digital systems and infrastructure, and business technology solutions for clients. Triton Labs undertakes research and experimental development.",
+      "ogUrl": "https://blueatlantic.co/technology",
+      "ogImage": "https://blueatlantic.co/brand/blue-atlantic-og.png",
+      "twitterCard": "summary_large_image",
+      "themeColor": "#06121f",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://blueatlantic.co/#organization\",\"name\":\"Blue Atlantic Inc.\",\"url\":\"https://blueatlantic.co\",\"email\":\"contact@blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"logo\":\"https://blueatlantic.co/brand/blue-atlantic-company-logo-display.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://blueatlantic.co/#website\",\"name\":\"Blue Atlantic\",\"url\":\"https://blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"publisher\":{\"@id\":\"https://blueatlantic.co/#organization\"}}]}"
+      ],
+      "localhost": false
+    },
+    "/contact": {
+      "title": "Contact | Blue Atlantic",
+      "description": "Contact Blue Atlantic by email or WhatsApp about a technology project, a research project, business partnerships, institutional engagement or our platforms.",
+      "canonical": "https://blueatlantic.co/contact",
+      "robots": "index, follow",
+      "ogTitle": "Contact | Blue Atlantic",
+      "ogDescription": "Contact Blue Atlantic by email or WhatsApp about a technology project, a research project, business partnerships, institutional engagement or our platforms.",
+      "ogUrl": "https://blueatlantic.co/contact",
+      "ogImage": "https://blueatlantic.co/brand/blue-atlantic-og.png",
+      "twitterCard": "summary_large_image",
+      "themeColor": "#06121f",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://blueatlantic.co/#organization\",\"name\":\"Blue Atlantic Inc.\",\"url\":\"https://blueatlantic.co\",\"email\":\"contact@blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"logo\":\"https://blueatlantic.co/brand/blue-atlantic-company-logo-display.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://blueatlantic.co/#website\",\"name\":\"Blue Atlantic\",\"url\":\"https://blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"publisher\":{\"@id\":\"https://blueatlantic.co/#organization\"}}]}"
+      ],
+      "localhost": false
+    },
+    "/legal": {
+      "title": "Legal information | Blue Atlantic",
+      "description": "Legal information and disclaimers for the Blue Atlantic Inc. corporate website.",
+      "canonical": "https://blueatlantic.co/legal",
+      "robots": "index, follow",
+      "ogTitle": "Legal information | Blue Atlantic",
+      "ogDescription": "Legal information and disclaimers for the Blue Atlantic Inc. corporate website.",
+      "ogUrl": "https://blueatlantic.co/legal",
+      "ogImage": "https://blueatlantic.co/brand/blue-atlantic-og.png",
+      "twitterCard": "summary_large_image",
+      "themeColor": "#06121f",
+      "jsonLd": [
+        "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"Organization\",\"@id\":\"https://blueatlantic.co/#organization\",\"name\":\"Blue Atlantic Inc.\",\"url\":\"https://blueatlantic.co\",\"email\":\"contact@blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"logo\":\"https://blueatlantic.co/brand/blue-atlantic-company-logo-display.png\"},{\"@type\":\"WebSite\",\"@id\":\"https://blueatlantic.co/#website\",\"name\":\"Blue Atlantic\",\"url\":\"https://blueatlantic.co\",\"description\":\"Blue Atlantic Inc. is a Caribbean-born enterprise group with its own digital platforms, custom software development for clients, and research through Triton Labs.\",\"publisher\":{\"@id\":\"https://blueatlantic.co/#organization\"}}]}"
+      ],
+      "localhost": false
+    },
+    "robotsTxt": "User-Agent: *\nAllow: /\n\nSitemap: https://blueatlantic.co/sitemap.xml\n",
+    "sitemap": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n<url>\n<loc>https://blueatlantic.co</loc>\n<lastmod>2026-12-25T19:22:05.153Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>1</priority>\n</url>\n<url>\n<loc>https://blueatlantic.co/about</loc>\n<lastmod>2026-12-25T19:22:05.153Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>0.8</priority>\n</url>\n<url>\n<loc>https://blueatlantic.co/companies</loc>\n<lastmod>2026-12-25T19:22:05.153Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>0.8</priority>\n</url>\n<url>\n<loc>https://blueatlantic.co/technology</loc>\n<lastmod>2026-12-25T19:22:05.153Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>0.8</priority>\n</url>\n<url>\n<loc>https://blueatlantic.co/contact</loc>\n<lastmod>2026-12-25T19:22:05.153Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>0.8</priority>\n</url>\n<url>\n<loc>https://blueatlantic.co/legal</loc>\n<lastmod>2026-12-25T19:22:05.153Z</lastmod>\n<changefreq>monthly</changefreq>\n<priority>0.8</priority>\n</url>\n</urlset>\n"
+  },
+  "headers": {
+    "cache-control": "s-maxage=31536000",
+    "content-encoding": "gzip",
+    "content-security-policy": "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'",
+    "content-type": "text/html; charset=utf-8",
+    "date": "Fri, 25 Dec 2026 19:25:54 GMT",
+    "etag": "\"bjkyn9blm41cx5\"",
+    "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=()",
+    "referrer-policy": "strict-origin-when-cross-origin",
+    "vary": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "x-content-type-options": "nosniff",
+    "x-frame-options": "DENY",
+    "x-nextjs-cache": "HIT",
+    "x-nextjs-prerender": "1\n1",
+    "x-nextjs-stale-time": "300"
+  },
+  "security": {
+    "publicWindowSvg": 200
+  },
+  "keyboard": {
+    "focusOrder": [
+      {
+        "text": "Skip to content",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "Blue Atlantic",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "Home",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "About",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "Platforms",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "Technology",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "Contact",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "Connect",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "Explore Our Platforms",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "Discuss Your Project",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "View platforms →",
+        "tag": "A",
+        "outline": "solid 2px"
+      },
+      {
+        "text": "Technology solutions →",
+        "tag": "A",
+        "outline": "solid 2px"
+      }
+    ],
+    "menuOpen": {
+      "expanded": "true",
+      "inert": true,
+      "links": [
+        "Home",
+        "About",
+        "Platforms",
+        "Technology",
+        "Contact",
+        "Connect"
+      ]
+    },
+    "menuClosed": {
+      "expanded": "false",
+      "menu": false
+    }
+  },
+  "zoom": {
+    "overflow": true,
+    "scrollWidth": 1760,
+    "clientWidth": 1280
+  },
+  "reducedMotion": {
+    "scrollBehavior": "auto"
+  }
+}
