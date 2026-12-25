@@ -11,10 +11,11 @@ export type PlatformId =
   | "sentinel"
   | "triton";
 
-export type PlatformStatus = "available" | "development" | "research";
+export type PlatformStatus = "available" | "ready" | "development" | "research";
 
 export const platformStatusLabels: Record<PlatformStatus, string> = {
   available: "Available Now",
+  ready: "Ready for Launch",
   development: "In Development",
   research: "Research & Development",
 };
@@ -98,12 +99,12 @@ export const platforms: readonly Platform[] = [
     name: "Talkledger",
     category: "Voice recording and note-taking",
     portfolioCategory: "Voice recording and intelligent note-taking",
-    status: "development",
+    status: "ready",
     summary:
       "An intelligent voice recording and note-taking application designed to turn conversations, meetings, interviews and personal recordings into organized, searchable audio notes and transcripts.",
     description:
       "An intelligent voice recording and note-taking application designed to turn conversations, meetings, interviews and personal recordings into organized, searchable audio notes and transcripts.",
-    note: "Not yet publicly launched or available for download.",
+    note: "Ready for launch. Not yet publicly available for download.",
     capabilities: [
       "Voice recording",
       "Offline audio recording and playback",

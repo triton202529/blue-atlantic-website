@@ -2158,6 +2158,11 @@
   background: var(--atlantic);
 }
 
+.status--ready::before {
+  background: var(--gold);
+  border-color: var(--gold);
+}
+
 .status--development::before {
   border-color: var(--gold);
 }
@@ -2199,9 +2204,19 @@
   object-fit: cover;
 }
 
-.logo-plate--tropicart,
-.logo-plate--talkledger {
+.logo-plate--tropicart {
   background: var(--white);
+}
+
+.logo-plate--talkledger {
+  background: #0b1d38;
+}
+
+.logo-plate--talkledger img {
+  width: 62cqw;
+  height: 62cqw;
+  flex: none;
+  object-fit: contain;
 }
 
 .logo-plate--tropicart img {
@@ -2254,38 +2269,17 @@
   height: auto;
 }
 
-.logo-plate--talkledger span {
-  color: var(--navy);
-  font-size: 13cqw;
-  font-weight: 600;
-  letter-spacing: -0.03em;
-  line-height: 1;
-}
-
 .product .logo-plate--talkledger {
-  background: var(--white);
-}
-
-.product .logo-plate--talkledger span {
-  position: relative;
-  padding-bottom: 0.28em;
-  font-size: 12cqw;
-  letter-spacing: -0.035em;
-}
-
-.product .logo-plate--talkledger span::after {
-  content: "";
-  position: absolute;
-  right: 12%;
-  bottom: 0;
-  left: 12%;
-  height: 1px;
-  background: var(--gold);
+  background: #0b1d38;
 }
 
 /* ------------------------------------------------------------------ */
 /* Legal                                                               */
 /* ------------------------------------------------------------------ */
+
+.legal-updated {
+  margin: 0 0 0.5rem;
+}
 
 .legal-index a {
   display: flex;

@@ -23,13 +23,18 @@ const imageLogos: Partial<
     height: 1536,
   },
   sentinel: { src: `${logoBase}/sentinel-logo.png`, alt: "Sentinel logo", width: 512, height: 512 },
+  talkledger: {
+    src: `${logoBase}/talkledger-icon.png`,
+    alt: "Talkledger icon",
+    width: 1024,
+    height: 1024,
+  },
   triton: { src: `${logoBase}/triton-logo.png`, alt: "TRITON logo", width: 580, height: 265 },
 };
 
 /**
  * A platform identity on a plate matching that logo's own background, so the
- * supplied artwork is never recolored or stretched. Talkledger has no approved
- * logo yet and is set as plain text.
+ * supplied artwork is never recolored or stretched.
  */
 export default function PlatformLogo({ id }: { id: PlatformId }) {
   const logo = imageLogos[id];
@@ -60,9 +65,7 @@ export default function PlatformLogo({ id }: { id: PlatformId }) {
             </span>
           </span>
         </>
-      ) : (
-        <span aria-hidden="true">Talkledger</span>
-      )}
+      ) : null}
     </div>
   );
 }

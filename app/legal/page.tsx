@@ -10,6 +10,8 @@ import { buildPageMetadata } from "@/lib/page-metadata";
 import {
   contactEmail,
   contactHref,
+  legalLastUpdated,
+  legalLastUpdatedDisplay,
   whatsappDisplay,
   whatsappHref,
 } from "@/lib/site";
@@ -26,7 +28,7 @@ const legalSections = [
     id: "about-this-page",
     title: "About this page",
     paragraphs: [
-      "This page provides initial legal information for the Blue Atlantic Inc. corporate website. It describes how this website may be used, how information is handled, and the limits of the material published here.",
+      "This page provides legal information for the Blue Atlantic Inc. corporate website. It describes how this website may be used, how information is handled, and the limits of the material published here.",
       "These notices apply to the corporate website. They do not replace any separate terms, privacy notices or service agreements that may apply to a Blue Atlantic platform or to a client engagement.",
     ],
   },
@@ -67,8 +69,9 @@ const legalSections = [
     id: "external-links",
     title: "External websites and third-party links",
     paragraphs: [
-      "This website links to external destinations, including platform websites, WhatsApp, Wikimedia Commons source pages, and Creative Commons license pages.",
-      "Those destinations are operated by other parties. Blue Atlantic Inc. does not control their content, availability or practices. A link is not an endorsement of every statement on the destination website.",
+      "This website may contain links to platforms operated by Blue Atlantic Inc. or its affiliated entities, as well as independent third-party websites and services. Linked platforms and services may maintain their own terms, privacy notices and operational policies.",
+      "External destinations linked from this website include WhatsApp, Wikimedia Commons source pages, and Creative Commons license pages.",
+      "Blue Atlantic Inc. does not control the content, availability or practices of independent third-party websites. A link does not constitute an endorsement of every statement or service offered by an external destination.",
     ],
   },
   {
@@ -76,8 +79,8 @@ const legalSections = [
     title: "Platform availability",
     paragraphs: [
       "This website showcases Blue Atlantic platforms at different stages of development and availability. Individual platform availability is determined by the current approved classification published on the Platforms page.",
-      "EliteHire Pro and Sentinel are classified as available now. Tropicash, Tropicart and Talkledger are classified as in development. TRITON is classified as research and development.",
-      "Descriptions of Tropicash, Tropicart, EliteHire Pro, TRITON, Sentinel, Talkledger, and other Blue Atlantic Inc. initiatives, and of the Blue Atlantic Technologies and Triton Labs divisions, are provided to explain the Blue Atlantic ecosystem and development direction. Platforms described as in development or research and development are not commercially available. Display of a platform on this website does not mean that every displayed platform is currently operational or commercially available.",
+      "EliteHire Pro and Sentinel are classified as available now. Talkledger is classified as ready for launch but is not yet publicly available for download. Tropicash and Tropicart are classified as in development. TRITON is classified as research and development.",
+      "Descriptions of Tropicash, Tropicart, EliteHire Pro, TRITON, Sentinel, Talkledger, and other Blue Atlantic Inc. initiatives, and of the Blue Atlantic Technologies and Triton Labs divisions, are provided to explain the Blue Atlantic ecosystem and development direction. Platforms described as ready for launch, in development, or research and development are not yet publicly available. Display of a platform on this website does not mean that every displayed platform is currently operational or commercially available.",
       "Individual platforms may operate under their own terms, policies, and service agreements when launched or made publicly available.",
       "Some services, features, and platform capabilities described on this website may be in development, subject to separate approvals, technical requirements, operational readiness, or future terms before they become available.",
     ],
@@ -106,6 +109,9 @@ const legalSections = [
       "This website does not currently include live forms, account creation, payments, user dashboards, analytics, advertising pixels, or tracking cookies. The website application does not store visitor profiles in cookies or local storage.",
       "The website is delivered through hosting infrastructure that may process technical request information in order to serve pages, maintain security and operate the service. That information can include details such as IP address, browser or device information, requested URL, date and time, and similar technical records. Blue Atlantic Inc. does not publish a retention period for those hosting records on this page.",
       "Fonts, images and other site assets are served from this website. If you follow a link to WhatsApp, a platform website, or another external service, that service may process information under its own privacy practices.",
+      "If you contact Blue Atlantic Inc. by email or WhatsApp, the information you choose to provide may be used to respond to inquiries, evaluate prospective projects, discuss business and strategic partnerships, maintain relevant business communications, address website-related questions, and meet applicable legal obligations. This website does not operate a marketing database, automated customer profiling, or advertising system.",
+      "How long contact information is kept depends on the nature and purpose of the communication, operational requirements, and applicable legal obligations. This notice does not set a fixed retention period.",
+      "You may contact Blue Atlantic Inc. at contact@blueatlantic.co with questions about personal information you have provided, or about privacy rights that may apply to you. Requests are handled subject to applicable law and reasonable identity verification.",
       "If Blue Atlantic Inc. later adds interactive features, contact forms, analytics, or account-based services, additional privacy terms may be published.",
     ],
   },
@@ -115,7 +121,7 @@ const legalSections = [
     paragraphs: [
       "You may voluntarily contact Blue Atlantic Inc. by email or WhatsApp. If you write to the company, Blue Atlantic Inc. will receive the information you choose to send, such as your name, email address, telephone number, organization and the content of your message.",
       "Email is handled through the company’s email service. WhatsApp is an external messaging service. Communications through email or WhatsApp may also be subject to those providers’ privacy practices.",
-      "Please do not send confidential, payment or other sensitive information through these public contact channels unless Blue Atlantic Inc. has asked you to use a different arrangement.",
+      "Please do not send confidential, payment or other sensitive information through these public contact channels. Sensitive information should be provided only through a secure channel specifically agreed with Blue Atlantic Inc. Ordinary email or WhatsApp is not automatically suitable for confidential financial documents or sensitive personal information.",
     ],
   },
   {
@@ -182,6 +188,10 @@ export default function LegalPage() {
             </ul>
           </nav>
           <div className="rows">
+            <p className="fine legal-updated">
+              Last updated:{" "}
+              <time dateTime={legalLastUpdated}>{legalLastUpdatedDisplay}</time>
+            </p>
             {legalSections.map((section) => (
               <section key={section.id} id={section.id} className="py-8">
                 <h2 className="h-item">{section.title}</h2>

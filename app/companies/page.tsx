@@ -9,7 +9,7 @@ import { getPlatform, type Platform } from "@/lib/platforms";
 export const metadata: Metadata = buildPageMetadata({
   title: "Platforms",
   description:
-    "Blue Atlantic’s portfolio of platforms, products and intelligent systems. EliteHire Pro and Sentinel are available now. Tropicash, Tropicart and Talkledger are in development. TRITON is an internal research system.",
+    "Blue Atlantic’s portfolio of platforms, products and intelligent systems. EliteHire Pro and Sentinel are available now. Talkledger is ready for launch and is not yet publicly available for download. Tropicash and Tropicart are in development. TRITON is an internal research system.",
   path: "/companies",
 });
 
@@ -31,7 +31,11 @@ function Product({ platform }: { platform: Platform }) {
         <p className="product__category">{platform.portfolioCategory ?? platform.category}</p>
         <p className="product__summary">{platform.summary}</p>
 
-        <h4>{platform.status === "development" ? "Planned capabilities" : "Capabilities"}</h4>
+        <h4>
+          {platform.status === "development" || platform.status === "ready"
+            ? "Planned capabilities"
+            : "Capabilities"}
+        </h4>
         <ul className="ticks">
           {platform.capabilities.map((item) => (
             <li key={item}>{item}</li>
@@ -81,6 +85,9 @@ export default function PlatformsPage() {
                 <a href="#available">Available now</a>
               </li>
               <li>
+                <a href="#ready-for-launch">Ready for launch</a>
+              </li>
+              <li>
                 <a href="#in-development">In development</a>
               </li>
               <li>
@@ -104,6 +111,24 @@ export default function PlatformsPage() {
       </section>
 
       <section
+        id="ready-for-launch"
+        className="section section--tight tone-mist"
+        aria-labelledby="ready-title"
+      >
+        <div className="shell">
+          <h2 id="ready-title" className="kicker">
+            Ready for launch
+          </h2>
+          <p className="fine mb-10">
+            Talkledger is ready for launch and is not yet publicly available for download.
+          </p>
+          <div className="products products--two">
+            <Product platform={getPlatform("talkledger")} />
+          </div>
+        </div>
+      </section>
+
+      <section
         id="in-development"
         className="section tone-paper"
         aria-labelledby="development-title"
@@ -115,10 +140,9 @@ export default function PlatformsPage() {
           <p className="fine mb-10">
             These platforms are currently in development and are not yet commercially available.
           </p>
-          <div className="products products--three">
+          <div className="products products--two">
             <Product platform={getPlatform("tropicash")} />
             <Product platform={getPlatform("tropicart")} />
-            <Product platform={getPlatform("talkledger")} />
           </div>
         </div>
       </section>

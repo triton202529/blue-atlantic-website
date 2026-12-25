@@ -3,6 +3,13 @@ export const intendedProductionUrl = "https://blueatlantic.co";
 
 export const contactEmail = "contact@blueatlantic.co";
 
+/**
+ * Explicit Legal page revision date. This value is not generated at build time.
+ * Finalize it during production deployment if the publication date differs.
+ */
+export const legalLastUpdated = "2026-12-25";
+export const legalLastUpdatedDisplay = "25 December 2026";
+
 /** Approved client-facing slogan. Preserve wording and punctuation. */
 export const clientSlogan = "Your future looks bright with Blue Atlantic.";
 
