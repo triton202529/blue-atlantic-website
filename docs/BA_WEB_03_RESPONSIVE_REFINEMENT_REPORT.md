@@ -89,7 +89,7 @@ About page mobile hero used as the design reference: ![About mobile hero](ba-web
 
 - Branch: `ba-web-03-responsive-refinement`
 - Baseline: `b78641d2ddb5a412e80dbf6e0e4086dbe41e8140`
-- Commit: recorded after this report is committed
+- Commit: `972622b40b19328b74858f178833fd86c63976a0`
 
 ## Review URLs
 
