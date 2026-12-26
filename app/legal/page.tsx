@@ -160,7 +160,7 @@ const photographCredits = [
   {
     title: "Hampstead Beach (Dominica)",
     image: hampsteadBeach,
-    use: "Contact",
+    use: "Website photograph",
   },
 ];
 

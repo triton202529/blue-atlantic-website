@@ -47,6 +47,22 @@ const businessAreas = [
   "Research and development",
 ];
 
+const heroLead =
+  "A Caribbean-born enterprise group developing businesses, technology, digital platforms and strategic capabilities.";
+
+function HeroActions() {
+  return (
+    <div className="actions">
+      <Link href="/companies" className="btn btn--light">
+        Explore Our Platforms
+      </Link>
+      <a href={technologyProjectHref} className="btn btn--line">
+        Discuss Your Project
+      </a>
+    </div>
+  );
+}
+
 export default function HomePage() {
   return (
     <>
@@ -66,18 +82,17 @@ export default function HomePage() {
           <h1 id="hero-title" className="h-display">
             Building the Future of Caribbean Enterprise.
           </h1>
-          <p className="lead">
-            A Caribbean-born enterprise group developing businesses, technology, digital
-            platforms and strategic capabilities.
-          </p>
-          <div className="actions">
-            <Link href="/companies" className="btn btn--light">
-              Explore Our Platforms
-            </Link>
-            <a href={technologyProjectHref} className="btn btn--line">
-              Discuss Your Project
-            </a>
+          <div className="hero__desktop-copy">
+            <p className="lead">{heroLead}</p>
+            <HeroActions />
           </div>
+        </div>
+      </section>
+
+      <section className="hero-intro on-dark" aria-label="Introduction">
+        <div className="shell">
+          <p className="lead">{heroLead}</p>
+          <HeroActions />
         </div>
       </section>
 

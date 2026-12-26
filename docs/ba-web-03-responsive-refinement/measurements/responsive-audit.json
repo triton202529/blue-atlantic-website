@@ -1,0 +1,1556 @@
+[
+  {
+    "path": "/",
+    "width": 320,
+    "vw": 320,
+    "scrollWidth": 320,
+    "clientWidth": 320,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+    "h1": "Building the Future of Caribbean Enterprise.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 320,
+    "vw": 320,
+    "scrollWidth": 320,
+    "clientWidth": 320,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "About | Blue Atlantic",
+    "h1": "Building with Purpose.Thinking Long Term.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/companies",
+    "width": 320,
+    "vw": 320,
+    "scrollWidth": 320,
+    "clientWidth": 320,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Platforms | Blue Atlantic",
+    "h1": "A Portfolio Built for Real-World Opportunity.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/technology",
+    "width": 320,
+    "vw": 320,
+    "scrollWidth": 320,
+    "clientWidth": 320,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "Research and development capabilities",
+        "scrollWidth": 308,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Technology | Blue Atlantic",
+    "h1": "Engineering Solutions. Creating Possibilities.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/contact",
+    "width": 320,
+    "vw": 320,
+    "scrollWidth": 320,
+    "clientWidth": 320,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 281,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 249,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Contact | Blue Atlantic",
+    "h1": "Start the Conversation.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/legal",
+    "width": 320,
+    "vw": 320,
+    "scrollWidth": 320,
+    "clientWidth": 320,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [
+      {
+        "tag": "a",
+        "text": "contact@blueatlantic.co",
+        "w": 189,
+        "h": 21
+      },
+      {
+        "tag": "a",
+        "text": "+1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "w": 135,
+        "h": 21
+      }
+    ],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 242,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Legal information | Blue Atlantic",
+    "h1": "Legal information",
+    "hampstead": true,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/",
+    "width": 375,
+    "vw": 375,
+    "scrollWidth": 375,
+    "clientWidth": 375,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+    "h1": "Building the Future of Caribbean Enterprise.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 375,
+    "vw": 375,
+    "scrollWidth": 375,
+    "clientWidth": 375,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "About | Blue Atlantic",
+    "h1": "Building with Purpose.Thinking Long Term.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/companies",
+    "width": 375,
+    "vw": 375,
+    "scrollWidth": 375,
+    "clientWidth": 375,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Platforms | Blue Atlantic",
+    "h1": "A Portfolio Built for Real-World Opportunity.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/technology",
+    "width": 375,
+    "vw": 375,
+    "scrollWidth": 375,
+    "clientWidth": 375,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "Research and development capabilities",
+        "scrollWidth": 308,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Technology | Blue Atlantic",
+    "h1": "Engineering Solutions. Creating Possibilities.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/contact",
+    "width": 375,
+    "vw": 375,
+    "scrollWidth": 375,
+    "clientWidth": 375,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 281,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 249,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Contact | Blue Atlantic",
+    "h1": "Start the Conversation.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/legal",
+    "width": 375,
+    "vw": 375,
+    "scrollWidth": 375,
+    "clientWidth": 375,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [
+      {
+        "tag": "a",
+        "text": "contact@blueatlantic.co",
+        "w": 189,
+        "h": 21
+      },
+      {
+        "tag": "a",
+        "text": "+1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "w": 135,
+        "h": 21
+      }
+    ],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 242,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Legal information | Blue Atlantic",
+    "h1": "Legal information",
+    "hampstead": true,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/",
+    "width": 390,
+    "vw": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+    "h1": "Building the Future of Caribbean Enterprise.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 390,
+    "vw": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "About | Blue Atlantic",
+    "h1": "Building with Purpose.Thinking Long Term.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/companies",
+    "width": 390,
+    "vw": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Platforms | Blue Atlantic",
+    "h1": "A Portfolio Built for Real-World Opportunity.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/technology",
+    "width": 390,
+    "vw": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "Research and development capabilities",
+        "scrollWidth": 308,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Technology | Blue Atlantic",
+    "h1": "Engineering Solutions. Creating Possibilities.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/contact",
+    "width": 390,
+    "vw": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 281,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 249,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Contact | Blue Atlantic",
+    "h1": "Start the Conversation.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/legal",
+    "width": 390,
+    "vw": 390,
+    "scrollWidth": 390,
+    "clientWidth": 390,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [
+      {
+        "tag": "a",
+        "text": "contact@blueatlantic.co",
+        "w": 189,
+        "h": 21
+      },
+      {
+        "tag": "a",
+        "text": "+1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "w": 135,
+        "h": 21
+      }
+    ],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 242,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Legal information | Blue Atlantic",
+    "h1": "Legal information",
+    "hampstead": true,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/",
+    "width": 414,
+    "vw": 414,
+    "scrollWidth": 414,
+    "clientWidth": 414,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+    "h1": "Building the Future of Caribbean Enterprise.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 414,
+    "vw": 414,
+    "scrollWidth": 414,
+    "clientWidth": 414,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "About | Blue Atlantic",
+    "h1": "Building with Purpose.Thinking Long Term.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/companies",
+    "width": 414,
+    "vw": 414,
+    "scrollWidth": 414,
+    "clientWidth": 414,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Platforms | Blue Atlantic",
+    "h1": "A Portfolio Built for Real-World Opportunity.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/technology",
+    "width": 414,
+    "vw": 414,
+    "scrollWidth": 414,
+    "clientWidth": 414,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "Research and development capabilities",
+        "scrollWidth": 308,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Technology | Blue Atlantic",
+    "h1": "Engineering Solutions. Creating Possibilities.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/contact",
+    "width": 414,
+    "vw": 414,
+    "scrollWidth": 414,
+    "clientWidth": 414,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 281,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 249,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Contact | Blue Atlantic",
+    "h1": "Start the Conversation.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/legal",
+    "width": 414,
+    "vw": 414,
+    "scrollWidth": 414,
+    "clientWidth": 414,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [
+      {
+        "tag": "a",
+        "text": "contact@blueatlantic.co",
+        "w": 189,
+        "h": 21
+      },
+      {
+        "tag": "a",
+        "text": "+1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "w": 135,
+        "h": 21
+      }
+    ],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 242,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Legal information | Blue Atlantic",
+    "h1": "Legal information",
+    "hampstead": true,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/",
+    "width": 768,
+    "vw": 768,
+    "scrollWidth": 753,
+    "clientWidth": 753,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+    "h1": "Building the Future of Caribbean Enterprise.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 768,
+    "vw": 768,
+    "scrollWidth": 753,
+    "clientWidth": 753,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "About | Blue Atlantic",
+    "h1": "Building with Purpose.Thinking Long Term.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/companies",
+    "width": 768,
+    "vw": 768,
+    "scrollWidth": 753,
+    "clientWidth": 753,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Platforms | Blue Atlantic",
+    "h1": "A Portfolio Built for Real-World Opportunity.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/technology",
+    "width": 768,
+    "vw": 768,
+    "scrollWidth": 753,
+    "clientWidth": 753,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "Research and development capabilities",
+        "scrollWidth": 308,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Technology | Blue Atlantic",
+    "h1": "Engineering Solutions. Creating Possibilities.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/contact",
+    "width": 768,
+    "vw": 768,
+    "scrollWidth": 753,
+    "clientWidth": 753,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 281,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 249,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Contact | Blue Atlantic",
+    "h1": "Start the Conversation.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/legal",
+    "width": 768,
+    "vw": 768,
+    "scrollWidth": 753,
+    "clientWidth": 753,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [
+      {
+        "tag": "a",
+        "text": "contact@blueatlantic.co",
+        "w": 189,
+        "h": 21
+      },
+      {
+        "tag": "a",
+        "text": "+1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "w": 135,
+        "h": 21
+      }
+    ],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 242,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Legal information | Blue Atlantic",
+    "h1": "Legal information",
+    "hampstead": true,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/",
+    "width": 1024,
+    "vw": 1024,
+    "scrollWidth": 1009,
+    "clientWidth": 1009,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+    "h1": "Building the Future of Caribbean Enterprise.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 1024,
+    "vw": 1024,
+    "scrollWidth": 1009,
+    "clientWidth": 1009,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "About | Blue Atlantic",
+    "h1": "Building with Purpose.Thinking Long Term.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/companies",
+    "width": 1024,
+    "vw": 1024,
+    "scrollWidth": 1009,
+    "clientWidth": 1009,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Platforms | Blue Atlantic",
+    "h1": "A Portfolio Built for Real-World Opportunity.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/technology",
+    "width": 1024,
+    "vw": 1024,
+    "scrollWidth": 1009,
+    "clientWidth": 1009,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "Research and development capabilities",
+        "scrollWidth": 308,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Technology | Blue Atlantic",
+    "h1": "Engineering Solutions. Creating Possibilities.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/contact",
+    "width": 1024,
+    "vw": 1024,
+    "scrollWidth": 1009,
+    "clientWidth": 1009,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 316,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 249,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Contact | Blue Atlantic",
+    "h1": "Start the Conversation.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/legal",
+    "width": 1024,
+    "vw": 1024,
+    "scrollWidth": 1009,
+    "clientWidth": 1009,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [
+      {
+        "tag": "a",
+        "text": "contact@blueatlantic.co",
+        "w": 189,
+        "h": 21
+      },
+      {
+        "tag": "a",
+        "text": "+1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "w": 135,
+        "h": 21
+      }
+    ],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 242,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Legal information | Blue Atlantic",
+    "h1": "Legal information",
+    "hampstead": true,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/",
+    "width": 1440,
+    "vw": 1440,
+    "scrollWidth": 1425,
+    "clientWidth": 1425,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Blue Atlantic | A Caribbean-born Enterprise Group",
+    "h1": "Building the Future of Caribbean Enterprise.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fcalibishie-coast.webp&w=1440&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Findian-river.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/about",
+    "width": 1440,
+    "vw": 1440,
+    "scrollWidth": 1425,
+    "clientWidth": 1425,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "About | Blue Atlantic",
+    "h1": "Building with Purpose.Thinking Long Term.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Ffort-shirley-from-bay.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fimages%2Fdominica%2Fpointe-baptiste.webp&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/companies",
+    "width": 1440,
+    "vw": 1440,
+    "scrollWidth": 1425,
+    "clientWidth": 1425,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens in a new tab)",
+        "scrollWidth": 141,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Platforms | Blue Atlantic",
+    "h1": "A Portfolio Built for Real-World Opportunity.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Felitehire-logo.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Fsentinel-logo.png&w=640&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftalkledger-icon.png&w=384&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicash-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftropicart-emblem.webp&w=256&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/technology",
+    "width": 1440,
+    "vw": 1440,
+    "scrollWidth": 1425,
+    "clientWidth": 1425,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "Research and development capabilities",
+        "scrollWidth": 308,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Technology | Blue Atlantic",
+    "h1": "Engineering Solutions. Creating Possibilities.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fecosystem%2Ftriton-logo.png&w=3840&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/contact",
+    "width": 1440,
+    "vw": 1440,
+    "scrollWidth": 1425,
+    "clientWidth": 1425,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 393,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 249,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Contact | Blue Atlantic",
+    "h1": "Start the Conversation.",
+    "hampstead": false,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  },
+  {
+    "path": "/legal",
+    "width": 1440,
+    "vw": 1440,
+    "scrollWidth": 1425,
+    "clientWidth": 1425,
+    "overflowX": false,
+    "overflowing": [],
+    "smallTargets": [
+      {
+        "tag": "a",
+        "text": "contact@blueatlantic.co",
+        "w": 189,
+        "h": 21
+      },
+      {
+        "tag": "a",
+        "text": "+1 (869) 767-2334 (opens WhatsApp in a new tab)",
+        "w": 135,
+        "h": 21
+      }
+    ],
+    "nowrapOverflow": [
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 242,
+        "clientWidth": 1
+      },
+      {
+        "className": "sr-only",
+        "text": "(opens WhatsApp in a new tab)",
+        "scrollWidth": 213,
+        "clientWidth": 1
+      }
+    ],
+    "title": "Legal information | Blue Atlantic",
+    "h1": "Legal information",
+    "hampstead": true,
+    "images": [
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75",
+      "http://localhost:3303/_next/image?url=%2Fbrand%2Fblue-atlantic-company-logo-display.png&w=48&q=75"
+    ]
+  }
+]

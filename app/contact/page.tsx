@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
-import { hampsteadBeach } from "@/lib/images";
 import { contactInquiryPaths, inquiryHref } from "@/lib/inquiries";
 import { buildPageMetadata } from "@/lib/page-metadata";
 import {
@@ -23,7 +21,7 @@ export default function ContactPage() {
   return (
     <>
       <section className="contact-hero tone-ink on-dark" aria-labelledby="page-title">
-        <div className="contact-hero__text">
+        <div className="shell contact-hero__text">
           <p className="kicker">Contact</p>
           <h1 id="page-title" className="h-page">
             Start the Conversation.
@@ -55,19 +53,6 @@ export default function ContactPage() {
             </li>
           </ul>
         </div>
-        <figure className="contact-hero__media">
-          <div>
-            <Image
-              src={hampsteadBeach.src}
-              alt={hampsteadBeach.alt}
-              fill
-              sizes="(max-width: 62rem) 100vw, 59vw"
-              preload
-              fetchPriority="high"
-              style={hampsteadBeach.position ? { objectPosition: hampsteadBeach.position } : undefined}
-            />
-          </div>
-        </figure>
       </section>
 
       <section className="section tone-white" aria-labelledby="paths-title">
